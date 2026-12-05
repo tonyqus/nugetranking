@@ -8,7 +8,7 @@
     },
     {
         "name": "Serilog",
-        "version": "4.4.1",
+        "version": "4.4.2",
         "description": "Simple .NET logging with fully-structured events",
         "downloads": "3,720,839,547",
         "ranking": 2
@@ -78,7 +78,7 @@
     },
     {
         "name": "Serilog.Sinks.File",
-        "version": "7.0.0",
+        "version": "8.0.0",
         "description": "Write Serilog events to text files in plain or JSON format.",
         "downloads": "1,353,699,725",
         "ranking": 12
@@ -92,7 +92,7 @@
     },
     {
         "name": "Serilog.Sinks.Console",
-        "version": "6.1.1",
+        "version": "6.1.2",
         "description": "A Serilog sink that writes log events to the console/terminal.",
         "downloads": "1,339,266,491",
         "ranking": 14
@@ -120,7 +120,7 @@
     },
     {
         "name": "Serilog.Extensions.Logging",
-        "version": "11.0.0",
+        "version": "11.0.1",
         "description": "Low-level Serilog provider for Microsoft.Extensions.Logging",
         "downloads": "1,251,149,538",
         "ranking": 18
@@ -162,14 +162,14 @@
     },
     {
         "name": "Serilog.Settings.Configuration",
-        "version": "11.0.0",
+        "version": "11.0.1",
         "description": "Microsoft.Extensions.Configuration (appsettings.json) support for Serilog.",
         "downloads": "1,106,265,452",
         "ranking": 24
     },
     {
         "name": "Serilog.Formatting.Compact",
-        "version": "3.0.0",
+        "version": "3.1.0",
         "description": "A simple, compact JSON-based event format for Serilog.",
         "downloads": "1,082,668,152",
         "ranking": 25
@@ -204,21 +204,21 @@
     },
     {
         "name": "Serilog.Extensions.Hosting",
-        "version": "11.0.0",
+        "version": "11.0.1",
         "description": "Serilog support for .NET Core logging in hosted services",
         "downloads": "973,522,703",
         "ranking": 30
     },
     {
         "name": "Serilog.AspNetCore",
-        "version": "11.0.0",
+        "version": "11.0.1",
         "description": "Serilog support for ASP.NET Core logging",
         "downloads": "895,955,299",
         "ranking": 31
     },
     {
         "name": "Serilog.Sinks.Debug",
-        "version": "3.0.0",
+        "version": "3.0.1",
         "description": "A Serilog sink that writes log events to the debug output window.",
         "downloads": "857,747,226",
         "ranking": 32
@@ -274,7 +274,7 @@
     },
     {
         "name": "AWSSDK.S3",
-        "version": "4.1.3.1",
+        "version": "4.1.4",
         "description": "The Amazon Web Services SDK for .NET - Amazon Simple Storage Service",
         "downloads": "736,331,966",
         "ranking": 40
@@ -582,8 +582,8 @@
     },
     {
         "name": "MessagePack",
-        "version": "3.1.12",
-        "description": "Extremely Fast MessagePack(MsgPack) Serializer for C# (.NET Framework, .NET 6, Unity, Xamarin).",
+        "version": "4.0.0",
+        "description": "Extremely fast MessagePack (MsgPack) serializer for C#: source-generated formatters, Native AOT and trimming support, zero-copy buffers on .NET 9+, and wire compatibility with MessagePack for C# v3. Supports...\r\nMore information",
         "downloads": "382,303,604",
         "ranking": 84
     },
@@ -610,7 +610,7 @@
     },
     {
         "name": "Google.Api.Gax",
-        "version": "4.16.0",
+        "version": "4.16.1",
         "description": "Support classes for Google API client libraries",
         "downloads": "373,613,086",
         "ranking": 88
@@ -729,8 +729,8 @@
     },
     {
         "name": "MessagePack.Annotations",
-        "version": "3.1.12",
-        "description": "Attributes and interfaces for .NET types serializable with MessagePack.",
+        "version": "4.0.0",
+        "description": "Migration shim for MessagePack v3 code: the attributes now live in the MessagePack package and this package type-forwards to it. Reference MessagePack directly in new projects.",
         "downloads": "321,176,899",
         "ranking": 105
     },
@@ -981,7 +981,7 @@
     },
     {
         "name": "Serilog.Sinks.Async",
-        "version": "2.1.0",
+        "version": "2.2.0",
         "description": "Asynchronous sink wrapper for Serilog.",
         "downloads": "247,350,090",
         "ranking": 141
@@ -1016,7 +1016,7 @@
     },
     {
         "name": "Google.Api.Gax.Rest",
-        "version": "4.16.0",
+        "version": "4.16.1",
         "description": "Common Protocol Buffer messages for Google APIs",
         "downloads": "234,372,272",
         "ranking": 146
@@ -1086,7 +1086,7 @@
     },
     {
         "name": "Google.Api.Gax.Grpc",
-        "version": "4.16.0",
+        "version": "4.16.1",
         "description": "Additional support classes for Google gRPC API client libraries",
         "downloads": "212,647,197",
         "ranking": 156
@@ -1548,7 +1548,7 @@
     },
     {
         "name": "Serilog.Expressions",
-        "version": "5.1.0",
+        "version": "5.1.1",
         "description": "An embeddable mini-language for filtering, enriching, and formatting Serilog\n      events, ideal for use with JSON or XML configuration.",
         "downloads": "176,075,679",
         "ranking": 222
@@ -2213,7 +2213,7 @@
     },
     {
         "name": "xunit.v3.extensibility.core",
-        "version": "4.0.3",
+        "version": "4.0.4",
         "description": "Includes the core library (xunit.v3.core.dll), to be used for extensibility; test authors should include xunit.v3.core instead. Supports .NET Standard 2.0 or later.",
         "downloads": "113,744,941",
         "ranking": 317
@@ -2227,7 +2227,7 @@
     },
     {
         "name": "xunit.v3.common",
-        "version": "4.0.3",
+        "version": "4.0.4",
         "description": "Includes common code shared between xunit.v3.core and xunit.v3.runner.common (xunit.v3.common.dll). Supports .NET Standard 2.0 or later.",
         "downloads": "112,103,867",
         "ranking": 319
@@ -2268,17 +2268,17 @@
         "ranking": 324
     },
     {
-        "name": "K4os.Hash.xxHash",
-        "version": "1.0.8",
-        "description": "xxHash hash implementation for .NET",
-        "downloads": "109,398,574",
-        "ranking": 325
-    },
-    {
         "name": "Docker.DotNet.Enhanced",
         "version": "4.6.0",
         "description": "A .NET client for the Docker Engine API (v29.8.0) with fully asynchronous, non-blocking, object-oriented APIs.",
         "downloads": "108,619,652",
+        "ranking": 325
+    },
+    {
+        "name": "Docker.DotNet.Enhanced.X509",
+        "version": "4.6.0",
+        "description": "A Docker.DotNet extension that adds X.509 client certificate authentication for remote Docker Engine connections.",
+        "downloads": "108,221,564",
         "ranking": 326
     },
     {
@@ -2289,10 +2289,10 @@
         "ranking": 327
     },
     {
-        "name": "Docker.DotNet.Enhanced.X509",
-        "version": "4.6.0",
-        "description": "A Docker.DotNet extension that adds X.509 client certificate authentication for remote Docker Engine connections.",
-        "downloads": "108,221,564",
+        "name": "K4os.Hash.xxHash",
+        "version": "1.0.8",
+        "description": "xxHash hash implementation for .NET",
+        "downloads": "109,398,574",
         "ranking": 328
     },
     {
@@ -2430,7 +2430,7 @@
     },
     {
         "name": "DevExpress.Xpo",
-        "version": "26.1.6",
+        "version": "26.1.7",
         "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
         "downloads": "100,207,595",
         "ranking": 348
@@ -2444,7 +2444,7 @@
     },
     {
         "name": "JWT",
-        "version": "11.2.0",
+        "version": "12.0.0",
         "description": "Jwt.Net, a JWT (JSON Web Token) implementation for .NET",
         "downloads": "99,702,783",
         "ranking": 350
@@ -2479,7 +2479,7 @@
     },
     {
         "name": "xunit.v3.assert",
-        "version": "4.0.3",
+        "version": "4.0.4",
         "description": "Includes the assertion library from xUnit.net (xunit.v3.assert.dll). Supports .NET Standard 2.0 or later, and .NET 8 or later.",
         "downloads": "97,405,908",
         "ranking": 355
@@ -2500,7 +2500,7 @@
     },
     {
         "name": "LaunchDarkly.ServerSdk",
-        "version": "8.18.0",
+        "version": "8.19.0",
         "description": "LaunchDarkly Server-Side .NET SDK",
         "downloads": "95,069,426",
         "ranking": 358
@@ -2563,7 +2563,7 @@
     },
     {
         "name": "xunit.v3.runner.common",
-        "version": "4.0.3",
+        "version": "4.0.4",
         "description": "Includes common code shared between in-process runners (like xunit.v3.runner.inproc.console) and xunit.v3.runner.utility (used by 1st and 3rd party external runners). Supports .NET Standard 2.0 or later.",
         "downloads": "93,653,900",
         "ranking": 367
@@ -2591,7 +2591,7 @@
     },
     {
         "name": "xunit.v3.runner.inproc.console",
-        "version": "4.0.3",
+        "version": "4.0.4",
         "description": "In-process console runner for xUnit.net framework, providing the entrypoint for self-executing unit tests. Supports .NET Framework 4.7.2 or later, and .NET 8 or later.",
         "downloads": "93,029,733",
         "ranking": 371
@@ -2695,31 +2695,31 @@
         "ranking": 385
     },
     {
-        "name": "PDFsharp",
-        "version": "6.5.0",
-        "description": "PDFsharp is the Open Source library for creating and modifying PDF documents using .NET. It has an easy-to-use API that allows developers to generate or modify PDF files programmatically. PDFsharp can be used...\r\nMore information",
-        "downloads": "88,630,628",
-        "ranking": 386
-    },
-    {
         "name": "DistributedLock.Core",
         "version": "1.0.9",
         "description": "Core interfaces and utilities that support the DistributedLock.* family of packages",
         "downloads": "88,622,805",
-        "ranking": 387
-    },
-    {
-        "name": "HotChocolate.Language.SyntaxTree",
-        "version": "16.8.0",
-        "description": "This package contains the abstract syntax tree that is used by the Hot Chocolate parsers.",
-        "downloads": "88,467,359",
-        "ranking": 388
+        "ranking": 386
     },
     {
         "name": "AWSSDK.SSO",
         "version": "4.1.0.4",
         "description": "The Amazon Web Services SDK for .NET - AWS Single Sign-On",
         "downloads": "88,195,242",
+        "ranking": 387
+    },
+    {
+        "name": "PDFsharp",
+        "version": "6.5.0",
+        "description": "PDFsharp is the Open Source library for creating and modifying PDF documents using .NET. It has an easy-to-use API that allows developers to generate or modify PDF files programmatically. PDFsharp can be used...\r\nMore information",
+        "downloads": "88,630,628",
+        "ranking": 388
+    },
+    {
+        "name": "HotChocolate.Language.SyntaxTree",
+        "version": "16.8.0",
+        "description": "This package contains the abstract syntax tree that is used by the Hot Chocolate parsers.",
+        "downloads": "88,467,359",
         "ranking": 389
     },
     {
@@ -2821,31 +2821,31 @@
         "ranking": 403
     },
     {
+        "name": "Cronos",
+        "version": "0.13.0",
+        "description": "A fully-featured .NET library for parsing cron expressions and calculating next occurrences that was designed with time zones in mind and correctly handles daylight saving time transitions.",
+        "downloads": "85,462,231",
+        "ranking": 404
+    },
+    {
         "name": "Octokit",
         "version": "14.0.0",
         "description": "An async-based GitHub API client library for .NET and .NET Core",
         "downloads": "86,027,078",
-        "ranking": 404
+        "ranking": 405
     },
     {
         "name": "LaunchDarkly.InternalSdk",
         "version": "3.12.0",
         "description": "LaunchDarkly internal common code for .NET clients",
         "downloads": "85,739,498",
-        "ranking": 405
+        "ranking": 406
     },
     {
         "name": "Selenium.WebDriver.ChromeDriver",
         "version": "158.0.8127.10700",
         "description": "Install Chrome Driver (Win32, macOS, macOS arm64, and Linux64) for Selenium WebDriver into your Unit Test Project.\n      \"chromedriver(.exe)\" is copied to the bin folder from the package folder when the build...\r\nMore information",
         "downloads": "85,510,799",
-        "ranking": 406
-    },
-    {
-        "name": "Cronos",
-        "version": "0.13.0",
-        "description": "A fully-featured .NET library for parsing cron expressions and calculating next occurrences that was designed with time zones in mind and correctly handles daylight saving time transitions.",
-        "downloads": "85,462,231",
         "ranking": 407
     },
     {
@@ -3032,7 +3032,7 @@
     },
     {
         "name": "xunit.v3",
-        "version": "4.0.3",
+        "version": "4.0.4",
         "description": "xUnit.net is a developer testing framework, built to support Test Driven Development, with a design goal of extreme simplicity and alignment with framework features. Supports .NET Framework 4.7.2 or later, and...\r\nMore information",
         "downloads": "78,482,221",
         "ranking": 434
@@ -3144,7 +3144,7 @@
     },
     {
         "name": "DevExpress.Xpo.de",
-        "version": "26.1.6",
+        "version": "26.1.7",
         "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
         "downloads": "73,429,998",
         "ranking": 450
@@ -3158,23 +3158,23 @@
     },
     {
         "name": "DevExpress.Xpo.es",
-        "version": "26.1.6",
+        "version": "26.1.7",
         "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
         "downloads": "72,779,559",
         "ranking": 452
-    },
-    {
-        "name": "DevExpress.Xpo.ja",
-        "version": "26.1.6",
-        "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
-        "downloads": "72,764,545",
-        "ranking": 453
     },
     {
         "name": "Amazon.JSII.Runtime",
         "version": "1.143.0",
         "description": ".NET client for jsii runtime",
         "downloads": "72,506,083",
+        "ranking": 453
+    },
+    {
+        "name": "DevExpress.Xpo.ja",
+        "version": "26.1.7",
+        "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
+        "downloads": "72,764,545",
         "ranking": 454
     },
     {
@@ -3312,7 +3312,7 @@
     },
     {
         "name": "Scalar.AspNetCore",
-        "version": "3.4.2",
+        "version": "3.4.3",
         "description": "Generate beautiful interactive API documentation from OpenAPI/Swagger documents.",
         "downloads": "68,666,296",
         "ranking": 474

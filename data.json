@@ -15,7 +15,7 @@
     },
     {
         "name": "AWSSDK.Core",
-        "version": "4.1.3",
+        "version": "4.1.3.1",
         "description": "The Amazon Web Services SDK for .NET - Core Runtime",
         "downloads": "2,263,189,794",
         "ranking": 3
@@ -274,7 +274,7 @@
     },
     {
         "name": "AWSSDK.S3",
-        "version": "4.1.4.2",
+        "version": "4.1.4.3",
         "description": "The Amazon Web Services SDK for .NET - Amazon Simple Storage Service",
         "downloads": "736,331,966",
         "ranking": 40
@@ -498,7 +498,7 @@
     },
     {
         "name": "AWSSDK.Polly",
-        "version": "4.1.1.3",
+        "version": "4.1.1.4",
         "description": "The Amazon Web Services SDK for .NET - Amazon Polly",
         "downloads": "454,220,384",
         "ranking": 72
@@ -519,7 +519,7 @@
     },
     {
         "name": "AWSSDK.SecurityToken",
-        "version": "4.1.3.2",
+        "version": "4.1.3.3",
         "description": "The Amazon Web Services SDK for .NET - AWS Security Token Service",
         "downloads": "433,456,835",
         "ranking": 75
@@ -589,7 +589,7 @@
     },
     {
         "name": "AWSSDK.SQS",
-        "version": "4.1.0.5",
+        "version": "4.1.0.6",
         "description": "The Amazon Web Services SDK for .NET - Amazon Simple Queue Service",
         "downloads": "381,056,307",
         "ranking": 85
@@ -679,17 +679,17 @@
         "ranking": 97
     },
     {
-        "name": "SixLabors.ImageSharp",
-        "version": "4.1.4",
-        "description": "A new, fully featured, fully managed, cross-platform, 2D graphics API for .NET",
-        "downloads": "347,606,398",
-        "ranking": 98
-    },
-    {
         "name": "MediatR.Contracts",
         "version": "2.0.1",
         "description": "Contracts package for requests, responses, and notifications",
         "downloads": "346,447,290",
+        "ranking": 98
+    },
+    {
+        "name": "SixLabors.ImageSharp",
+        "version": "4.1.4",
+        "description": "A new, fully featured, fully managed, cross-platform, 2D graphics API for .NET",
+        "downloads": "347,606,398",
         "ranking": 99
     },
     {
@@ -743,7 +743,7 @@
     },
     {
         "name": "AWSSDK.Extensions.NETCore.Setup",
-        "version": "4.1.0.6",
+        "version": "4.1.0.7",
         "description": "Extensions for the AWS SDK for .NET to integrate with .NET Core configuration and dependency injection frameworks.",
         "downloads": "319,845,341",
         "ranking": 107
@@ -841,7 +841,7 @@
     },
     {
         "name": "AWSSDK.SecretsManager",
-        "version": "4.1.1.5",
+        "version": "4.1.1.6",
         "description": "The Amazon Web Services SDK for .NET - AWS Secrets Manager",
         "downloads": "286,083,257",
         "ranking": 121
@@ -869,7 +869,7 @@
     },
     {
         "name": "AWSSDK.DynamoDBv2",
-        "version": "4.1.0.6",
+        "version": "4.1.0.7",
         "description": "The Amazon Web Services SDK for .NET - Amazon DynamoDB",
         "downloads": "280,850,057",
         "ranking": 125
@@ -946,7 +946,7 @@
     },
     {
         "name": "AWSSDK.SimpleNotificationService",
-        "version": "4.1.0.5",
+        "version": "4.1.0.6",
         "description": "The Amazon Web Services SDK for .NET - Amazon Simple Notification Service",
         "downloads": "254,960,193",
         "ranking": 136
@@ -974,7 +974,7 @@
     },
     {
         "name": "AWSSDK.SimpleSystemsManagement",
-        "version": "4.1.2.3",
+        "version": "4.1.2.4",
         "description": "The Amazon Web Services SDK for .NET - Amazon Simple Systems Manager (SSM)",
         "downloads": "247,700,770",
         "ranking": 140
@@ -1064,22 +1064,22 @@
         "ranking": 152
     },
     {
-        "name": "Swashbuckle.AspNetCore.Newtonsoft",
-        "version": "11.0.1",
-        "description": "Swagger Generator opt-in component to support Newtonsoft.Json serializer behaviors",
-        "downloads": "216,210,292",
-        "ranking": 153
-    },
-    {
         "name": "Amazon.Lambda.Core",
         "version": "3.4.0",
         "description": "Amazon Lambda .NET Core support - Core package.",
         "downloads": "214,918,495",
+        "ranking": 153
+    },
+    {
+        "name": "Swashbuckle.AspNetCore.Newtonsoft",
+        "version": "11.0.1",
+        "description": "Swagger Generator opt-in component to support Newtonsoft.Json serializer behaviors",
+        "downloads": "216,210,292",
         "ranking": 154
     },
     {
         "name": "Refit",
-        "version": "18.1.0",
+        "version": "18.2.1",
         "description": "Type-safe REST API clients for .NET, generated from annotated interfaces with build-time source generation, direct request construction, System.Text.Json defaults, and support for trimming and AOT.",
         "downloads": "213,454,373",
         "ranking": 155
@@ -1114,7 +1114,7 @@
     },
     {
         "name": "Quartz",
-        "version": "4.9.2",
+        "version": "4.10.0",
         "description": "Quartz.NET job scheduler - cron, calendar and interval triggers, clustering over a persistent job store, and Microsoft.Extensions hosting, logging, options and dependency injection throughout. The core package:...\r\nMore information",
         "downloads": "203,371,411",
         "ranking": 160
@@ -1163,7 +1163,7 @@
     },
     {
         "name": "Selenium.WebDriver",
-        "version": "4.54.0",
+        "version": "4.55.0",
         "description": "Selenium is a set of different software tools each with a different approach to supporting browser automation. These tools are highly flexible, allowing many options for locating and manipulating elements...\r\nMore information",
         "downloads": "195,385,293",
         "ranking": 167
@@ -1814,7 +1814,7 @@
     },
     {
         "name": "AWSSDK.CloudWatchLogs",
-        "version": "4.1.0.5",
+        "version": "4.1.0.6",
         "description": "The Amazon Web Services SDK for .NET - Amazon CloudWatch Logs",
         "downloads": "147,621,645",
         "ranking": 260
@@ -1897,17 +1897,17 @@
         "ranking": 271
     },
     {
-        "name": "bootstrap",
-        "version": "5.3.9",
-        "description": "The most popular front-end framework for developing responsive, mobile first projects on the web.",
-        "downloads": "138,735,123",
-        "ranking": 272
-    },
-    {
         "name": "Handlebars.Net",
         "version": "2.5.0",
         "description": "Blistering-fast Handlebars.js templates in your .NET application.",
         "downloads": "137,473,264",
+        "ranking": 272
+    },
+    {
+        "name": "bootstrap",
+        "version": "5.3.9",
+        "description": "The most popular front-end framework for developing responsive, mobile first projects on the web.",
+        "downloads": "138,735,123",
         "ranking": 273
     },
     {
@@ -1940,7 +1940,7 @@
     },
     {
         "name": "Refit.HttpClientFactory",
-        "version": "18.1.0",
+        "version": "18.2.1",
         "description": "Microsoft.Extensions.Http integration for Refit, adding AddRefitClient support for typed HttpClientFactory clients, dependency injection, handlers, and HTTP retry pipelines.",
         "downloads": "134,817,103",
         "ranking": 278
@@ -1968,7 +1968,7 @@
     },
     {
         "name": "Selenium.Support",
-        "version": "4.54.0",
+        "version": "4.55.0",
         "description": "Selenium is a set of different software tools each with a different approach to supporting browser automation. These tools are highly flexible, allowing many options for locating and manipulating elements...\r\nMore information",
         "downloads": "133,339,675",
         "ranking": 282
@@ -1982,7 +1982,7 @@
     },
     {
         "name": "AWSSDK.Lambda",
-        "version": "4.1.6",
+        "version": "4.1.6.1",
         "description": "The Amazon Web Services SDK for .NET - AWS Lambda",
         "downloads": "132,282,862",
         "ranking": 284
@@ -2205,73 +2205,73 @@
         "ranking": 315
     },
     {
+        "name": "Docker.DotNet.Enhanced",
+        "version": "4.6.0",
+        "description": "A .NET client for the Docker Engine API (v29.8.0) with fully asynchronous, non-blocking, object-oriented APIs.",
+        "downloads": "108,619,652",
+        "ranking": 316
+    },
+    {
         "name": "AutoFixture.AutoMoq",
         "version": "4.18.1",
         "description": "This extension turns AutoFixture into an Auto-Mocking Container. The mock instances are created by Moq. To use it, add the AutoMoqCustomization to your Fixture instance. Read more at...\r\nMore information",
         "downloads": "113,934,136",
-        "ranking": 316
+        "ranking": 317
     },
     {
         "name": "xunit.v3.extensibility.core",
         "version": "4.0.4",
         "description": "Includes the core library (xunit.v3.core.dll), to be used for extensibility; test authors should include xunit.v3.core instead. Supports .NET Standard 2.0 or later.",
         "downloads": "113,744,941",
-        "ranking": 317
+        "ranking": 318
     },
     {
         "name": "NSwag.MSBuild",
         "version": "14.8.0",
         "description": "NSwag: The OpenAPI/Swagger API toolchain for .NET and TypeScript",
         "downloads": "113,362,890",
-        "ranking": 318
+        "ranking": 319
     },
     {
         "name": "xunit.v3.common",
         "version": "4.0.4",
         "description": "Includes common code shared between xunit.v3.core and xunit.v3.runner.common (xunit.v3.common.dll). Supports .NET Standard 2.0 or later.",
         "downloads": "112,103,867",
-        "ranking": 319
+        "ranking": 320
     },
     {
         "name": "Hangfire",
         "version": "1.8.25",
         "description": "An easy and reliable way to perform fire-and-forget, delayed and recurring, long-running, short-running, CPU or I/O intensive tasks inside ASP.NET applications. No Windows Service / Task Scheduler required....\r\nMore information",
         "downloads": "112,085,673",
-        "ranking": 320
+        "ranking": 321
     },
     {
         "name": "LaunchDarkly.EventSource",
         "version": "6.0.0",
         "description": "LaunchDarkly Server-Sent Events client",
         "downloads": "111,625,510",
-        "ranking": 321
+        "ranking": 322
     },
     {
         "name": "NJsonSchema.NewtonsoftJson",
         "version": "11.6.2",
         "description": "JSON Schema reader, generator and validator for .NET",
         "downloads": "111,500,771",
-        "ranking": 322
+        "ranking": 323
     },
     {
         "name": "AspNetCore.HealthChecks.Redis",
         "version": "9.0.0",
         "description": "HealthChecks.Redis is the health check package for Redis.",
         "downloads": "111,493,671",
-        "ranking": 323
+        "ranking": 324
     },
     {
         "name": "Gherkin",
         "version": "43.1.0",
         "description": "Cross-platform parser for the Gherkin language, used by Cucumber, SpecFlow and other Cucumber-based tools to parse feature files.",
         "downloads": "110,343,456",
-        "ranking": 324
-    },
-    {
-        "name": "Docker.DotNet.Enhanced",
-        "version": "4.6.0",
-        "description": "A .NET client for the Docker Engine API (v29.8.0) with fully asynchronous, non-blocking, object-oriented APIs.",
-        "downloads": "108,619,652",
         "ranking": 325
     },
     {
@@ -2437,7 +2437,7 @@
     },
     {
         "name": "Quartz.Extensions.DependencyInjection",
-        "version": "4.9.2",
+        "version": "4.10.0",
         "description": "Folded into Quartz in 4.0: AddQuartz, QuartzOptions and the rest live in the Quartz package now. This package is empty and exists only so a grouped dependency update can move to 4.x - remove the reference, and...\r\nMore information",
         "downloads": "100,006,501",
         "ranking": 349
@@ -2465,7 +2465,7 @@
     },
     {
         "name": "AWSSDK.KeyManagementService",
-        "version": "4.1.1.4",
+        "version": "4.1.1.5",
         "description": "The Amazon Web Services SDK for .NET - AWS Key Management Service",
         "downloads": "97,753,661",
         "ranking": 353
@@ -2633,7 +2633,7 @@
     },
     {
         "name": "Quartz.Extensions.Hosting",
-        "version": "4.9.2",
+        "version": "4.10.0",
         "description": "Folded into Quartz in 4.0: AddQuartzHostedService, QuartzHostedService and QuartzHostedServiceOptions live in the Quartz package now. This package is empty and exists only so a grouped dependency update can...\r\nMore information",
         "downloads": "91,573,999",
         "ranking": 377
@@ -2675,7 +2675,7 @@
     },
     {
         "name": "HotChocolate.Utilities",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "Contains internal helper classes and utilities used by the Hot Chocolate GraphQL type system and the GraphQL query execution engine.",
         "downloads": "89,426,911",
         "ranking": 383
@@ -2703,14 +2703,14 @@
     },
     {
         "name": "AWSSDK.SSO",
-        "version": "4.1.0.6",
+        "version": "4.1.0.7",
         "description": "The Amazon Web Services SDK for .NET - AWS Single Sign-On",
         "downloads": "88,195,242",
         "ranking": 387
     },
     {
         "name": "AWSSDK.SSOOIDC",
-        "version": "4.1.0.6",
+        "version": "4.1.0.7",
         "description": "The Amazon Web Services SDK for .NET - AWS SSO OIDC",
         "downloads": "88,190,861",
         "ranking": 388
@@ -2724,7 +2724,7 @@
     },
     {
         "name": "HotChocolate.Language.SyntaxTree",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "This package contains the abstract syntax tree that is used by the Hot Chocolate parsers.",
         "downloads": "88,467,359",
         "ranking": 390
@@ -2850,7 +2850,7 @@
     },
     {
         "name": "HotChocolate.Abstractions",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "Contains common abstractions used between the Hot Chocolate GraphQL type system and the GraphQL query execution engine.",
         "downloads": "85,434,505",
         "ranking": 408
@@ -2885,7 +2885,7 @@
     },
     {
         "name": "HotChocolate.Language",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "Contains the Hot Chocolate GraphQL parser and lexer. Also included are syntax visitor and syntax rewriter base classes.",
         "downloads": "84,363,581",
         "ranking": 413
@@ -2955,7 +2955,7 @@
     },
     {
         "name": "HotChocolate.Types",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "Contains the Hot Chocolate GraphQL type system.",
         "downloads": "82,613,519",
         "ranking": 423
@@ -2997,35 +2997,35 @@
     },
     {
         "name": "HotChocolate.Language.Utf8",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "This package contains the UTF8 based parsers of Hot Chocolate.",
         "downloads": "80,222,549",
         "ranking": 429
     },
     {
         "name": "HotChocolate.Language.Visitors",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "This package contains the UTF8 based parsers of Hot Chocolate.",
         "downloads": "80,162,568",
         "ranking": 430
     },
     {
         "name": "AWSSDK.SimpleEmail",
-        "version": "4.1.0.5",
+        "version": "4.1.0.6",
         "description": "The Amazon Web Services SDK for .NET - Amazon Simple Email Service",
         "downloads": "80,142,323",
         "ranking": 431
     },
     {
         "name": "GreenDonut",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "GreenDonut is a port of facebook's DataLoader utility, written in C# for .NET Core and .NET Framework.",
         "downloads": "79,786,112",
         "ranking": 432
     },
     {
         "name": "Amazon.Extensions.Configuration.SystemsManager",
-        "version": "7.1.1",
+        "version": "7.2.0",
         "description": ".NET Configuration Extensions for AWS Systems Manager",
         "downloads": "78,515,352",
         "ranking": 433
@@ -3095,7 +3095,7 @@
     },
     {
         "name": "HotChocolate.Validation",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "Package Description",
         "downloads": "75,665,586",
         "ranking": 443
@@ -3109,7 +3109,7 @@
     },
     {
         "name": "AWSSDK.CloudWatch",
-        "version": "4.1.2.3",
+        "version": "4.1.2.4",
         "description": "The Amazon Web Services SDK for .NET - Amazon CloudWatch",
         "downloads": "75,241,438",
         "ranking": 445
@@ -3151,7 +3151,7 @@
     },
     {
         "name": "HotChocolate",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "Contains the Hot Chocolate GraphQL query execution engine and query validation.",
         "downloads": "72,916,205",
         "ranking": 451
@@ -3186,7 +3186,7 @@
     },
     {
         "name": "HotChocolate.Subscriptions",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "Contains Hot Chocolate GraphQL subscriptions abstractions.",
         "downloads": "71,481,939",
         "ranking": 456
@@ -3206,10 +3206,10 @@
         "ranking": 458
     },
     {
-        "name": "Roslynator.Analyzers",
-        "version": "5.0.1",
-        "description": "A collection of 200+ analyzers for C#, powered by Roslyn.",
-        "downloads": "70,220,529",
+        "name": "HotChocolate.Fetching",
+        "version": "15.1.22",
+        "description": "Package Description",
+        "downloads": "70,787,283",
         "ranking": 459
     },
     {
@@ -3227,10 +3227,10 @@
         "ranking": 461
     },
     {
-        "name": "Scalar.AspNetCore",
-        "version": "3.5.0",
-        "description": "Generate beautiful interactive API documentation from OpenAPI/Swagger documents.",
-        "downloads": "68,666,296",
+        "name": "JsonSchema.Net",
+        "version": "9.7.1",
+        "description": "JSON Schema built on the System.Text.Json namespace",
+        "downloads": "68,450,440",
         "ranking": 462
     },
     {
@@ -3241,24 +3241,24 @@
         "ranking": 463
     },
     {
-        "name": "HotChocolate.Fetching",
-        "version": "15.1.22",
-        "description": "Package Description",
-        "downloads": "70,787,283",
-        "ranking": 464
-    },
-    {
         "name": "dotnet-dump",
         "version": "10.0.750501",
         "description": "Diagnostic dump collect and analyze tool",
         "downloads": "70,520,355",
-        "ranking": 465
+        "ranking": 464
     },
     {
         "name": "GraphQL.Client",
         "version": "6.1.0",
         "description": "A GraphQL Client for .NET Standard",
         "downloads": "70,250,318",
+        "ranking": 465
+    },
+    {
+        "name": "Roslynator.Analyzers",
+        "version": "5.0.1",
+        "description": "A collection of 200+ analyzers for C#, powered by Roslyn.",
+        "downloads": "70,220,529",
         "ranking": 466
     },
     {
@@ -3284,37 +3284,37 @@
     },
     {
         "name": "HotChocolate.Types.CursorPagination",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "Contains middleware and types for cursor based pagination.",
         "downloads": "69,773,777",
         "ranking": 470
+    },
+    {
+        "name": "FastMember",
+        "version": "1.5.0",
+        "description": "In .NET reflection is slow... well, kinda slow. If you need access to the members of an arbitrary type, with the type and member-names known only at runtime - then it is frankly hard (especially for DLR types)....\r\nMore information",
+        "downloads": "69,427,092",
+        "ranking": 471
     },
     {
         "name": "Handlebars.Net.Helpers.Core",
         "version": "2.5.5",
         "description": "Core functionality for Handlebars.Net.Helpers",
         "downloads": "69,384,660",
-        "ranking": 471
+        "ranking": 472
     },
     {
         "name": "Npgsql.OpenTelemetry",
         "version": "11.0.0",
         "description": "Package Description",
         "downloads": "68,813,239",
-        "ranking": 472
-    },
-    {
-        "name": "JsonSchema.Net",
-        "version": "9.7.1",
-        "description": "JSON Schema built on the System.Text.Json namespace",
-        "downloads": "68,450,440",
         "ranking": 473
     },
     {
-        "name": "Testcontainers.PostgreSql",
-        "version": "4.17.0",
-        "description": "Testcontainers for .NET is a library to support tests with throwaway instances of Docker containers for all compatible .NET Standard versions.",
-        "downloads": "67,047,430",
+        "name": "Scalar.AspNetCore",
+        "version": "3.5.0",
+        "description": "Generate beautiful interactive API documentation from OpenAPI/Swagger documents.",
+        "downloads": "68,666,296",
         "ranking": 474
     },
     {
@@ -3325,52 +3325,52 @@
         "ranking": 475
     },
     {
-        "name": "FastMember",
-        "version": "1.5.0",
-        "description": "In .NET reflection is slow... well, kinda slow. If you need access to the members of an arbitrary type, with the type and member-names known only at runtime - then it is frankly hard (especially for DLR types)....\r\nMore information",
-        "downloads": "69,427,092",
-        "ranking": 476
-    },
-    {
         "name": "RedLock.net",
         "version": "2.3.2",
         "description": "An implementation of the Redlock distributed lock algorithm",
         "downloads": "68,798,388",
-        "ranking": 477
+        "ranking": 476
     },
     {
         "name": "App.Metrics.Abstractions",
         "version": "4.3.0",
         "description": "App Metrics Core abstractions and interfaces for metric types, reporting, filtering and more.",
         "downloads": "68,397,252",
-        "ranking": 478
+        "ranking": 477
     },
     {
         "name": "RandomDataGenerator.Net",
         "version": "1.0.19.1",
         "description": "This is a configurable generator to create random data like Lorum Ipsum Text, Words, Text Patterns, First/Last Names, IP-Addresses, Guids, DateTime and more.",
         "downloads": "68,376,056",
-        "ranking": 479
+        "ranking": 478
     },
     {
         "name": "Handlebars.Net.Helpers",
         "version": "2.5.5",
         "description": "Several Handlebars.Net helpers in the categories: 'Boolean', 'Constants', 'DateTime', 'Path', 'Enumerable', 'Environment', 'Math', 'Regex', 'String' and 'Urls'.",
         "downloads": "68,294,742",
-        "ranking": 480
+        "ranking": 479
     },
     {
         "name": "AWSSDK.CognitoIdentityProvider",
-        "version": "4.1.4.3",
+        "version": "4.1.4.4",
         "description": "The Amazon Web Services SDK for .NET - Amazon Cognito Identity Provider",
         "downloads": "67,671,213",
-        "ranking": 481
+        "ranking": 480
     },
     {
         "name": "GraphQL.Primitives",
         "version": "6.1.0",
         "description": "GraphQL basic types",
         "downloads": "67,476,793",
+        "ranking": 481
+    },
+    {
+        "name": "Testcontainers.PostgreSql",
+        "version": "4.17.0",
+        "description": "Testcontainers for .NET is a library to support tests with throwaway instances of Docker containers for all compatible .NET Standard versions.",
+        "downloads": "67,047,430",
         "ranking": 482
     },
     {
@@ -3381,17 +3381,17 @@
         "ranking": 483
     },
     {
-        "name": "HarfBuzzSharp.NativeAssets.Linux",
-        "version": "15.0.0.100",
-        "description": "HarfBuzzSharp.NativeAssets.Linux provides native runtime assets for HarfBuzzSharp.",
-        "downloads": "65,482,825",
-        "ranking": 484
-    },
-    {
         "name": "ModelContextProtocol.Core",
         "version": "2.4.1",
         "description": "Core .NET SDK for the Model Context Protocol (MCP)",
         "downloads": "63,497,426",
+        "ranking": 484
+    },
+    {
+        "name": "ModelContextProtocol",
+        "version": "2.4.1",
+        "description": ".NET SDK for the Model Context Protocol (MCP) with hosting and dependency injection extensions.",
+        "downloads": "63,076,543",
         "ranking": 485
     },
     {
@@ -3451,24 +3451,24 @@
         "ranking": 493
     },
     {
+        "name": "HarfBuzzSharp.NativeAssets.Linux",
+        "version": "15.0.0.100",
+        "description": "HarfBuzzSharp.NativeAssets.Linux provides native runtime assets for HarfBuzzSharp.",
+        "downloads": "65,482,825",
+        "ranking": 494
+    },
+    {
         "name": "Antlr3.Runtime",
         "version": "3.5.1",
         "description": "The runtime library for parsers generated by the C# target of ANTLR 3. This package supports projects targeting .NET 2.0 or newer, and built using Visual Studio 2008 or newer.",
         "downloads": "65,476,618",
-        "ranking": 494
-    },
-    {
-        "name": "HotChocolate.AspNetCore",
-        "version": "16.8.1",
-        "description": "This package contains the GraphQL ASP.NET Core middleware for Hot Chocolate. Moreover, this package includes the Nitro middleware, which provides you with our beloved GraphQL IDE middleware.",
-        "downloads": "65,356,686",
         "ranking": 495
     },
     {
-        "name": "Serilog.Sinks.EventLog",
-        "version": "5.0.0",
-        "description": "Serilog event sink that writes to the Windows Event Log.",
-        "downloads": "65,328,484",
+        "name": "HotChocolate.AspNetCore",
+        "version": "16.8.2",
+        "description": "This package contains the GraphQL ASP.NET Core middleware for Hot Chocolate. Moreover, this package includes the Nitro middleware, which provides you with our beloved GraphQL IDE middleware.",
+        "downloads": "65,356,686",
         "ranking": 496
     },
     {
@@ -3479,22 +3479,22 @@
         "ranking": 497
     },
     {
-        "name": "ModelContextProtocol",
-        "version": "2.4.1",
-        "description": ".NET SDK for the Model Context Protocol (MCP) with hosting and dependency injection extensions.",
-        "downloads": "63,076,543",
-        "ranking": 498
-    },
-    {
         "name": "xunit.runner.console",
         "version": "2.9.3",
         "description": "Console runner for the xUnit.net framework. Capable of running xUnit.net v1.9.2 and v2.0+ tests. Supports .NET 4.5.2 or later, .NET Core 1.x, and .NET Core 2.x.",
         "downloads": "65,418,682",
+        "ranking": 498
+    },
+    {
+        "name": "Serilog.Sinks.EventLog",
+        "version": "5.0.0",
+        "description": "Serilog event sink that writes to the Windows Event Log.",
+        "downloads": "65,328,484",
         "ranking": 499
     },
     {
         "name": "AWSSDK.Kinesis",
-        "version": "4.1.1.3",
+        "version": "4.1.1.4",
         "description": "The Amazon Web Services SDK for .NET - Amazon Kinesis",
         "downloads": "64,432,978",
         "ranking": 500
@@ -3515,7 +3515,7 @@
     },
     {
         "name": "HotChocolate.Subscriptions.InMemory",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "Contains an in-memory implementation for a Hot Chocolate GraphQL subscription provider.",
         "downloads": "64,112,279",
         "ranking": 503
@@ -3564,9 +3564,16 @@
     },
     {
         "name": "HotChocolate.Types.Mutations",
-        "version": "16.8.1",
+        "version": "16.8.2",
         "description": "This package provides helpers for creating GraphQL mutations.",
         "downloads": "62,246,441",
         "ranking": 510
+    },
+    {
+        "name": "GraphQL.NewtonsoftJson",
+        "version": "8.8.5",
+        "description": "JSON.NET serializer for GraphQL.NET",
+        "downloads": "62,075,745",
+        "ranking": 511
     }
 ]

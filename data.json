@@ -176,7 +176,7 @@
     },
     {
         "name": "OpenTelemetry.Api",
-        "version": "1.21.0",
+        "version": "1.22.0",
         "description": "OpenTelemetry .NET API",
         "downloads": "1,037,376,187",
         "ranking": 26
@@ -232,7 +232,7 @@
     },
     {
         "name": "OpenTelemetry",
-        "version": "1.21.0",
+        "version": "1.22.0",
         "description": "OpenTelemetry .NET SDK",
         "downloads": "848,427,522",
         "ranking": 34
@@ -246,7 +246,7 @@
     },
     {
         "name": "OpenTelemetry.Api.ProviderBuilderExtensions",
-        "version": "1.21.0",
+        "version": "1.22.0",
         "description": "Contains extensions to register OpenTelemetry in applications using Microsoft.Extensions.DependencyInjection",
         "downloads": "828,199,880",
         "ranking": 36
@@ -351,7 +351,7 @@
     },
     {
         "name": "OpenTelemetry.Extensions.Hosting",
-        "version": "1.21.0",
+        "version": "1.22.0",
         "description": "Contains extensions to start OpenTelemetry in applications using Microsoft.Extensions.Hosting",
         "downloads": "583,207,541",
         "ranking": 51
@@ -470,7 +470,7 @@
     },
     {
         "name": "OpenTelemetry.Exporter.OpenTelemetryProtocol",
-        "version": "1.21.0",
+        "version": "1.22.0",
         "description": "OpenTelemetry protocol exporter for OpenTelemetry .NET",
         "downloads": "465,562,438",
         "ranking": 68
@@ -1051,7 +1051,7 @@
     },
     {
         "name": "OpenTelemetry.Exporter.Console",
-        "version": "1.21.0",
+        "version": "1.22.0",
         "description": "Console exporter for OpenTelemetry .NET",
         "downloads": "218,294,228",
         "ranking": 151
@@ -2276,7 +2276,7 @@
     },
     {
         "name": "Gherkin",
-        "version": "43.1.0",
+        "version": "43.1.1",
         "description": "Cross-platform parser for the Gherkin language, used by Cucumber, SpecFlow and other Cucumber-based tools to parse feature files.",
         "downloads": "110,343,456",
         "ranking": 326
@@ -2471,38 +2471,38 @@
         "ranking": 353
     },
     {
-        "name": "Sfa.Core.ServiceModel",
-        "version": "4.0.2",
-        "description": "Extends the System.ServiceModel namespace with common Core Functionality.",
-        "downloads": "97,712,556",
-        "ranking": 354
-    },
-    {
         "name": "EFCore.NamingConventions",
         "version": "11.0.0",
         "description": "Naming Conventions for Entity Framework Core Tables and Columns.",
         "downloads": "97,235,415",
-        "ranking": 355
+        "ranking": 354
     },
     {
         "name": "LinqKit.Core",
         "version": "1.3.2",
         "description": "LinqKit.Core contains extensions for LINQ to SQL and Entity Framework. Note that Include(...), IAsync and IDbAsync are not supported.",
         "downloads": "96,940,150",
-        "ranking": 356
+        "ranking": 355
     },
     {
         "name": "Markdig",
         "version": "1.6.0",
         "description": "Markdig is a fast, powerful, CommonMark compliant, extensible Markdown processor for .NET.",
         "downloads": "95,967,350",
-        "ranking": 357
+        "ranking": 356
     },
     {
         "name": "LaunchDarkly.ServerSdk",
         "version": "8.19.0",
         "description": "LaunchDarkly Server-Side .NET SDK",
         "downloads": "95,069,426",
+        "ranking": 357
+    },
+    {
+        "name": "AspNetCore.HealthChecks.NpgSql",
+        "version": "9.0.0",
+        "description": "HealthChecks.NpgSql is a health check for Postgress Sql.",
+        "downloads": "94,855,741",
         "ranking": 358
     },
     {
@@ -2513,31 +2513,31 @@
         "ranking": 359
     },
     {
+        "name": "Sfa.Core.ServiceModel",
+        "version": "4.0.2",
+        "description": "Extends the System.ServiceModel namespace with common Core Functionality.",
+        "downloads": "97,712,556",
+        "ranking": 360
+    },
+    {
         "name": "xunit.v3.assert",
         "version": "4.0.4",
         "description": "Includes the assertion library from xUnit.net (xunit.v3.assert.dll). Supports .NET Standard 2.0 or later, and .NET 8 or later.",
         "downloads": "97,405,908",
-        "ranking": 360
+        "ranking": 361
     },
     {
         "name": "Yarp.ReverseProxy",
         "version": "2.3.0",
         "description": "Reverse proxy toolkit for building fast proxy servers in .NET using the infrastructure from ASP.NET and .NET",
         "downloads": "96,347,294",
-        "ranking": 361
+        "ranking": 362
     },
     {
         "name": "Syncfusion.Licensing",
         "version": "35.2.17",
         "description": "Syncfusion® licensing is a .NET library for validating the registered Syncfusion® license in an application at runtime. The Syncfusion® license must be registered in an application when using the Syncfusion®...\r\nMore information",
         "downloads": "95,344,785",
-        "ranking": 362
-    },
-    {
-        "name": "AspNetCore.HealthChecks.NpgSql",
-        "version": "9.0.0",
-        "description": "HealthChecks.NpgSql is a health check for Postgress Sql.",
-        "downloads": "94,855,741",
         "ranking": 363
     },
     {
@@ -2689,7 +2689,7 @@
     },
     {
         "name": "PDFsharp",
-        "version": "6.5.0",
+        "version": "6.5.1",
         "description": "PDFsharp is the Open Source library for creating and modifying PDF documents using .NET. It has an easy-to-use API that allows developers to generate or modify PDF files programmatically. PDFsharp can be used...\r\nMore information",
         "downloads": "88,630,628",
         "ranking": 385
@@ -3102,7 +3102,7 @@
     },
     {
         "name": "Z.EntityFramework.Extensions.EFCore",
-        "version": "11.106.0",
+        "version": "11.106.0.1",
         "description": "Microsoft.EntityFrameworkCore Extension Methods\n\nEntity Framework Extensions extends your DbContext with high-performance bulk operations: BulkSaveChanges, BulkInsert, BulkUpdate, BulkDelete, BulkMerge, and...\r\nMore information",
         "downloads": "75,453,887",
         "ranking": 444
@@ -3200,7 +3200,7 @@
     },
     {
         "name": "HotChocolate.Execution",
-        "version": "15.1.22",
+        "version": "15.1.23",
         "description": "Package Description",
         "downloads": "71,467,231",
         "ranking": 458
@@ -3221,7 +3221,7 @@
     },
     {
         "name": "JsonSchema.Net",
-        "version": "9.7.2",
+        "version": "9.7.3",
         "description": "JSON Schema built on the System.Text.Json namespace",
         "downloads": "68,450,440",
         "ranking": 461
@@ -3235,14 +3235,14 @@
     },
     {
         "name": "Z.Expressions.Eval",
-        "version": "6.3.16",
+        "version": "6.3.17",
         "description": "Evaluate, Compile and Execute C# code at runtime.\n\nSupport: Dynamic LINQ, Extension Method, Expando Object, and more!\n\nOnline Example: https://dotnetfiddle.net/COq6FC\n\nInclude free and prime features.",
         "downloads": "71,045,421",
         "ranking": 463
     },
     {
         "name": "HotChocolate.Fetching",
-        "version": "15.1.22",
+        "version": "15.1.23",
         "description": "Package Description",
         "downloads": "70,787,283",
         "ranking": 464
@@ -3263,7 +3263,7 @@
     },
     {
         "name": "Roslynator.Analyzers",
-        "version": "5.0.1",
+        "version": "5.1.0",
         "description": "A collection of 200+ analyzers for C#, powered by Roslyn.",
         "downloads": "70,220,529",
         "ranking": 467

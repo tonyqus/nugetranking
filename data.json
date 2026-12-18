@@ -3,3584 +3,3584 @@
         "name": "Newtonsoft.Json",
         "version": "13.0.4",
         "description": "Json.NET is a popular high-performance JSON framework for .NET",
-        "downloads": "10,220,929,461",
+        "downloads": "10,238,497,855",
         "ranking": 1
     },
     {
         "name": "Serilog",
         "version": "4.4.2",
         "description": "Simple .NET logging with fully-structured events",
-        "downloads": "3,822,715,923",
+        "downloads": "3,832,713,370",
         "ranking": 2
     },
     {
         "name": "AWSSDK.Core",
-        "version": "4.1.100",
+        "version": "4.1.100.1",
         "description": "The Amazon Web Services SDK for .NET - Core Runtime",
-        "downloads": "2,317,424,575",
+        "downloads": "2,322,372,780",
         "ranking": 3
     },
     {
         "name": "Castle.Core",
         "version": "5.2.1",
         "description": "Castle Core, including DynamicProxy, Logging Abstractions and DictionaryAdapter",
-        "downloads": "1,938,012,980",
+        "downloads": "1,941,523,803",
         "ranking": 4
     },
     {
         "name": "Polly",
         "version": "8.9.1",
         "description": "Polly is a .NET resilience and transient-fault-handling library that allows developers to express resilience and transient fault handling policies such as Retry, Circuit Breaker, Timeout, Bulkhead Isolation,...\r\nMore information",
-        "downloads": "1,888,626,400",
+        "downloads": "1,892,695,115",
         "ranking": 5
     },
     {
         "name": "Swashbuckle.AspNetCore.SwaggerGen",
         "version": "11.0.1",
         "description": "Swagger Generator for APIs built on ASP.NET Core",
-        "downloads": "1,721,231,089",
+        "downloads": "1,724,236,855",
         "ranking": 6
     },
     {
         "name": "Google.Protobuf",
         "version": "3.37.0",
         "description": "C# runtime library for Protocol Buffers - Google's data interchange format.",
-        "downloads": "1,704,290,342",
+        "downloads": "1,708,938,047",
         "ranking": 7
     },
     {
         "name": "Swashbuckle.AspNetCore.Swagger",
         "version": "11.0.1",
         "description": "Middleware to expose Swagger JSON endpoints from APIs built on ASP.NET Core",
-        "downloads": "1,691,865,482",
+        "downloads": "1,694,720,969",
         "ranking": 8
     },
     {
         "name": "Newtonsoft.Json.Bson",
         "version": "1.0.3",
         "description": "Json.NET BSON adds support for reading and writing BSON",
-        "downloads": "1,522,951,267",
+        "downloads": "1,525,106,331",
         "ranking": 9
     },
     {
         "name": "Swashbuckle.AspNetCore.SwaggerUI",
         "version": "11.0.1",
         "description": "Middleware to expose an embedded version of the swagger-ui from an ASP.NET Core application",
-        "downloads": "1,470,989,690",
+        "downloads": "1,473,719,271",
         "ranking": 10
     },
     {
         "name": "StackExchange.Redis",
         "version": "3.5.15",
         "description": "High performance Redis client, incorporating both synchronous and asynchronous usage.",
-        "downloads": "1,419,651,859",
+        "downloads": "1,423,445,095",
         "ranking": 11
     },
     {
         "name": "Serilog.Sinks.File",
         "version": "8.0.0",
         "description": "Write Serilog events to text files in plain or JSON format.",
-        "downloads": "1,383,067,988",
+        "downloads": "1,385,907,210",
         "ranking": 12
     },
     {
         "name": "Serilog.Sinks.Console",
         "version": "6.1.2",
         "description": "A Serilog sink that writes log events to the console/terminal.",
-        "downloads": "1,369,276,511",
+        "downloads": "1,372,221,990",
         "ranking": 13
     },
     {
         "name": "Moq",
         "version": "4.21.0",
         "description": "Moq is the most popular and friendly mocking framework for .NET.",
-        "downloads": "1,363,249,356",
+        "downloads": "1,365,522,926",
         "ranking": 14
     },
     {
         "name": "Swashbuckle.AspNetCore",
         "version": "11.0.1",
         "description": "Swagger tools for documenting APIs built on ASP.NET Core",
-        "downloads": "1,362,897,470",
+        "downloads": "1,365,317,835",
         "ranking": 15
     },
     {
         "name": "Grpc.Core.Api",
         "version": "2.85.0",
         "description": "gRPC C# Surface API",
-        "downloads": "1,351,023,603",
+        "downloads": "1,354,237,225",
         "ranking": 16
     },
     {
         "name": "Humanizer.Core",
         "version": "3.0.10",
         "description": "Humanizer core package that contains the library and the neutral language (English) resources",
-        "downloads": "1,312,496,108",
+        "downloads": "1,316,356,790",
         "ranking": 17
     },
     {
         "name": "Serilog.Extensions.Logging",
         "version": "11.0.1",
         "description": "Low-level Serilog provider for Microsoft.Extensions.Logging",
-        "downloads": "1,279,035,126",
+        "downloads": "1,281,727,772",
         "ranking": 18
     },
     {
         "name": "AutoMapper",
         "version": "17.0.0",
         "description": "A convention-based object-object mapper.",
-        "downloads": "1,222,275,615",
+        "downloads": "1,223,505,310",
         "ranking": 19
     },
     {
         "name": "coverlet.collector",
         "version": "10.1.1",
         "description": "Coverlet is a cross platform code coverage library for .NET, with support for line, branch and method coverage.",
-        "downloads": "1,212,210,943",
+        "downloads": "1,215,126,220",
         "ranking": 20
     },
     {
         "name": "xunit",
         "version": "2.9.3",
         "description": "xUnit.net is a developer testing framework, built to support Test Driven Development, with a design goal of extreme simplicity and alignment with framework features.\n\nInstalling this package installs...\r\nMore information",
-        "downloads": "1,209,145,947",
+        "downloads": "1,211,990,127",
         "ranking": 21
     },
     {
         "name": "Npgsql",
         "version": "11.0.0",
         "description": "Npgsql is the open source .NET data provider for PostgreSQL.",
-        "downloads": "1,204,408,638",
+        "downloads": "1,208,114,489",
         "ranking": 22
     },
     {
         "name": "FluentValidation",
         "version": "12.2.0",
         "description": "A validation library for .NET that uses a fluent interface to construct strongly-typed validation rules.",
-        "downloads": "1,199,551,613",
+        "downloads": "1,202,040,309",
         "ranking": 23
     },
     {
         "name": "Serilog.Settings.Configuration",
         "version": "11.0.1",
         "description": "Microsoft.Extensions.Configuration (appsettings.json) support for Serilog.",
-        "downloads": "1,131,857,396",
+        "downloads": "1,134,332,185",
         "ranking": 24
     },
     {
         "name": "Serilog.Formatting.Compact",
         "version": "3.1.0",
         "description": "A simple, compact JSON-based event format for Serilog.",
-        "downloads": "1,106,826,877",
+        "downloads": "1,109,186,814",
         "ranking": 25
     },
     {
         "name": "OpenTelemetry.Api",
         "version": "1.22.0",
         "description": "OpenTelemetry .NET API",
-        "downloads": "1,083,774,071",
+        "downloads": "1,088,385,349",
         "ranking": 26
     },
     {
         "name": "Grpc.Net.Common",
         "version": "2.85.0",
         "description": "Infrastructure for common functionality in gRPC",
-        "downloads": "1,058,982,453",
+        "downloads": "1,061,928,544",
         "ranking": 27
     },
     {
         "name": "Grpc.Net.Client",
         "version": "2.85.0",
         "description": ".NET client for gRPC",
-        "downloads": "1,054,261,661",
+        "downloads": "1,057,337,918",
         "ranking": 28
     },
     {
         "name": "Pipelines.Sockets.Unofficial",
         "version": "2.2.16",
         "description": "Package Description",
-        "downloads": "1,036,556,396",
+        "downloads": "1,038,588,766",
         "ranking": 29
     },
     {
         "name": "Serilog.Extensions.Hosting",
         "version": "11.0.1",
         "description": "Serilog support for .NET Core logging in hosted services",
-        "downloads": "996,781,113",
+        "downloads": "999,026,411",
         "ranking": 30
     },
     {
         "name": "Serilog.AspNetCore",
         "version": "11.0.1",
         "description": "Serilog support for ASP.NET Core logging",
-        "downloads": "916,312,210",
+        "downloads": "918,276,768",
         "ranking": 31
     },
     {
         "name": "OpenTelemetry",
         "version": "1.22.0",
         "description": "OpenTelemetry .NET SDK",
-        "downloads": "889,085,848",
+        "downloads": "893,056,821",
         "ranking": 32
     },
     {
         "name": "Serilog.Sinks.Debug",
         "version": "3.0.1",
         "description": "A Serilog sink that writes log events to the debug output window.",
-        "downloads": "878,238,920",
+        "downloads": "880,226,536",
         "ranking": 33
-    },
-    {
-        "name": "Dapper",
-        "version": "2.1.100",
-        "description": "A high performance Micro-ORM supporting SQL Server, MySQL, Sqlite, SqlCE, Firebird etc. Major Sponsor: Dapper Plus from ZZZ Projects.",
-        "downloads": "872,515,723",
-        "ranking": 34
     },
     {
         "name": "OpenTelemetry.Api.ProviderBuilderExtensions",
         "version": "1.22.0",
         "description": "Contains extensions to register OpenTelemetry in applications using Microsoft.Extensions.DependencyInjection",
-        "downloads": "871,944,678",
+        "downloads": "876,302,654",
+        "ranking": 34
+    },
+    {
+        "name": "Dapper",
+        "version": "2.1.100",
+        "description": "A high performance Micro-ORM supporting SQL Server, MySQL, Sqlite, SqlCE, Firebird etc. Major Sponsor: Dapper Plus from ZZZ Projects.",
+        "downloads": "874,425,740",
         "ranking": 35
     },
     {
         "name": "Polly.Core",
         "version": "8.9.1",
         "description": "Polly.Core is a .NET resilience and transient-fault-handling library that allows developers to express resilience strategies such as Retry, Circuit Breaker, Hedging, Timeout, Chaos and Fallback in a fluent and...\r\nMore information",
-        "downloads": "861,437,550",
+        "downloads": "865,269,919",
         "ranking": 36
     },
     {
         "name": "FluentAssertions",
-        "version": "8.11.0",
+        "version": "8.12.0",
         "description": "A very extensive set of extension methods that allow you to more naturally specify the expected outcome of a TDD or\n      BDD-style unit tests. Works with .NET Standard 2.0 and higher, .NET Framework 4.7 and...\r\nMore information",
-        "downloads": "846,834,849",
+        "downloads": "848,113,711",
         "ranking": 37
     },
     {
         "name": "NUnit",
         "version": "5.0.0",
         "description": "NUnit is a unit-testing framework for all .NET languages.\n            It can run on macOS, Linux and Windows operating systems.\n            NUnit can be used for a wide range of testing, from unit testing with...\r\nMore information",
-        "downloads": "769,032,395",
+        "downloads": "770,211,676",
         "ranking": 38
     },
     {
         "name": "CsvHelper",
         "version": "34.1.0",
         "description": "A SIMD accelerated, allocation free CSV reader and RFC 4180 writer for .NET.",
-        "downloads": "765,076,737",
+        "downloads": "766,397,099",
         "ranking": 39
     },
     {
         "name": "AWSSDK.S3",
-        "version": "4.1.100",
+        "version": "4.1.100.1",
         "description": "The Amazon Web Services SDK for .NET - Amazon Simple Storage Service",
-        "downloads": "754,526,354",
+        "downloads": "756,328,699",
         "ranking": 40
     },
     {
         "name": "Mono.TextTemplating",
         "version": "3.0.0",
         "description": "Embeddable engine for the T4 templating language, a general-purpose way to generate text or code files using C#",
-        "downloads": "706,132,480",
+        "downloads": "708,749,900",
         "ranking": 41
     },
     {
         "name": "Google.Apis.Auth",
         "version": "1.80.0",
         "description": "The Google APIs Client Library is a runtime client for working with Google services.\n\nThis package includes auth components like user-credential, authorization code flow, etc. for making authenticated calls...\r\nMore information",
-        "downloads": "700,671,109",
+        "downloads": "702,637,475",
         "ranking": 42
     },
     {
         "name": "NLog",
         "version": "6.2.2",
         "description": "NLog is a logging platform for .NET with rich log routing and management capabilities.\nNLog supports traditional logging, structured logging and the combination of both.\n\nSupported platforms:\n\n- .NET 6, 7, 8, 9...\r\nMore information",
-        "downloads": "687,185,537",
+        "downloads": "688,202,494",
         "ranking": 43
     },
     {
         "name": "YamlDotNet",
         "version": "18.1.1",
         "description": "YamlDotNet is a .NET library for YAML. YamlDotNet provides low level parsing and emitting of YAML as well as a high level object model similar to XmlDocument. A serialization library is also included that...\r\nMore information",
-        "downloads": "671,793,042",
+        "downloads": "673,914,557",
         "ranking": 44
     },
     {
         "name": "Google.Apis",
         "version": "1.80.0",
         "description": "The Google APIs Client Library is a runtime client for working with Google services.\nThe library supports service requests, media upload and download, etc.",
-        "downloads": "654,499,147",
+        "downloads": "656,135,532",
         "ranking": 45
     },
     {
         "name": "Google.Apis.Core",
         "version": "1.80.0",
         "description": "The Google APIs Core Library contains the Google APIs HTTP layer, JSON support, Data-store, logging and so on.",
-        "downloads": "651,059,435",
+        "downloads": "652,603,876",
         "ranking": 46
     },
     {
         "name": "RestSharp",
         "version": "114.1.0",
         "description": "Simple REST and HTTP API Client",
-        "downloads": "642,858,830",
+        "downloads": "643,705,188",
         "ranking": 47
     },
     {
         "name": "Autofac",
         "version": "9.3.5",
         "description": "Autofac is an IoC container for Microsoft .NET. It manages the dependencies between classes so that applications stay easy to change as they grow in size and complexity.",
-        "downloads": "636,892,866",
+        "downloads": "637,894,134",
         "ranking": 48
     },
     {
         "name": "NUnit3TestAdapter",
         "version": "6.4.0",
         "description": "The NUnit3 TestAdapter for Visual Studio, all versions from 2012 and onwards, and DotNet (incl. .Net core), versions .net framework 4.6.2 or higher, .net 8 or higher.\n\n      Note that this package ONLY contains...\r\nMore information",
-        "downloads": "625,432,711",
+        "downloads": "626,492,553",
         "ranking": 49
     },
     {
         "name": "OpenTelemetry.Extensions.Hosting",
         "version": "1.22.0",
         "description": "Contains extensions to start OpenTelemetry in applications using Microsoft.Extensions.Hosting",
-        "downloads": "617,423,083",
+        "downloads": "620,766,062",
         "ranking": 50
     },
     {
         "name": "Npgsql.EntityFrameworkCore.PostgreSQL",
         "version": "11.0.0",
         "description": "PostgreSQL/Npgsql provider for Entity Framework Core.",
-        "downloads": "606,394,849",
+        "downloads": "608,345,472",
         "ranking": 51
-    },
-    {
-        "name": "SharpZipLib",
-        "version": "1.4.2",
-        "description": "SharpZipLib (#ziplib, formerly NZipLib) is a compression library for Zip, GZip, BZip2, and Tar written entirely in C# for .NET. It is implemented as an assembly (installable in the GAC), and thus can easily be...\r\nMore information",
-        "downloads": "602,466,248",
-        "ranking": 52
     },
     {
         "name": "BouncyCastle.Cryptography",
         "version": "2.7.0",
         "description": "BouncyCastle.NET is a popular cryptography library for .NET",
-        "downloads": "602,306,809",
+        "downloads": "605,202,957",
+        "ranking": 52
+    },
+    {
+        "name": "SharpZipLib",
+        "version": "1.4.2",
+        "description": "SharpZipLib (#ziplib, formerly NZipLib) is a compression library for Zip, GZip, BZip2, and Tar written entirely in C# for .NET. It is implemented as an assembly (installable in the GAC), and thus can easily be...\r\nMore information",
+        "downloads": "604,228,898",
         "ranking": 53
     },
     {
         "name": "Polly.Extensions.Http",
         "version": "3.0.0",
         "description": "Polly.Extensions.Http is an extensions package containing opinionated convenience methods for configuring Polly policies to handle transient faults typical of calls through HttpClient.",
-        "downloads": "588,446,373",
+        "downloads": "589,546,546",
         "ranking": 54
     },
     {
         "name": "RabbitMQ.Client",
         "version": "7.3.1",
         "description": "The RabbitMQ .NET client is the official client library for C# (and, implicitly, other .NET languages)",
-        "downloads": "582,453,995",
+        "downloads": "583,567,557",
         "ranking": 55
     },
     {
         "name": "SQLitePCLRaw.core",
         "version": "3.0.5",
         "description": "SQLitePCLRaw is a Portable Class Library (PCL) for low-level (raw) access to SQLite.  This package does not provide an API which is friendly to app developers.  Rather, it provides an API which handles platform...\r\nMore information",
-        "downloads": "578,385,450",
+        "downloads": "580,027,522",
         "ranking": 56
     },
     {
         "name": "DnsClient",
         "version": "1.8.0",
         "description": "DnsClient.NET is a simple yet very powerful and high performance open source library for the .NET Framework to do DNS lookups",
-        "downloads": "562,664,259",
+        "downloads": "563,934,111",
         "ranking": 57
     },
     {
         "name": "Portable.BouncyCastle",
         "version": "1.9.0",
         "description": "BouncyCastle portable version with support for .NET 4, .NET Standard 2.0",
-        "downloads": "550,328,844",
+        "downloads": "550,862,700",
         "ranking": 58
     },
     {
         "name": "FluentValidation.DependencyInjectionExtensions",
         "version": "12.2.0",
         "description": "Dependency injection extensions for FluentValidation",
-        "downloads": "548,655,802",
+        "downloads": "549,894,542",
         "ranking": 59
     },
     {
         "name": "JetBrains.Annotations",
         "version": "2026.2.0",
         "description": "JetBrains.Annotations help reduce false positive warnings, explicitly declare purity and nullability in your code, deal with implicit usages of members, support special semantics of APIs in ASP.NET and XAML...\r\nMore information",
-        "downloads": "546,642,372",
+        "downloads": "547,550,468",
         "ranking": 60
     },
     {
         "name": "MediatR",
         "version": "15.0.0",
         "description": "Simple, unambitious mediator implementation in .NET",
-        "downloads": "542,550,430",
+        "downloads": "543,471,045",
         "ranking": 61
     },
     {
         "name": "MongoDB.Bson",
-        "version": "3.14.1",
+        "version": "3.14.2",
         "description": "MongoDB's Official Bson Library.",
-        "downloads": "542,089,824",
+        "downloads": "542,904,136",
         "ranking": 62
     },
     {
         "name": "OpenTelemetry.Instrumentation.AspNetCore",
-        "version": "1.21.0",
+        "version": "1.22.0",
         "description": "ASP.NET Core instrumentation for OpenTelemetry .NET",
-        "downloads": "523,134,499",
+        "downloads": "525,655,204",
         "ranking": 63
     },
     {
         "name": "DocumentFormat.OpenXml",
         "version": "3.5.1",
         "description": "The Open XML SDK provides tools for working with Office Word, Excel, and PowerPoint documents. It supports scenarios such as:\n\n- High-performance generation of word-processing documents, spreadsheets, and...\r\nMore information",
-        "downloads": "522,532,929",
+        "downloads": "524,168,786",
         "ranking": 64
     },
     {
         "name": "Serilog.Sinks.PeriodicBatching",
         "version": "5.0.0",
         "description": "Buffer batches of log events to be flushed asynchronously.",
-        "downloads": "515,594,795",
+        "downloads": "516,222,319",
         "ranking": 65
     },
     {
         "name": "OpenTelemetry.Instrumentation.Http",
-        "version": "1.21.0",
+        "version": "1.22.0",
         "description": "HTTP instrumentation for OpenTelemetry .NET.",
-        "downloads": "509,405,317",
+        "downloads": "511,828,317",
         "ranking": 66
     },
     {
         "name": "Grpc.Net.ClientFactory",
         "version": "2.85.0",
         "description": "HttpClientFactory integration the for gRPC .NET client",
-        "downloads": "495,589,702",
+        "downloads": "497,188,111",
         "ranking": 67
     },
     {
         "name": "OpenTelemetry.Exporter.OpenTelemetryProtocol",
         "version": "1.22.0",
         "description": "OpenTelemetry protocol exporter for OpenTelemetry .NET",
-        "downloads": "491,478,834",
+        "downloads": "493,988,673",
         "ranking": 68
     },
     {
         "name": "MongoDB.Driver",
-        "version": "3.14.1",
+        "version": "3.14.2",
         "description": "Official .NET driver for MongoDB.",
-        "downloads": "471,716,928",
+        "downloads": "472,525,224",
         "ranking": 69
     },
     {
         "name": "Hangfire.Core",
         "version": "1.8.25",
         "description": "An easy and reliable way to perform fire-and-forget, delayed and recurring, long-running, short-running, CPU or I/O intensive tasks in .NET applications. No Windows Service / Task Scheduler required.\nBacked by...\r\nMore information",
-        "downloads": "471,376,441",
+        "downloads": "472,489,943",
         "ranking": 70
     },
     {
         "name": "EntityFramework",
         "version": "6.5.2",
         "description": "Entity Framework 6 (EF6) is a tried and tested object-relational mapper for .NET with many years of feature development and stabilization.",
-        "downloads": "462,588,240",
+        "downloads": "463,104,292",
         "ranking": 71
     },
     {
         "name": "log4net",
         "version": "3.6.0",
         "description": "log4net is a tool to help the programmer output log statements to a variety of output targets.\nIn case of problems with an application, it is helpful to enable logging so that the problem\ncan be located. With...\r\nMore information",
-        "downloads": "459,514,570",
+        "downloads": "460,046,530",
         "ranking": 72
     },
     {
         "name": "AWSSDK.Polly",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - Amazon Polly",
-        "downloads": "454,310,104",
+        "downloads": "454,317,158",
         "ranking": 73
     },
     {
         "name": "NJsonSchema",
         "version": "11.6.2",
         "description": "JSON Schema reader, generator and validator for .NET",
-        "downloads": "450,253,286",
+        "downloads": "451,305,522",
         "ranking": 74
     },
     {
         "name": "AWSSDK.SecurityToken",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - AWS Security Token Service",
-        "downloads": "443,600,701",
+        "downloads": "444,637,904",
         "ranking": 75
     },
     {
         "name": "Grpc.Tools",
         "version": "2.86.0",
         "description": "gRPC and Protocol Buffer compiler for C# projects",
-        "downloads": "442,720,107",
+        "downloads": "443,987,219",
         "ranking": 76
     },
     {
         "name": "SharpCompress",
         "version": "0.50.12",
         "description": "SharpCompress is a compression library for NET 4.8/NET Standard 2.0/NET Standard 2.1/NET 5.0/NET 6.0/NET 7.0/NET 8.0/NET 9.0/NET 10.0 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar...\r\nMore information",
-        "downloads": "428,247,040",
+        "downloads": "429,098,845",
         "ranking": 77
     },
     {
         "name": "SkiaSharp",
         "version": "4.159.0",
         "description": "SkiaSharp is a cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics Library.\nIt provides a comprehensive 2D API that can be used across mobile, server and desktop models to render...\r\nMore information",
-        "downloads": "421,681,481",
+        "downloads": "423,355,860",
         "ranking": 78
     },
     {
         "name": "SSH.NET",
         "version": "2026.0.1",
         "description": "SSH.NET is a Secure Shell (SSH) library for .NET, optimized for parallelism.",
-        "downloads": "421,673,747",
+        "downloads": "423,263,778",
         "ranking": 79
     },
     {
         "name": "AngleSharp",
         "version": "1.11.1",
         "description": "AngleSharp is the ultimate angle brackets parser library. It parses HTML5, CSS3, and XML to construct a DOM based on the official W3C specification.",
-        "downloads": "408,921,705",
+        "downloads": "410,658,645",
         "ranking": 80
     },
     {
         "name": "MongoDB.Driver.Core",
         "version": "2.30.0",
         "description": "Core Component of the Official MongoDB .NET Driver.",
-        "downloads": "405,993,207",
+        "downloads": "406,250,816",
         "ranking": 81
     },
     {
         "name": "HtmlAgilityPack",
         "version": "1.13.1",
         "description": "This is an agile HTML parser that builds a read/write DOM and supports plain XPATH or XSLT (you actually don't HAVE to understand XPATH nor XSLT to use it, don't worry...). It is a .NET code library that allows...\r\nMore information",
-        "downloads": "400,712,740",
+        "downloads": "401,465,396",
         "ranking": 82
-    },
-    {
-        "name": "Swashbuckle.AspNetCore.Annotations",
-        "version": "11.0.1",
-        "description": "Provides custom attributes that can be applied to controllers, actions and models to enrich the generated Swagger",
-        "downloads": "395,912,497",
-        "ranking": 83
     },
     {
         "name": "MessagePack",
         "version": "4.1.1",
         "description": "Extremely fast MessagePack (MsgPack) serializer for C#: source-generated formatters, Native AOT and trimming support, zero-copy buffers on .NET 9+, and wire compatibility with MessagePack for C# v3. Supports...\r\nMore information",
-        "downloads": "395,398,379",
+        "downloads": "396,663,120",
+        "ranking": 83
+    },
+    {
+        "name": "Swashbuckle.AspNetCore.Annotations",
+        "version": "11.0.1",
+        "description": "Provides custom attributes that can be applied to controllers, actions and models to enrich the generated Swagger",
+        "downloads": "396,595,594",
         "ranking": 84
     },
     {
         "name": "SQLitePCLRaw.lib.e_sqlite3",
         "version": "3.53.3",
         "description": "This package contains builds of the native SQLite code for various platforms.  \n    These builds have \"e_sqlite3\" as the base name.  The first three numbers in the version number of this package indicate the...\r\nMore information",
-        "downloads": "392,285,583",
+        "downloads": "393,396,436",
         "ranking": 85
     },
     {
         "name": "AWSSDK.SQS",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - Amazon Simple Queue Service",
-        "downloads": "389,491,528",
+        "downloads": "390,328,592",
         "ranking": 86
     },
     {
         "name": "SQLitePCLRaw.bundle_e_sqlite3",
         "version": "3.0.5",
         "description": "This 'batteries-included' bundle brings in SQLitePCLRaw.core and the necessary stuff for certain common use cases.  Call SQLitePCL.Batteries.Init().",
-        "downloads": "387,261,376",
+        "downloads": "388,590,034",
         "ranking": 87
     },
     {
         "name": "Fare",
         "version": "2.2.2",
         "description": ".NET port of dk.brics.automaton - Project Fare is an effort to bring a DFA/NFA (finite-state automata) implementation from Java to .NET. There are quite a few implementations available in other languages today....\r\nMore information",
-        "downloads": "383,178,340",
+        "downloads": "383,888,348",
         "ranking": 88
     },
     {
         "name": "Google.Api.Gax",
         "version": "4.16.2",
         "description": "Support classes for Google API client libraries",
-        "downloads": "382,724,052",
+        "downloads": "383,648,430",
         "ranking": 89
     },
     {
         "name": "NodaTime",
         "version": "3.3.7",
         "description": "Noda Time is a date and time API acting as an alternative to the built-in DateTime/DateTimeOffset etc types in .NET.",
-        "downloads": "376,286,555",
+        "downloads": "377,189,051",
         "ranking": 90
     },
     {
         "name": "TimeZoneConverter",
         "version": "8.0.1",
         "description": "Lightweight library to convert quickly between IANA, Windows, and Rails time zone names.",
-        "downloads": "372,808,807",
+        "downloads": "373,586,404",
         "ranking": 91
     },
     {
         "name": "MimeKit",
         "version": "5.1.1",
         "description": "MimeKit is an Open Source library for creating and parsing MIME, S/MIME and PGP messages on desktop and mobile platforms. It also supports parsing of Unix mbox files.\n\n      As of v5.0, MimeKit is a...\r\nMore information",
-        "downloads": "371,792,135",
+        "downloads": "372,683,021",
         "ranking": 92
     },
     {
         "name": "Namotion.Reflection",
         "version": "3.5.1",
         "description": ".NET library with advanced reflection APIs like XML documentation reading, Null Reference Types (C# 8) reflection and string based type checks.",
-        "downloads": "365,381,892",
+        "downloads": "366,374,221",
         "ranking": 93
     },
     {
         "name": "Elasticsearch.Net",
         "version": "7.17.5",
         "description": "Exposes all the Elasticsearch API endpoints but leaves you in control of building the request and response bodies. \n      Comes with built in cluster failover/connection pooling support.",
-        "downloads": "365,362,195",
+        "downloads": "365,723,323",
         "ranking": 94
     },
     {
         "name": "prometheus-net",
         "version": "8.2.1",
         "description": ".NET client library for the Prometheus monitoring and alerting system",
-        "downloads": "364,385,359",
+        "downloads": "364,944,967",
         "ranking": 95
     },
     {
         "name": "NSubstitute",
         "version": "6.2.0",
         "description": "NSubstitute is a friendly substitute for .NET mocking libraries. It has a simple, succinct syntax to help developers write clearer tests. NSubstitute is designed for Arrange-Act-Assert (AAA) testing and with...\r\nMore information",
-        "downloads": "359,873,111",
+        "downloads": "360,782,162",
         "ranking": 96
     },
     {
         "name": "AutoFixture",
         "version": "4.18.1",
         "description": "AutoFixture makes it easier for developers to do Test-Driven Development by automating non-relevant Test Fixture Setup, allowing the Test Developer to focus on the essentials of each test case.",
-        "downloads": "358,874,580",
+        "downloads": "359,429,397",
         "ranking": 97
-    },
-    {
-        "name": "SixLabors.ImageSharp",
-        "version": "4.1.4",
-        "description": "A new, fully featured, fully managed, cross-platform, 2D graphics API for .NET",
-        "downloads": "354,281,239",
-        "ranking": 98
     },
     {
         "name": "MediatR.Contracts",
         "version": "2.0.1",
         "description": "Contracts package for requests, responses, and notifications",
-        "downloads": "354,214,077",
+        "downloads": "354,965,098",
+        "ranking": 98
+    },
+    {
+        "name": "SixLabors.ImageSharp",
+        "version": "4.1.4",
+        "description": "A new, fully featured, fully managed, cross-platform, 2D graphics API for .NET",
+        "downloads": "354,918,050",
         "ranking": 99
     },
     {
         "name": "Serilog.Enrichers.Environment",
         "version": "3.0.1",
         "description": "Enrich Serilog log events with properties from System.Environment.",
-        "downloads": "347,648,404",
+        "downloads": "348,374,008",
         "ranking": 100
     },
     {
         "name": "Scrutor",
         "version": "7.0.0",
         "description": "Register services using assembly scanning and a fluent API.",
-        "downloads": "346,274,098",
+        "downloads": "346,980,651",
         "ranking": 101
     },
     {
         "name": "Grpc.AspNetCore.Server",
         "version": "2.85.0",
         "description": "gRPC support for ASP.NET Core",
-        "downloads": "339,885,048",
+        "downloads": "340,946,092",
         "ranking": 102
     },
     {
         "name": "SixLabors.Fonts",
         "version": "3.2.1",
         "description": "A cross-platform library for loading and laying out fonts for processing and measuring; written in C#",
-        "downloads": "332,195,048",
+        "downloads": "333,304,160",
         "ranking": 103
     },
     {
         "name": "MessagePack.Annotations",
         "version": "4.1.1",
         "description": "Migration shim for MessagePack v3 code: the attributes now live in the MessagePack package and this package type-forwards to it. Reference MessagePack directly in new projects.",
-        "downloads": "331,488,526",
+        "downloads": "332,474,139",
         "ranking": 104
     },
     {
         "name": "FluentValidation.AspNetCore",
         "version": "11.3.1",
         "description": "AspNetCore integration for FluentValidation",
-        "downloads": "329,870,605",
+        "downloads": "330,272,940",
         "ranking": 105
     },
     {
         "name": "SQLitePCLRaw.provider.e_sqlite3",
         "version": "3.0.5",
         "description": "SQLitePCLRaw is a Portable Class Library (PCL) for low-level (raw) access to SQLite.  Packages named 'SQLitePCLRaw.provider.*' (like this one) are 'plugins' that allow SQLitePCLRaw.core to access the native...\r\nMore information",
-        "downloads": "328,269,453",
+        "downloads": "329,540,407",
         "ranking": 106
     },
     {
         "name": "AWSSDK.Extensions.NETCore.Setup",
         "version": "4.1.100",
         "description": "Extensions for the AWS SDK for .NET to integrate with .NET Core configuration and dependency injection frameworks.",
-        "downloads": "326,841,998",
+        "downloads": "327,541,195",
         "ranking": 107
     },
     {
         "name": "ZstdSharp.Port",
         "version": "0.9.1",
         "description": "Port of zstd compression library to c#",
-        "downloads": "323,078,817",
+        "downloads": "324,044,924",
         "ranking": 108
     },
     {
         "name": "Ecng.Collections",
         "version": "1.0.318",
         "description": "Ecng system framework",
-        "downloads": "322,156,737",
+        "downloads": "322,158,767",
         "ranking": 109
     },
     {
         "name": "SkiaSharp.NativeAssets.Win32",
         "version": "4.159.0",
         "description": "SkiaSharp.NativeAssets.Win32 provides native runtime assets for SkiaSharp.",
-        "downloads": "320,465,885",
+        "downloads": "321,928,739",
         "ranking": 110
     },
     {
         "name": "SkiaSharp.NativeAssets.macOS",
         "version": "4.159.0",
         "description": "SkiaSharp.NativeAssets.macOS provides native runtime assets for SkiaSharp.",
-        "downloads": "318,783,146",
+        "downloads": "320,232,430",
         "ranking": 111
     },
     {
         "name": "MailKit",
         "version": "5.1.1",
         "description": "MailKit is an Open Source cross-platform .NET mail-client library that is based on MimeKit and optimized for mobile devices.\n\nFeatures include:\n* HTTP, Socks4, Socks4a and Socks5 proxy support.\n* SASL...\r\nMore information",
-        "downloads": "312,699,456",
+        "downloads": "313,507,619",
         "ranking": 112
     },
     {
         "name": "Confluent.Kafka",
         "version": "2.16.0",
         "description": "Confluent's .NET Client for Apache Kafka",
-        "downloads": "307,314,918",
+        "downloads": "307,989,197",
         "ranking": 113
     },
     {
         "name": "MongoDB.Libmongocrypt",
         "version": "1.12.0",
         "description": "Libmongocrypt wrapper for the .NET driver.",
-        "downloads": "306,741,667",
+        "downloads": "306,967,986",
         "ranking": 114
     },
     {
         "name": "protobuf-net",
         "version": "3.4.52",
         "description": "Provides simple access to fast and efficient \"Protocol Buffers\" serialization from .NET applications",
-        "downloads": "305,143,662",
+        "downloads": "305,771,097",
         "ranking": 115
-    },
-    {
-        "name": "EO.WebBrowser",
-        "version": "26.3.89",
-        "description": "EO.WebBrowser is a .NET browser engine based on Google's Chrome project. It packs a full featured browser engine inside .NET DLLs that have zero external dependency. It also offers many advanced features such...\r\nMore information",
-        "downloads": "304,727,376",
-        "ranking": 116
     },
     {
         "name": "Bogus",
         "version": "35.6.5",
         "description": "A simple and sane data generator for populating objects that supports different locales. A delightful port of the famed faker.js and inspired by FluentValidation. Use Bogus to create UIs with fake data or seed...\r\nMore information",
-        "downloads": "304,515,923",
+        "downloads": "304,993,926",
+        "ranking": 116
+    },
+    {
+        "name": "EO.WebBrowser",
+        "version": "26.3.89",
+        "description": "EO.WebBrowser is a .NET browser engine based on Google's Chrome project. It packs a full featured browser engine inside .NET DLLs that have zero external dependency. It also offers many advanced features such...\r\nMore information",
+        "downloads": "304,792,145",
         "ranking": 117
     },
     {
         "name": "StyleCop.Analyzers",
         "version": "1.3.180",
         "description": "An implementation of StyleCop's rules using Roslyn analyzers and code fixes",
-        "downloads": "301,166,359",
+        "downloads": "301,658,697",
         "ranking": 118
     },
     {
         "name": "Grpc.Core",
         "version": "2.46.6",
         "description": "C# implementation of gRPC based on native gRPC C-core library.\n\nNote that the Grpc.Core implementation of gRPC for C# is in maintenance mode and will be replaced by grpc-dotnet in the future.\nSee...\r\nMore information",
-        "downloads": "297,260,045",
+        "downloads": "297,580,974",
         "ranking": 119
     },
     {
         "name": "librdkafka.redist",
         "version": "2.16.0",
         "description": "The Apache Kafka C/C++ client library - redistributable",
-        "downloads": "296,556,294",
+        "downloads": "297,174,993",
         "ranking": 120
     },
     {
         "name": "AWSSDK.SecretsManager",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - AWS Secrets Manager",
-        "downloads": "293,040,380",
+        "downloads": "293,732,509",
         "ranking": 121
     },
     {
         "name": "MySqlConnector",
         "version": "3.0.0",
         "description": "A truly async MySQL ADO.NET provider, supporting MySQL Server, MariaDB, Amazon Aurora, Azure Database for MySQL, Google Cloud SQL, and more.",
-        "downloads": "288,387,610",
+        "downloads": "288,910,383",
         "ranking": 122
     },
     {
         "name": "NetTopologySuite",
         "version": "2.6.0",
         "description": "The NTS Topology Suite is an API for modelling and manipulating 2-dimensional linear geometry. It provides numerous geometric predicates and functions. NTS conforms to the Simple Features Specification.",
-        "downloads": "286,974,370",
+        "downloads": "287,819,326",
         "ranking": 123
     },
     {
         "name": "CommandLineParser",
         "version": "2.9.1",
         "description": "Terse syntax C# command line parser for .NET.  For FSharp support see CommandLineParser.FSharp.  The Command Line Parser Library offers to CLR applications a clean and concise API for manipulating command line...\r\nMore information",
-        "downloads": "286,636,817",
+        "downloads": "287,110,972",
         "ranking": 124
     },
     {
         "name": "coverlet.msbuild",
         "version": "10.1.1",
         "description": "Coverlet is a cross platform code coverage library for .NET, with support for line, branch and method coverage.",
-        "downloads": "286,328,802",
+        "downloads": "286,745,530",
         "ranking": 125
     },
     {
         "name": "AWSSDK.DynamoDBv2",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - Amazon DynamoDB",
-        "downloads": "285,185,931",
+        "downloads": "285,610,514",
         "ranking": 126
     },
     {
         "name": "Autofac.Extensions.DependencyInjection",
         "version": "11.0.3",
         "description": "Autofac implementation of the interfaces in Microsoft.Extensions.DependencyInjection.Abstractions, the .NET Framework dependency injection abstraction.",
-        "downloads": "278,827,726",
+        "downloads": "279,279,069",
         "ranking": 127
     },
     {
         "name": "MassTransit",
         "version": "9.3.1",
         "description": "MassTransit provides a developer-focused, modern platform for creating distributed applications without complexity.",
-        "downloads": "277,403,696",
+        "downloads": "277,944,991",
         "ranking": 128
     },
     {
         "name": "NLog.Extensions.Logging",
         "version": "6.3.0",
         "description": "NLog LoggerProvider for Microsoft.Extensions.Logging for logging in .NET Standard libraries and .NET Core applications.\n\nFor ASP.NET Core, check: https://www.nuget.org/packages/NLog.Web.AspNetCore",
-        "downloads": "275,141,588",
+        "downloads": "275,577,105",
         "ranking": 129
     },
     {
         "name": "OpenTelemetry.Instrumentation.Runtime",
-        "version": "1.21.0",
+        "version": "1.22.0",
         "description": ".NET runtime instrumentation for OpenTelemetry .NET.",
-        "downloads": "273,784,488",
+        "downloads": "275,150,490",
         "ranking": 130
     },
     {
         "name": "jQuery",
         "version": "3.7.1",
         "description": "jQuery is a new kind of JavaScript Library.\n        jQuery is a fast and concise JavaScript Library that simplifies HTML document traversing, event handling, animating, and Ajax interactions for rapid web...\r\nMore information",
-        "downloads": "273,769,044",
+        "downloads": "273,988,032",
         "ranking": 131
     },
     {
         "name": "SendGrid",
         "version": "9.29.3",
         "description": "C# client library and examples for using Twilio SendGrid API's to send mail and access Web API v3 endpoints with .NET Standard 1.3 and .NET Core support.",
-        "downloads": "272,065,048",
+        "downloads": "272,574,574",
         "ranking": 132
     },
     {
         "name": "Google.Api.CommonProtos",
         "version": "2.17.0",
         "description": "Common Protocol Buffer messages for Google APIs",
-        "downloads": "271,779,512",
+        "downloads": "272,437,432",
         "ranking": 133
     },
     {
         "name": "ClosedXML",
         "version": "0.105.1",
         "description": "See release notes https://github.com/ClosedXML/ClosedXML/releases/tag/0.105.1 ClosedXML is a .NET library for reading, manipulating and writing Excel 2007+ (.xlsx, .xlsm) files. It aims to provide an intuitive...\r\nMore information",
-        "downloads": "271,012,572",
+        "downloads": "271,922,065",
         "ranking": 134
     },
     {
         "name": "Serilog.Enrichers.Thread",
         "version": "4.0.0",
         "description": "Enrich Serilog events with properties from the current thread.",
-        "downloads": "263,204,537",
+        "downloads": "263,734,352",
         "ranking": 135
     },
     {
         "name": "Grpc.AspNetCore.Server.ClientFactory",
         "version": "2.85.0",
         "description": "HttpClientFactory integration the for gRPC .NET client when running in ASP.NET Core",
-        "downloads": "261,097,187",
+        "downloads": "261,962,797",
         "ranking": 136
-    },
-    {
-        "name": "AWSSDK.SimpleNotificationService",
-        "version": "4.1.100",
-        "description": "The Amazon Web Services SDK for .NET - Amazon Simple Notification Service",
-        "downloads": "260,700,089",
-        "ranking": 137
     },
     {
         "name": "Snappier",
         "version": "1.3.3",
         "description": "A near-C++ performance implementation of the Snappy compression algorithm for .NET. Snappier is ported to C# directly\n      from the official C++ implementation, with the addition of support for the framed...\r\nMore information",
-        "downloads": "260,545,225",
+        "downloads": "261,409,223",
+        "ranking": 137
+    },
+    {
+        "name": "AWSSDK.SimpleNotificationService",
+        "version": "4.1.100",
+        "description": "The Amazon Web Services SDK for .NET - Amazon Simple Notification Service",
+        "downloads": "261,273,014",
         "ranking": 138
     },
     {
         "name": "Grpc.AspNetCore",
         "version": "2.85.0",
         "description": "gRPC meta-package for ASP.NET Core",
-        "downloads": "258,188,120",
+        "downloads": "259,071,764",
         "ranking": 139
-    },
-    {
-        "name": "AWSSDK.SimpleSystemsManagement",
-        "version": "4.1.100",
-        "description": "The Amazon Web Services SDK for .NET - Amazon Simple Systems Manager (SSM)",
-        "downloads": "252,681,802",
-        "ranking": 140
     },
     {
         "name": "Polly.Extensions",
         "version": "8.9.1",
         "description": "Polly.Extensions adds support for dependency injection and telemetry for the Polly.Core library.",
-        "downloads": "252,184,664",
+        "downloads": "253,830,307",
+        "ranking": 140
+    },
+    {
+        "name": "AWSSDK.SimpleSystemsManagement",
+        "version": "4.1.100",
+        "description": "The Amazon Web Services SDK for .NET - Amazon Simple Systems Manager (SSM)",
+        "downloads": "253,185,050",
         "ranking": 141
     },
     {
         "name": "Serilog.Sinks.Async",
         "version": "2.2.0",
         "description": "Asynchronous sink wrapper for Serilog.",
-        "downloads": "252,163,161",
+        "downloads": "252,629,438",
         "ranking": 142
     },
     {
         "name": "ExcelNumberFormat",
         "version": "1.2.0",
         "description": ".NET library to parse ECMA-376 number format strings and format values like Excel and other spreadsheet softwares.",
-        "downloads": "251,332,023",
+        "downloads": "252,224,049",
         "ranking": 143
     },
     {
         "name": "NewRelic.Agent.Api",
-        "version": "10.59.0",
+        "version": "10.59.1",
         "description": "The New Relic .NET Agent API supports custom error and metric reporting, custom transaction parameters, custom instrumentation of methods with attributes, and more. If the agent is not installed or is disabled,...\r\nMore information",
-        "downloads": "243,141,463",
+        "downloads": "243,400,736",
         "ranking": 144
-    },
-    {
-        "name": "NSwag.Core",
-        "version": "14.8.0",
-        "description": "NSwag: The OpenAPI/Swagger API toolchain for .NET and TypeScript",
-        "downloads": "240,547,042",
-        "ranking": 145
     },
     {
         "name": "Google.Api.Gax.Rest",
         "version": "4.16.2",
         "description": "Common Protocol Buffer messages for Google APIs",
-        "downloads": "240,493,238",
+        "downloads": "241,106,792",
+        "ranking": 145
+    },
+    {
+        "name": "NSwag.Core",
+        "version": "14.8.0",
+        "description": "NSwag: The OpenAPI/Swagger API toolchain for .NET and TypeScript",
+        "downloads": "241,089,156",
         "ranking": 146
     },
     {
         "name": "Remotion.Linq",
         "version": "2.2.0",
         "description": "re-linq Frontend: A foundation for parsing LINQ expression trees and generating queries in SQL or other languages.\nKey features:\n- Transforms expression trees into abstract syntax trees resemblying LINQ query...\r\nMore information",
-        "downloads": "234,716,711",
+        "downloads": "234,865,685",
         "ranking": 147
     },
     {
         "name": "NCrontab.Signed",
         "version": "3.4.0",
         "description": "NCrontab is crontab for all .NET runtimes supported by .NET Standard 1.0. It provides parsing and formatting of crontab expressions as well as calculation of occurrences of time based on a schedule expressed in...\r\nMore information",
-        "downloads": "231,825,613",
+        "downloads": "232,215,989",
         "ranking": 148
     },
     {
         "name": "Nito.Disposables",
         "version": "2.5.0",
         "description": "IDisposable and IAsyncDisposable helper types.",
-        "downloads": "229,396,006",
+        "downloads": "229,734,117",
         "ranking": 149
-    },
-    {
-        "name": "EPPlus",
-        "version": "8.7.4",
-        "description": "A spreadsheet library for .NET framework and .NET core",
-        "downloads": "225,483,745",
-        "ranking": 150
     },
     {
         "name": "OpenTelemetry.Exporter.Console",
         "version": "1.22.0",
         "description": "Console exporter for OpenTelemetry .NET",
-        "downloads": "225,304,888",
+        "downloads": "225,987,221",
+        "ranking": 150
+    },
+    {
+        "name": "EPPlus",
+        "version": "8.7.4",
+        "description": "A spreadsheet library for .NET framework and .NET core",
+        "downloads": "225,773,103",
         "ranking": 151
     },
     {
         "name": "Hangfire.AspNetCore",
         "version": "1.8.25",
         "description": "ASP.NET Core support for Hangfire, a background job framework for .NET applications.",
-        "downloads": "222,494,859",
+        "downloads": "223,012,601",
         "ranking": 152
     },
     {
         "name": "Polly.RateLimiting",
         "version": "8.9.1",
         "description": "Polly.RateLimiting is a .NET resilience and transient-fault-handling library that allows developers to express resilience strategies using a Rate Limiter in a fluent and thread-safe manner.",
-        "downloads": "220,937,338",
+        "downloads": "222,397,640",
         "ranking": 153
     },
     {
         "name": "Amazon.Lambda.Core",
         "version": "3.4.0",
         "description": "Amazon Lambda .NET Core support - Core package.",
-        "downloads": "219,829,617",
+        "downloads": "220,295,150",
         "ranking": 154
     },
     {
         "name": "Swashbuckle.AspNetCore.Newtonsoft",
         "version": "11.0.1",
         "description": "Swagger Generator opt-in component to support Newtonsoft.Json serializer behaviors",
-        "downloads": "219,668,891",
+        "downloads": "220,010,639",
         "ranking": 155
     },
     {
         "name": "Google.Api.Gax.Grpc",
         "version": "4.16.2",
         "description": "Additional support classes for Google gRPC API client libraries",
-        "downloads": "219,008,011",
+        "downloads": "219,652,427",
         "ranking": 156
     },
     {
         "name": "Refit",
         "version": "18.2.1",
         "description": "Type-safe REST API clients for .NET, generated from annotated interfaces with build-time source generation, direct request construction, System.Text.Json defaults, and support for trimming and AOT.",
-        "downloads": "218,033,609",
+        "downloads": "218,488,580",
         "ranking": 157
     },
     {
         "name": "DocumentFormat.OpenXml.Framework",
         "version": "3.5.1",
         "description": "The Open XML SDK provides tools for working with Office Word, Excel, and PowerPoint documents. It supports scenarios such as:\n\n- High-performance generation of word-processing documents, spreadsheets, and...\r\nMore information",
-        "downloads": "216,742,775",
+        "downloads": "218,044,147",
         "ranking": 158
     },
     {
         "name": "Nito.AsyncEx.Tasks",
         "version": "5.1.2",
         "description": "Common helper methods for tasks as used in asynchronous programming.",
-        "downloads": "212,359,932",
+        "downloads": "212,675,413",
         "ranking": 159
     },
     {
         "name": "Serilog.Exceptions",
         "version": "8.4.0",
         "description": "Log exception details and custom properties that are not output in Exception.ToString().",
-        "downloads": "208,944,693",
+        "downloads": "209,292,494",
         "ranking": 160
     },
     {
         "name": "Quartz",
         "version": "4.10.0",
         "description": "Quartz.NET job scheduler - cron, calendar and interval triggers, clustering over a persistent job store, and Microsoft.Extensions hosting, logging, options and dependency injection throughout. The core package:...\r\nMore information",
-        "downloads": "207,897,801",
+        "downloads": "208,333,469",
         "ranking": 161
     },
     {
         "name": "AngleSharp.Css",
         "version": "1.6.0",
         "description": "Extends the CSSOM from the core AngleSharp library.",
-        "downloads": "204,329,407",
+        "downloads": "205,229,336",
         "ranking": 162
+    },
+    {
+        "name": "starkbank-ecdsa",
+        "version": "2.0.0",
+        "description": "Pure C# implementation of the Elliptic Curve Digital Signature Algorithm (ECDSA) by Stark Bank",
+        "downloads": "202,542,697",
+        "ranking": 163
     },
     {
         "name": "WebGrease",
         "version": "1.6.0",
         "description": "Web Grease is a suite of tools for optimizing javascript, css files and images.",
-        "downloads": "202,127,972",
-        "ranking": 163
-    },
-    {
-        "name": "starkbank-ecdsa",
-        "version": "1.3.3",
-        "description": "Pure C# implementation of the Elliptic Curve Digital Signature Algorithm (ECDSA) by Stark Bank",
-        "downloads": "202,099,322",
+        "downloads": "202,283,130",
         "ranking": 164
-    },
-    {
-        "name": "NEST",
-        "version": "7.17.5",
-        "description": "Strongly typed interface to Elasticsearch. Fluent and classic object initializer mappings of requests and \n      responses. Uses and exposes Elasticsearch.Net.",
-        "downloads": "199,894,338",
-        "ranking": 165
     },
     {
         "name": "prometheus-net.AspNetCore",
         "version": "8.2.1",
         "description": "ASP.NET Core middleware and stand-alone Kestrel server for exporting metrics to Prometheus",
-        "downloads": "199,755,022",
+        "downloads": "200,091,501",
+        "ranking": 165
+    },
+    {
+        "name": "NEST",
+        "version": "7.17.5",
+        "description": "Strongly typed interface to Elasticsearch. Fluent and classic object initializer mappings of requests and \n      responses. Uses and exposes Elasticsearch.Net.",
+        "downloads": "200,077,793",
         "ranking": 166
     },
     {
         "name": "Asp.Versioning.Http",
         "version": "10.2.3",
         "description": "A service API versioning library for Microsoft ASP.NET Core.",
-        "downloads": "197,519,433",
+        "downloads": "198,292,423",
         "ranking": 167
     },
     {
         "name": "Asp.Versioning.Abstractions",
         "version": "10.2.1",
         "description": "The abstractions library for API versioning.",
-        "downloads": "197,237,231",
+        "downloads": "198,003,368",
         "ranking": 168
-    },
-    {
-        "name": "Selenium.WebDriver",
-        "version": "4.55.0",
-        "description": "Selenium is a set of different software tools each with a different approach to supporting browser automation. These tools are highly flexible, allowing many options for locating and manipulating elements...\r\nMore information",
-        "downloads": "197,236,131",
-        "ranking": 169
     },
     {
         "name": "NUnit.Analyzers",
         "version": "4.16.0",
         "description": "This package includes analyzers and code fixes for test projects using NUnit 3+. The analyzers will mark wrong usages when writing tests, and the code fixes can be used to used to correct these usages. They...\r\nMore information",
-        "downloads": "196,923,094",
+        "downloads": "197,435,179",
+        "ranking": 169
+    },
+    {
+        "name": "Selenium.WebDriver",
+        "version": "4.55.0",
+        "description": "Selenium is a set of different software tools each with a different approach to supporting browser automation. These tools are highly flexible, allowing many options for locating and manipulating elements...\r\nMore information",
+        "downloads": "197,415,967",
         "ranking": 170
     },
     {
         "name": "MassTransit.Abstractions",
         "version": "9.3.1",
         "description": "MassTransit provides a developer-focused, modern platform for creating distributed applications without complexity.",
-        "downloads": "196,733,178",
+        "downloads": "197,232,260",
         "ranking": 171
     },
     {
         "name": "Antlr",
         "version": "3.5.0.2",
         "description": "ANother Tool for Language Recognition, is a language tool that provides a framework for constructing recognizers, interpreters, compilers, and translators from grammatical descriptions containing actions in a...\r\nMore information",
-        "downloads": "196,539,015",
+        "downloads": "196,696,273",
         "ranking": 172
-    },
-    {
-        "name": "NLog.Web.AspNetCore",
-        "version": "6.3.0",
-        "description": "Integrates NLog as provider for Microsoft.Extensions.Logging, and provides NLog LayoutRenderers to enrich logging output with details from HttpContext.",
-        "downloads": "194,714,284",
-        "ranking": 173
     },
     {
         "name": "Grpc.Auth",
         "version": "2.85.0",
         "description": "gRPC C# Authentication Library",
-        "downloads": "194,590,805",
+        "downloads": "195,029,033",
+        "ranking": 173
+    },
+    {
+        "name": "NLog.Web.AspNetCore",
+        "version": "6.3.0",
+        "description": "Integrates NLog as provider for Microsoft.Extensions.Logging, and provides NLog LayoutRenderers to enrich logging output with details from HttpContext.",
+        "downloads": "195,026,572",
         "ranking": 174
     },
     {
         "name": "KubernetesClient",
         "version": "21.0.41",
         "description": "Client library for the Kubernetes open source container orchestrator.",
-        "downloads": "192,735,975",
+        "downloads": "193,358,059",
         "ranking": 175
     },
     {
         "name": "Flurl",
         "version": "4.0.0",
         "description": "A fluent, portable URL builder. To make HTTP calls off the fluent chain, check out Flurl.Http.",
-        "downloads": "192,560,601",
+        "downloads": "192,843,915",
         "ranking": 176
     },
     {
         "name": "DiffEngine",
         "version": "21.2.4",
         "description": "Launches diff tools based on file extensions. Designed to be consumed by snapshot testing libraries.",
-        "downloads": "191,737,050",
+        "downloads": "192,359,814",
         "ranking": 177
     },
     {
         "name": "Polly.Contrib.WaitAndRetry",
         "version": "1.1.1",
         "description": "Polly.Contrib.WaitAndRetry is an extension library for Polly containing helper methods for a variety of wait-and-retry strategies.",
-        "downloads": "191,715,557",
+        "downloads": "192,061,316",
         "ranking": 178
     },
     {
         "name": "Asp.Versioning.Mvc",
         "version": "10.2.1",
         "description": "A service API versioning library for Microsoft ASP.NET Core MVC.",
-        "downloads": "189,848,372",
+        "downloads": "190,574,084",
         "ranking": 179
     },
     {
         "name": "AspNetCore.HealthChecks.UI.Client",
         "version": "9.0.0",
         "description": "HealthChecks.UI.Client contains some mandatory abstractions to work with HealthChecks.UI.",
-        "downloads": "188,465,663",
+        "downloads": "188,848,106",
         "ranking": 180
     },
     {
         "name": "Humanizer",
         "version": "3.0.10",
         "description": "Humanizer meets all your .NET needs for manipulating and displaying strings, enums, dates, times, timespans, numbers and quantities",
-        "downloads": "186,464,936",
+        "downloads": "186,900,369",
         "ranking": 181
     },
     {
         "name": "EmptyFiles",
         "version": "8.20.1",
         "description": "A collection of minimal binary files.",
-        "downloads": "185,266,152",
+        "downloads": "185,867,672",
         "ranking": 182
     },
     {
         "name": "Humanizer.Core.uk",
         "version": "3.0.10",
         "description": "Humanizer Locale Ukrainian (uk)",
-        "downloads": "185,177,981",
+        "downloads": "185,607,443",
         "ranking": 183
     },
     {
         "name": "protobuf-net.Core",
         "version": "3.4.52",
         "description": "The protobuf-net serialization engine and build-time tooling; most projects should reference protobuf-net, which adds the runtime type model",
-        "downloads": "184,728,752",
+        "downloads": "185,255,651",
         "ranking": 184
     },
     {
         "name": "AspNetCore.HealthChecks.UI.Core",
         "version": "9.0.0",
         "description": "HealthChecks.UI.Core package containing builder and model definitions",
-        "downloads": "183,761,337",
+        "downloads": "184,156,808",
         "ranking": 185
     },
     {
         "name": "Nito.Collections.Deque",
         "version": "1.2.1",
         "description": "A double-ended queue.",
-        "downloads": "183,328,608",
+        "downloads": "183,590,032",
         "ranking": 186
     },
     {
         "name": "Humanizer.Core.fr",
         "version": "3.0.10",
         "description": "Humanizer Locale French (fr)",
-        "downloads": "183,136,220",
+        "downloads": "183,570,267",
         "ranking": 187
     },
     {
         "name": "Humanizer.Core.de",
         "version": "3.0.10",
         "description": "Humanizer Locale German (de)",
-        "downloads": "182,953,654",
+        "downloads": "183,387,795",
         "ranking": 188
     },
     {
         "name": "Humanizer.Core.es",
         "version": "3.0.10",
         "description": "Humanizer Locale Spanish (es)",
-        "downloads": "182,767,460",
+        "downloads": "183,200,481",
         "ranking": 189
     },
     {
         "name": "Humanizer.Core.ru",
         "version": "3.0.10",
         "description": "Humanizer Locale Russian (ru)",
-        "downloads": "182,328,679",
+        "downloads": "182,757,682",
         "ranking": 190
     },
     {
         "name": "Humanizer.Core.pt",
         "version": "3.0.10",
         "description": "Humanizer Locale Portuguese (pt)",
-        "downloads": "182,030,519",
+        "downloads": "182,461,318",
         "ranking": 191
-    },
-    {
-        "name": "Cake.Tool",
-        "version": "7.1.0",
-        "description": "The Cake .NET Tool.",
-        "downloads": "181,910,608",
-        "ranking": 192
     },
     {
         "name": "Humanizer.Core.zh-CN",
         "version": "3.0.10",
         "description": "Humanizer Locale Chinese (China) (zh-CN)",
-        "downloads": "181,750,639",
-        "ranking": 193
+        "downloads": "182,178,957",
+        "ranking": 192
     },
     {
         "name": "Humanizer.Core.it",
         "version": "3.0.10",
         "description": "Humanizer Locale Italian (it)",
-        "downloads": "181,669,546",
-        "ranking": 194
+        "downloads": "182,098,907",
+        "ranking": 193
     },
     {
         "name": "Humanizer.Core.nl",
         "version": "3.0.10",
         "description": "Humanizer Locale Dutch (nl)",
-        "downloads": "181,623,183",
+        "downloads": "182,051,964",
+        "ranking": 194
+    },
+    {
+        "name": "Cake.Tool",
+        "version": "7.1.0",
+        "description": "The Cake .NET Tool.",
+        "downloads": "182,038,733",
         "ranking": 195
     },
     {
         "name": "Humanizer.Core.zh-Hans",
         "version": "3.0.10",
         "description": "Humanizer Locale Chinese (zh-Hans)",
-        "downloads": "181,479,415",
+        "downloads": "181,907,216",
         "ranking": 196
     },
     {
         "name": "Humanizer.Core.zh-Hant",
         "version": "3.0.10",
         "description": "Humanizer Locale Chinese (zh-Hant)",
-        "downloads": "181,442,178",
+        "downloads": "181,870,063",
         "ranking": 197
     },
     {
         "name": "Humanizer.Core.pl",
         "version": "3.0.10",
         "description": "Humanizer Locale Polish (pl)",
-        "downloads": "181,397,698",
+        "downloads": "181,826,470",
         "ranking": 198
     },
     {
         "name": "Humanizer.Core.ja",
         "version": "3.0.10",
         "description": "Humanizer Locale Japanese (ja)",
-        "downloads": "181,322,457",
+        "downloads": "181,750,415",
         "ranking": 199
     },
     {
         "name": "Humanizer.Core.sv",
         "version": "3.0.10",
         "description": "Humanizer Locale Swedish (sv)",
-        "downloads": "181,262,416",
+        "downloads": "181,690,994",
         "ranking": 200
     },
     {
         "name": "Humanizer.Core.cs",
         "version": "3.0.10",
         "description": "Humanizer Locale Czech (cs)",
-        "downloads": "181,196,881",
+        "downloads": "181,624,876",
         "ranking": 201
     },
     {
         "name": "Humanizer.Core.da",
         "version": "3.0.10",
         "description": "Humanizer Locale Danish (da)",
-        "downloads": "181,182,924",
+        "downloads": "181,610,775",
         "ranking": 202
     },
     {
         "name": "Humanizer.Core.id",
         "version": "3.0.10",
         "description": "Humanizer Locale Indonesian (id)",
-        "downloads": "181,180,144",
+        "downloads": "181,608,012",
         "ranking": 203
     },
     {
         "name": "Humanizer.Core.tr",
         "version": "3.0.10",
         "description": "Humanizer Locale Turkish (tr)",
-        "downloads": "181,172,815",
+        "downloads": "181,600,929",
         "ranking": 204
     },
     {
         "name": "Humanizer.Core.hr",
         "version": "3.0.10",
         "description": "Humanizer Locale Croatian (hr)",
-        "downloads": "181,145,311",
+        "downloads": "181,573,019",
         "ranking": 205
     },
     {
         "name": "Humanizer.Core.he",
         "version": "3.0.10",
         "description": "Humanizer Locale Hebrew (he)",
-        "downloads": "181,144,916",
+        "downloads": "181,572,602",
         "ranking": 206
     },
     {
         "name": "Humanizer.Core.ro",
         "version": "3.0.10",
         "description": "Humanizer Locale Romanian (ro)",
-        "downloads": "181,128,233",
+        "downloads": "181,556,193",
         "ranking": 207
     },
     {
         "name": "Humanizer.Core.el",
         "version": "3.0.10",
         "description": "Humanizer Locale Greek (el)",
-        "downloads": "181,123,476",
+        "downloads": "181,551,210",
         "ranking": 208
-    },
-    {
-        "name": "Humanizer.Core.fa",
-        "version": "3.0.10",
-        "description": "Humanizer Locale Persian (fa)",
-        "downloads": "181,108,806",
-        "ranking": 209
     },
     {
         "name": "Humanizer.Core.ar",
         "version": "3.0.10",
         "description": "Humanizer Locale Arabic (ar)",
-        "downloads": "181,108,696",
+        "downloads": "181,536,857",
+        "ranking": 209
+    },
+    {
+        "name": "Humanizer.Core.fa",
+        "version": "3.0.10",
+        "description": "Humanizer Locale Persian (fa)",
+        "downloads": "181,536,452",
         "ranking": 210
     },
     {
         "name": "Humanizer.Core.hu",
         "version": "3.0.10",
         "description": "Humanizer Locale Hungarian (hu)",
-        "downloads": "181,105,738",
+        "downloads": "181,533,511",
         "ranking": 211
     },
     {
         "name": "Humanizer.Core.nb",
         "version": "3.0.10",
         "description": "Humanizer Locale Norwegian Bokmål (nb)",
-        "downloads": "181,080,414",
+        "downloads": "181,508,377",
         "ranking": 212
     },
     {
         "name": "Humanizer.Core.sk",
         "version": "3.0.10",
         "description": "Humanizer Locale Slovak (sk)",
-        "downloads": "181,029,391",
+        "downloads": "181,457,365",
         "ranking": 213
     },
     {
         "name": "Humanizer.Core.uz-Cyrl-UZ",
         "version": "3.0.10",
         "description": "Humanizer Locale Uzbek (Cyrillic, Uzbekistan) (uz-Cyrl-UZ)",
-        "downloads": "181,015,866",
+        "downloads": "181,443,600",
         "ranking": 214
     },
     {
         "name": "Humanizer.Core.sl",
         "version": "3.0.10",
         "description": "Humanizer Locale Slovenian (sl)",
-        "downloads": "180,993,261",
+        "downloads": "181,421,040",
         "ranking": 215
     },
     {
         "name": "Humanizer.Core.bg",
         "version": "3.0.10",
         "description": "Humanizer Locale Bulgarian (bg)",
-        "downloads": "180,979,058",
+        "downloads": "181,406,521",
         "ranking": 216
     },
     {
         "name": "Humanizer.Core.sr-Latn",
         "version": "3.0.10",
         "description": "Humanizer Locale Serbian (sr-Latn)",
-        "downloads": "180,977,711",
+        "downloads": "181,405,627",
         "ranking": 217
     },
     {
         "name": "Humanizer.Core.vi",
         "version": "3.0.10",
         "description": "Humanizer Locale Vietnamese (vi)",
-        "downloads": "180,973,337",
+        "downloads": "181,401,075",
         "ranking": 218
     },
     {
         "name": "Humanizer.Core.sr",
         "version": "3.0.10",
         "description": "Humanizer Locale Serbian (sr)",
-        "downloads": "180,966,249",
+        "downloads": "181,394,092",
         "ranking": 219
     },
     {
         "name": "Humanizer.Core.uz-Latn-UZ",
         "version": "3.0.10",
         "description": "Humanizer Locale Uzbek (Latin, Uzbekistan) (uz-Latn-UZ)",
-        "downloads": "180,963,984",
+        "downloads": "181,391,539",
         "ranking": 220
     },
     {
         "name": "Humanizer.Core.af",
         "version": "3.0.10",
         "description": "Humanizer Locale Afrikaans (af)",
-        "downloads": "180,841,416",
+        "downloads": "181,268,698",
         "ranking": 221
     },
     {
         "name": "Humanizer.Core.lv",
         "version": "3.0.10",
         "description": "Humanizer Locale Latvian (lv)",
-        "downloads": "180,273,937",
+        "downloads": "180,701,602",
         "ranking": 222
     },
     {
         "name": "Serilog.Expressions",
         "version": "5.1.1",
         "description": "An embeddable mini-language for filtering, enriching, and formatting Serilog\n      events, ideal for use with JSON or XML configuration.",
-        "downloads": "180,273,388",
+        "downloads": "180,689,304",
         "ranking": 223
     },
     {
         "name": "Nito.AsyncEx.Context",
         "version": "5.1.2",
         "description": "A single-threaded async-compatible context.",
-        "downloads": "178,417,722",
+        "downloads": "178,672,019",
         "ranking": 224
     },
     {
         "name": "Humanizer.Core.mt",
         "version": "3.0.10",
         "description": "Humanizer Locale Maltese (mt)",
-        "downloads": "177,523,665",
+        "downloads": "177,950,678",
         "ranking": 225
     },
     {
         "name": "Hangfire.SqlServer",
         "version": "1.8.25",
         "description": "SQL Server 2008+ (including Express), SQL Server LocalDB and SQL Azure storage support for Hangfire, a background job framework for .NET applications.",
-        "downloads": "176,892,777",
+        "downloads": "177,235,064",
         "ranking": 226
-    },
-    {
-        "name": "Serilog.Sinks.ApplicationInsights",
-        "version": "5.0.1",
-        "description": "Serilog sink for Application Insights.",
-        "downloads": "175,842,142",
-        "ranking": 227
     },
     {
         "name": "Testcontainers",
         "version": "4.17.0",
         "description": "Testcontainers for .NET is a library to support tests with throwaway instances of Docker containers for all compatible .NET Standard versions.",
-        "downloads": "175,255,837",
+        "downloads": "176,355,658",
+        "ranking": 227
+    },
+    {
+        "name": "Serilog.Sinks.ApplicationInsights",
+        "version": "5.0.1",
+        "description": "Serilog sink for Application Insights.",
+        "downloads": "176,099,879",
         "ranking": 228
     },
     {
         "name": "Serilog.Sinks.Seq",
         "version": "9.2.0",
         "description": "A Serilog sink that writes events to Seq using newline-delimited JSON and HTTP/HTTPS.",
-        "downloads": "174,232,696",
+        "downloads": "174,545,412",
         "ranking": 229
     },
     {
         "name": "Nito.AsyncEx.Coordination",
         "version": "5.1.2",
         "description": "Asynchronous coordination primitives.",
-        "downloads": "174,076,295",
+        "downloads": "174,318,483",
         "ranking": 230
     },
     {
         "name": "Humanizer.Core.hy",
         "version": "3.0.10",
         "description": "Humanizer Locale Armenian (hy)",
-        "downloads": "173,703,819",
+        "downloads": "174,128,323",
         "ranking": 231
     },
     {
         "name": "Humanizer.Core.nb-NO",
         "version": "2.14.1",
         "description": "Humanizer Locale Norwegian Bokmål (Norway) (nb-NO)",
-        "downloads": "172,743,111",
+        "downloads": "173,098,988",
         "ranking": 232
     },
     {
         "name": "Humanizer.Core.fi-FI",
         "version": "2.14.1",
         "description": "Humanizer Locale Finnish (Finland) (fi-FI)",
-        "downloads": "172,694,394",
+        "downloads": "173,050,102",
         "ranking": 233
-    },
-    {
-        "name": "Humanizer.Core.fr-BE",
-        "version": "2.14.1",
-        "description": "Humanizer Locale French (Belgium) (fr-BE)",
-        "downloads": "172,673,852",
-        "ranking": 234
     },
     {
         "name": "Humanizer.Core.az",
         "version": "3.0.10",
         "description": "Humanizer Locale Azerbaijani (az)",
-        "downloads": "172,608,891",
+        "downloads": "173,032,853",
+        "ranking": 234
+    },
+    {
+        "name": "Humanizer.Core.fr-BE",
+        "version": "2.14.1",
+        "description": "Humanizer Locale French (Belgium) (fr-BE)",
+        "downloads": "173,029,485",
         "ranking": 235
     },
     {
         "name": "Humanizer.Core.bn-BD",
         "version": "2.14.1",
         "description": "Humanizer Locale Bangla (Bangladesh) (bn-BD)",
-        "downloads": "172,564,555",
+        "downloads": "172,919,995",
         "ranking": 236
     },
     {
         "name": "Fractions",
         "version": "8.3.2",
         "description": "The fraction data type consists of two BigInteger values for numerator and denominator. It implements various operations (addition, subtraction, multiplication, division and remainder) with operator overloads.",
-        "downloads": "169,795,295",
+        "downloads": "170,349,935",
         "ranking": 237
     },
     {
         "name": "NSwag.Annotations",
         "version": "14.8.0",
         "description": "NSwag: The OpenAPI/Swagger API toolchain for .NET and TypeScript",
-        "downloads": "169,268,012",
+        "downloads": "169,572,331",
         "ranking": 238
     },
     {
         "name": "Humanizer.Core.ms-MY",
         "version": "2.14.1",
         "description": "Humanizer Locale Malay (Malaysia) (ms-MY)",
-        "downloads": "169,120,568",
+        "downloads": "169,475,434",
         "ranking": 239
     },
     {
         "name": "K4os.Compression.LZ4",
         "version": "1.3.10",
         "description": "Port of LZ4 compression algorithm for .NET",
-        "downloads": "168,812,821",
+        "downloads": "169,173,068",
         "ranking": 240
     },
     {
         "name": "Humanizer.Core.ku",
         "version": "3.0.10",
         "description": "Humanizer Locale Central Kurdish (ku)",
-        "downloads": "168,458,028",
+        "downloads": "168,880,942",
         "ranking": 241
     },
     {
         "name": "SshNet.Security.Cryptography",
         "version": "1.3.0",
         "description": "Cryptographic functions for .NET",
-        "downloads": "165,863,748",
+        "downloads": "165,981,686",
         "ranking": 242
     },
     {
         "name": "JsonSubTypes",
         "version": "2.2.0",
         "description": "Discriminated Json Subtypes Converter implementation for .NET",
-        "downloads": "164,736,185",
+        "downloads": "165,051,174",
         "ranking": 243
     },
     {
         "name": "MassTransit.RabbitMQ",
         "version": "9.3.1",
         "description": "MassTransit RabbitMQ transport support; MassTransit provides a developer-focused, modern platform for creating distributed applications without complexity.",
-        "downloads": "163,281,772",
+        "downloads": "163,586,754",
         "ranking": 244
+    },
+    {
+        "name": "OpenTelemetry.Instrumentation.SqlClient",
+        "version": "1.22.0",
+        "description": "SqlClient instrumentation for OpenTelemetry .NET.",
+        "downloads": "163,275,057",
+        "ranking": 245
     },
     {
         "name": "MySql.Data",
         "version": "26.10.0",
         "description": "MySql.Data.MySqlClient .Net Core Class Library",
-        "downloads": "162,701,190",
-        "ranking": 245
-    },
-    {
-        "name": "OpenTelemetry.Instrumentation.SqlClient",
-        "version": "1.21.0",
-        "description": "SqlClient instrumentation for OpenTelemetry .NET.",
-        "downloads": "162,491,773",
+        "downloads": "162,873,942",
         "ranking": 246
     },
     {
         "name": "HtmlSanitizer",
-        "version": "11.0.88",
+        "version": "11.0.90",
         "description": "Cleans HTML from constructs that can be used for cross-site scripting (XSS)",
-        "downloads": "162,046,696",
+        "downloads": "162,667,927",
         "ranking": 247
     },
     {
         "name": "Humanizer.Core.is",
         "version": "3.0.10",
         "description": "Humanizer Locale Icelandic (is)",
-        "downloads": "161,506,941",
+        "downloads": "161,927,599",
         "ranking": 248
-    },
-    {
-        "name": "Humanizer.Core.ko-KR",
-        "version": "2.14.1",
-        "description": "Humanizer Locale Korean (South Korea) (ko-KR)",
-        "downloads": "160,294,946",
-        "ranking": 249
     },
     {
         "name": "Asp.Versioning.Mvc.ApiExplorer",
         "version": "10.2.1",
         "description": "The API Explorer extensions for ASP.NET Core API Versioning.",
-        "downloads": "160,196,273",
+        "downloads": "160,830,263",
+        "ranking": 249
+    },
+    {
+        "name": "Humanizer.Core.ko-KR",
+        "version": "2.14.1",
+        "description": "Humanizer Locale Korean (South Korea) (ko-KR)",
+        "downloads": "160,646,178",
         "ranking": 250
     },
     {
         "name": "Humanizer.Core.th-TH",
         "version": "2.14.1",
         "description": "Humanizer Locale Thai (Thailand) (th-TH)",
-        "downloads": "160,068,195",
+        "downloads": "160,419,210",
         "ranking": 251
-    },
-    {
-        "name": "NSwag.Generation",
-        "version": "14.8.0",
-        "description": "NSwag: The OpenAPI/Swagger API toolchain for .NET and TypeScript",
-        "downloads": "159,429,389",
-        "ranking": 252
     },
     {
         "name": "Sentry",
         "version": "7.1.0",
         "description": "Official SDK for Sentry - Open-source error tracking that helps developers monitor and fix crashes in real time.",
-        "downloads": "159,359,585",
+        "downloads": "159,790,643",
+        "ranking": 252
+    },
+    {
+        "name": "NSwag.Generation",
+        "version": "14.8.0",
+        "description": "NSwag: The OpenAPI/Swagger API toolchain for .NET and TypeScript",
+        "downloads": "159,741,683",
         "ranking": 253
     },
     {
         "name": "FSharp.Core",
         "version": "11.0.102",
         "description": "FSharp.Core redistributables from F# Tools version 15.2.102 For F# 11.0.  Contains code from the F# Software Foundation.",
-        "downloads": "159,327,279",
+        "downloads": "159,722,027",
         "ranking": 254
     },
     {
         "name": "NJsonSchema.Annotations",
         "version": "11.6.2",
         "description": "JSON Schema reader, generator and validator for .NET",
-        "downloads": "158,327,155",
+        "downloads": "158,948,942",
         "ranking": 255
     },
     {
         "name": "NSwag.AspNetCore",
         "version": "14.8.0",
         "description": "NSwag: The OpenAPI/Swagger API toolchain for .NET and TypeScript",
-        "downloads": "154,818,002",
+        "downloads": "155,109,368",
         "ranking": 256
     },
     {
         "name": "Twilio",
         "version": "8.3.1",
         "description": "Twilio REST API helper library",
-        "downloads": "153,632,293",
+        "downloads": "153,939,400",
         "ranking": 257
     },
     {
         "name": "AspNetCore.HealthChecks.SqlServer",
         "version": "9.0.0",
         "description": "HealthChecks.SqlServer is the health check package for SqlServer.",
-        "downloads": "152,278,439",
+        "downloads": "152,658,447",
         "ranking": 258
     },
     {
         "name": "WebActivatorEx",
         "version": "2.2.0",
         "description": "A package that allows other packages to execute some startup code in web apps. This package should be used over the older WebActivator, which was not strong named.",
-        "downloads": "151,705,907",
+        "downloads": "151,819,283",
         "ranking": 259
     },
     {
         "name": "Shouldly",
         "version": "4.3.0",
         "description": "Shouldly - Assertion framework for .NET. The way asserting *Should* be",
-        "downloads": "151,252,538",
+        "downloads": "151,701,756",
         "ranking": 260
     },
     {
         "name": "Oracle.ManagedDataAccess.Core",
         "version": "23.26.401",
         "description": "Oracle Data Provider for .NET (ODP.NET) Core is a multi-platform ADO.NET driver that provides fast data access from Microsoft .NET (Core) clients to Oracle databases. ODP.NET Core consists of a single 100%...\r\nMore information",
-        "downloads": "150,397,112",
+        "downloads": "150,724,567",
         "ranking": 261
     },
     {
         "name": "AWSSDK.CloudWatchLogs",
-        "version": "4.1.101",
+        "version": "4.1.102",
         "description": "The Amazon Web Services SDK for .NET - Amazon CloudWatch Logs",
-        "downloads": "150,044,582",
+        "downloads": "150,283,667",
         "ranking": 262
     },
     {
         "name": "dotnet-ef",
         "version": "11.0.1",
         "description": "Entity Framework Core Tools for the .NET Command-Line Interface.\n\n      Enables these commonly used dotnet-ef commands:\n      dotnet ef migrations add\n      dotnet ef migrations list\n      dotnet ef migrations...\r\nMore information",
-        "downloads": "148,714,908",
+        "downloads": "149,108,359",
         "ranking": 263
-    },
-    {
-        "name": "Pomelo.EntityFrameworkCore.MySql",
-        "version": "9.0.0",
-        "description": "Pomelo's MySQL database provider for Entity Framework Core.",
-        "downloads": "148,583,167",
-        "ranking": 264
     },
     {
         "name": "Std.UriTemplate",
         "version": "2.1.0",
         "description": "Std.Uritemplate for .NET - Implementation of RFC 6570 (Level 4)",
-        "downloads": "148,498,624",
+        "downloads": "149,062,832",
+        "ranking": 264
+    },
+    {
+        "name": "Pomelo.EntityFrameworkCore.MySql",
+        "version": "9.0.0",
+        "description": "Pomelo's MySQL database provider for Entity Framework Core.",
+        "downloads": "148,736,975",
         "ranking": 265
     },
     {
         "name": "NSwag.Generation.AspNetCore",
         "version": "14.8.0",
         "description": "NSwag: The OpenAPI/Swagger API toolchain for .NET and TypeScript",
-        "downloads": "148,097,769",
+        "downloads": "148,388,706",
         "ranking": 266
     },
     {
         "name": "Google.Apis.Storage.v1",
         "version": "1.79.0.4338",
         "description": "This is not the recommended package for working with Storage, please use the Google.Cloud.Storage.V1 package.\n      This Google APIs Client Library for working with Storage v1 uses older code generation, and is...\r\nMore information",
-        "downloads": "147,073,122",
+        "downloads": "147,435,740",
         "ranking": 267
     },
     {
         "name": "Serilog.Formatting.Elasticsearch",
         "version": "10.0.0",
         "description": "Serilog sink for Elasticsearch",
-        "downloads": "146,125,009",
+        "downloads": "146,295,650",
         "ranking": 268
     },
     {
         "name": "NJsonSchema.Yaml",
         "version": "11.6.2",
         "description": "JSON Schema reader, generator and validator for .NET",
-        "downloads": "142,656,517",
+        "downloads": "142,950,732",
         "ranking": 269
     },
     {
         "name": "SkiaSharp.NativeAssets.Linux.NoDependencies",
         "version": "4.159.0",
         "description": "SkiaSharp.NativeAssets.Linux.NoDependencies provides native runtime assets for SkiaSharp.",
-        "downloads": "141,407,659",
+        "downloads": "142,260,118",
         "ranking": 270
-    },
-    {
-        "name": "StyleCop.Analyzers.Unstable",
-        "version": "1.2.0.556",
-        "description": "An implementation of StyleCop's rules using Roslyn analyzers and code fixes",
-        "downloads": "141,221,424",
-        "ranking": 271
-    },
-    {
-        "name": "Handlebars.Net",
-        "version": "2.5.0",
-        "description": "Blistering-fast Handlebars.js templates in your .NET application.",
-        "downloads": "140,976,751",
-        "ranking": 272
     },
     {
         "name": "Json.More.Net",
         "version": "3.1.1",
         "description": "Provides extended functionality for the System.Text.Json namespace.",
-        "downloads": "140,778,548",
+        "downloads": "141,497,049",
+        "ranking": 271
+    },
+    {
+        "name": "StyleCop.Analyzers.Unstable",
+        "version": "1.2.0.556",
+        "description": "An implementation of StyleCop's rules using Roslyn analyzers and code fixes",
+        "downloads": "141,487,443",
+        "ranking": 272
+    },
+    {
+        "name": "Handlebars.Net",
+        "version": "2.5.0",
+        "description": "Blistering-fast Handlebars.js templates in your .NET application.",
+        "downloads": "141,327,848",
         "ranking": 273
     },
     {
         "name": "Modernizr",
         "version": "2.8.3",
         "description": "Modernizr adds classes to the <html> element which allow you to target specific browser functionality in your stylesheet. You don't actually need to write any Javascript to use it.\n        Modernizr is a small...\r\nMore information",
-        "downloads": "139,961,138",
+        "downloads": "140,054,286",
         "ranking": 274
     },
     {
         "name": "bootstrap",
         "version": "5.3.9",
         "description": "The most popular front-end framework for developing responsive, mobile first projects on the web.",
-        "downloads": "139,634,742",
+        "downloads": "139,726,670",
         "ranking": 275
     },
     {
         "name": "Flurl.Http",
         "version": "4.0.2",
         "description": "A fluent, testable HTTP client library.",
-        "downloads": "138,923,128",
+        "downloads": "139,123,311",
         "ranking": 276
     },
     {
         "name": "Refit.HttpClientFactory",
         "version": "18.2.1",
         "description": "Microsoft.Extensions.Http integration for Refit, adding AddRefitClient support for typed HttpClientFactory clients, dependency injection, handlers, and HTTP retry pipelines.",
-        "downloads": "138,237,736",
+        "downloads": "138,579,654",
         "ranking": 277
-    },
-    {
-        "name": "morelinq",
-        "version": "4.4.0",
-        "description": "This project enhances LINQ to Objects with the following methods: Acquire, Aggregate (some EXPERIMENTAL), AggregateRight, Append, Assert, AssertCount, AtLeast, AtMost, Await (EXPERIMENTAL), AwaitCompletion...\r\nMore information",
-        "downloads": "137,725,989",
-        "ranking": 278
     },
     {
         "name": "Mono.Cecil",
         "version": "0.11.6",
         "description": "Cecil is a library written by Jb Evain to generate and inspect programs and libraries in the ECMA CIL format. It has full support for generics, and support some debugging symbol format. In simple English, with...\r\nMore information",
-        "downloads": "137,614,383",
-        "ranking": 279
+        "downloads": "138,273,395",
+        "ranking": 278
     },
     {
         "name": "Google.Cloud.Storage.V1",
         "version": "5.1.0",
         "description": "Recommended Google client library to access the Google Cloud Storage API. It wraps the Google.Apis.Storage.v1 client library, making common operations simpler in client code. Google Cloud Storage stores and...\r\nMore information",
-        "downloads": "137,562,357",
+        "downloads": "137,924,551",
+        "ranking": 279
+    },
+    {
+        "name": "morelinq",
+        "version": "4.4.0",
+        "description": "This project enhances LINQ to Objects with the following methods: Acquire, Aggregate (some EXPERIMENTAL), AggregateRight, Append, Assert, AssertCount, AtLeast, AtMost, Await (EXPERIMENTAL), AwaitCompletion...\r\nMore information",
+        "downloads": "137,910,966",
         "ranking": 280
     },
     {
         "name": "Serilog.Sinks.RollingFile",
         "version": "3.3.0",
         "description": "The rolling file sink for Serilog - Simple .NET logging with fully-structured events",
-        "downloads": "137,362,721",
+        "downloads": "137,467,776",
         "ranking": 281
-    },
-    {
-        "name": "GitVersion.Tool",
-        "version": "7.0.2",
-        "description": "Derives SemVer information from a repository following GitFlow or GitHubFlow. This is the .NET Core Global Tool allowing usage of GitVersion from command line.",
-        "downloads": "136,982,630",
-        "ranking": 282
     },
     {
         "name": "dotnet-reportgenerator-globaltool",
         "version": "5.6.3",
         "description": "ReportGenerator converts coverage reports generated by coverlet, OpenCover, dotCover, Visual Studio, NCover, Cobertura, JaCoCo, Clover, gcov, or lcov into human readable reports in various formats. The reports...\r\nMore information",
-        "downloads": "136,948,894",
+        "downloads": "137,280,685",
+        "ranking": 282
+    },
+    {
+        "name": "GitVersion.Tool",
+        "version": "7.0.2",
+        "description": "Derives SemVer information from a repository following GitFlow or GitHubFlow. This is the .NET Core Global Tool allowing usage of GitVersion from command line.",
+        "downloads": "137,193,022",
         "ranking": 283
     },
     {
         "name": "AWSSDK.Lambda",
         "version": "4.1.101",
         "description": "The Amazon Web Services SDK for .NET - AWS Lambda",
-        "downloads": "134,661,721",
+        "downloads": "134,890,876",
         "ranking": 284
     },
     {
         "name": "Selenium.Support",
         "version": "4.55.0",
         "description": "Selenium is a set of different software tools each with a different approach to supporting browser automation. These tools are highly flexible, allowing many options for locating and manipulating elements...\r\nMore information",
-        "downloads": "134,387,970",
+        "downloads": "134,489,988",
         "ranking": 285
     },
     {
         "name": "NPOI",
         "version": "2.8.1",
         "description": ".NET port of Apache POI",
-        "downloads": "134,159,061",
+        "downloads": "134,375,595",
         "ranking": 286
     },
     {
         "name": "NSwag.Core.Yaml",
         "version": "14.8.0",
         "description": "NSwag: The OpenAPI/Swagger API toolchain for .NET and TypeScript",
-        "downloads": "133,568,591",
+        "downloads": "133,861,567",
         "ranking": 287
     },
     {
         "name": "Serilog.Sinks.Elasticsearch",
         "version": "10.0.0",
         "description": "Serilog sink for Elasticsearch",
-        "downloads": "133,549,948",
+        "downloads": "133,677,740",
         "ranking": 288
     },
     {
         "name": "jQuery.Validation",
         "version": "1.21.0",
         "description": "This jQuery plugin makes simple clientside form validation trivial, while offering lots of option for customization. That makes a good choice if you’re building something new from scratch, but also when you’re...\r\nMore information",
-        "downloads": "133,399,525",
+        "downloads": "133,486,925",
         "ranking": 289
     },
     {
         "name": "Hangfire.NetCore",
         "version": "1.8.25",
         "description": ".NET Core's Worker Service host support for Hangfire, a background job framework for .NET applications.",
-        "downloads": "131,515,357",
+        "downloads": "131,991,333",
         "ranking": 290
     },
     {
         "name": "ExcelDataReader",
         "version": "3.9.0",
         "description": "Lightweight and fast library written in C# for reading Microsoft Excel files (XLS, XLSX).",
-        "downloads": "131,403,539",
+        "downloads": "131,753,980",
         "ranking": 291
     },
     {
         "name": "Swashbuckle.AspNetCore.Filters",
         "version": "11.0.0",
         "description": "Some additional useful filters for Swashbuckle.AspNetCore. This package replaces Swashbuckle.AspNetCore.Examples.",
-        "downloads": "131,201,698",
+        "downloads": "131,417,328",
         "ranking": 292
     },
     {
         "name": "Serilog.Enrichers.Process",
         "version": "3.0.0",
         "description": "The process enricher for Serilog.",
-        "downloads": "129,318,613",
+        "downloads": "129,537,393",
         "ranking": 293
     },
     {
         "name": "SonarAnalyzer.CSharp",
         "version": "10.38.0.16364",
         "description": "Roslyn analyzers that spot Bugs, Vulnerabilities and Code Smells in your code. For an even better overall experience, you can use SonarQube for IDE (Visual Studio, Rider, see...\r\nMore information",
-        "downloads": "128,864,416",
+        "downloads": "129,221,351",
         "ranking": 294
-    },
-    {
-        "name": "Unity",
-        "version": "5.11.10",
-        "description": "This package contains Unity Container and Abstractions libraries as a single package.",
-        "downloads": "126,569,837",
-        "ranking": 295
     },
     {
         "name": "xunit.v3.extensibility.core",
         "version": "4.0.4",
         "description": "Includes the core library (xunit.v3.core.dll), to be used for extensibility; test authors should include xunit.v3.core instead. Supports .NET Standard 2.0 or later.",
-        "downloads": "126,267,481",
+        "downloads": "127,472,475",
+        "ranking": 295
+    },
+    {
+        "name": "Unity",
+        "version": "5.11.10",
+        "description": "This package contains Unity Container and Abstractions libraries as a single package.",
+        "downloads": "126,690,970",
         "ranking": 296
     },
     {
         "name": "JunitXml.TestLogger",
         "version": "8.1.0",
         "description": "Xml logger for JUnit v5 compliant xml report when test is running with \"dotnet test\" or \"dotnet vstest\".",
-        "downloads": "126,105,339",
+        "downloads": "126,436,167",
         "ranking": 297
     },
     {
         "name": "Common.Logging",
         "version": "3.4.1",
         "description": "Common.Logging library introduces a simple abstraction to allow you to select a specific logging implementation at runtime.",
-        "downloads": "125,959,294",
+        "downloads": "126,087,530",
         "ranking": 298
-    },
-    {
-        "name": "Duende.IdentityModel.OidcClient",
-        "version": "7.1.1",
-        "description": "RFC8252 compliant and certified OpenID Connect and OAuth 2.0 client library for native applications",
-        "downloads": "5,435,532",
-        "ranking": 299
     },
     {
         "name": "ClosedXML.Parser",
         "version": "2.0.0",
         "description": "A lexer and parser of Excel formulas with focus on performance. Its goal is to create\n      an abstract syntax tree from a formula text to enable formula evaluation.",
-        "downloads": "125,136,836",
+        "downloads": "125,901,741",
+        "ranking": 299
+    },
+    {
+        "name": "xunit.v3.common",
+        "version": "4.0.4",
+        "description": "Includes common code shared between xunit.v3.core and xunit.v3.runner.common (xunit.v3.common.dll). Supports .NET Standard 2.0 or later.",
+        "downloads": "125,637,889",
         "ranking": 300
     },
     {
         "name": "OpenTelemetry.PersistentStorage.FileSystem",
         "version": "1.3.0",
         "description": "OpenTelemetry Persistent Storage",
-        "downloads": "124,752,184",
+        "downloads": "125,599,615",
         "ranking": 301
-    },
-    {
-        "name": "xunit.v3.common",
-        "version": "4.0.4",
-        "description": "Includes common code shared between xunit.v3.core and xunit.v3.runner.common (xunit.v3.common.dll). Supports .NET Standard 2.0 or later.",
-        "downloads": "124,450,369",
-        "ranking": 302
     },
     {
         "name": "OpenTelemetry.PersistentStorage.Abstractions",
         "version": "1.3.0",
         "description": "OpenTelemetry Persistent Storage Abstractions.",
-        "downloads": "124,111,146",
-        "ranking": 303
+        "downloads": "124,949,862",
+        "ranking": 302
     },
     {
         "name": "HarfBuzzSharp",
         "version": "15.0.0.100",
         "description": "HarfBuzzSharp is a cross-platform OpenType text shaping engine for .NET platforms.",
-        "downloads": "123,850,079",
-        "ranking": 304
+        "downloads": "124,362,981",
+        "ranking": 303
     },
     {
         "name": "libphonenumber-csharp",
         "version": "9.0.45",
         "description": "C# port of Google's common Java, C++ and Javascript library for parsing, formatting, storing and validating international phone numbers. https://github.com/google/libphonenumber",
-        "downloads": "123,508,299",
-        "ranking": 305
+        "downloads": "123,860,382",
+        "ranking": 304
     },
     {
         "name": "SpecFlow",
         "version": "3.9.74",
         "description": "SpecFlow aims at bridging the communication gap between domain experts and developers by binding business readable behavior specifications to the underlying implementation. Our mission is to provide a pragmatic...\r\nMore information",
-        "downloads": "123,369,111",
+        "downloads": "123,429,904",
+        "ranking": 305
+    },
+    {
+        "name": "JsonPointer.Net",
+        "version": "7.1.1",
+        "description": "JSON Pointer built on the System.Text.Json namespace",
+        "downloads": "122,391,588",
         "ranking": 306
     },
     {
         "name": "Datadog.Trace",
         "version": "3.60.0",
         "description": "Instrumentation library for Datadog APM.",
-        "downloads": "121,831,849",
+        "downloads": "122,125,588",
         "ranking": 307
-    },
-    {
-        "name": "JsonPointer.Net",
-        "version": "7.1.1",
-        "description": "JSON Pointer built on the System.Text.Json namespace",
-        "downloads": "121,815,668",
-        "ranking": 308
-    },
-    {
-        "name": "Common.Logging.Core",
-        "version": "3.4.1",
-        "description": "Common.Logging.Core contains the portable (PCL) implementation of the Common.Logging low-level abstractions common to all other Common.Logging packages.",
-        "downloads": "119,614,634",
-        "ranking": 309
     },
     {
         "name": "Duende.AccessTokenManagement",
         "version": "4.3.0",
         "description": "Automatic access token management for OAuth client credential flows",
-        "downloads": "29,543,546",
+        "downloads": "29,680,204",
+        "ranking": 308
+    },
+    {
+        "name": "Duende.IdentityModel.OidcClient",
+        "version": "7.1.1",
+        "description": "RFC8252 compliant and certified OpenID Connect and OAuth 2.0 client library for native applications",
+        "downloads": "5,465,737",
+        "ranking": 309
+    },
+    {
+        "name": "Docker.DotNet.Enhanced",
+        "version": "4.6.0",
+        "description": "A .NET client for the Docker Engine API (v29.8.0) with fully asynchronous, non-blocking, object-oriented APIs.",
+        "downloads": "119,758,570",
         "ranking": 310
     },
     {
-        "name": "Amazon.Lambda.Serialization.SystemTextJson",
-        "version": "3.0.1",
-        "description": "Amazon Lambda .NET Core support - Serialization.Json with System.Text.Json.",
-        "downloads": "119,257,561",
+        "name": "Common.Logging.Core",
+        "version": "3.4.1",
+        "description": "Common.Logging.Core contains the portable (PCL) implementation of the Common.Logging low-level abstractions common to all other Common.Logging packages.",
+        "downloads": "119,742,374",
         "ranking": 311
     },
     {
         "name": "Validation",
         "version": "2.6.68",
         "description": "Method input validation and runtime checks that report errors or throw exceptions when failures are detected.",
-        "downloads": "119,208,066",
+        "downloads": "119,488,416",
         "ranking": 312
     },
     {
-        "name": "Stripe.net",
-        "version": "53.2.1",
-        "description": "Stripe.net is a sync/async client and portable class library for the Stripe API, supporting .NET Standard 2.0+, .NET Core 8+, and .NET Framework 4.6.2+. (Official Library)",
-        "downloads": "119,106,883",
+        "name": "Amazon.Lambda.Serialization.SystemTextJson",
+        "version": "3.0.1",
+        "description": "Amazon Lambda .NET Core support - Serialization.Json with System.Text.Json.",
+        "downloads": "119,483,388",
         "ranking": 313
     },
     {
-        "name": "Docker.DotNet.Enhanced",
-        "version": "4.6.0",
-        "description": "A .NET client for the Docker Engine API (v29.8.0) with fully asynchronous, non-blocking, object-oriented APIs.",
-        "downloads": "118,778,034",
+        "name": "Stripe.net",
+        "version": "53.3.0",
+        "description": "Stripe.net is a sync/async client and portable class library for the Stripe API, supporting .NET Standard 2.0+, .NET Core 8+, and .NET Framework 4.6.2+. (Official Library)",
+        "downloads": "119,413,403",
         "ranking": 314
-    },
-    {
-        "name": "AspNetCore.HealthChecks.Uris",
-        "version": "9.0.0",
-        "description": "HealthChecks.Uris is a simple health check package for Uri groups.",
-        "downloads": "118,475,221",
-        "ranking": 315
     },
     {
         "name": "Docker.DotNet.Enhanced.X509",
         "version": "4.6.0",
         "description": "A Docker.DotNet extension that adds X.509 client certificate authentication for remote Docker Engine connections.",
-        "downloads": "118,334,358",
+        "downloads": "119,310,652",
+        "ranking": 315
+    },
+    {
+        "name": "AspNetCore.HealthChecks.Uris",
+        "version": "9.0.0",
+        "description": "HealthChecks.Uris is a simple health check package for Uri groups.",
+        "downloads": "118,916,826",
         "ranking": 316
     },
     {
         "name": "CommonServiceLocator",
         "version": "2.0.7",
         "description": "The library provides an abstraction over IoC containers and service locators. Using the library allows an application to indirectly access the capabilities without relying on hard references.",
-        "downloads": "117,656,243",
+        "downloads": "117,764,159",
         "ranking": 317
-    },
-    {
-        "name": "NewRelic.Agent",
-        "version": "10.59.0",
-        "description": "Includes the latest New Relic .NET Agent artifacts for deployment to your application's build output directory.",
-        "downloads": "115,967,036",
-        "ranking": 318
     },
     {
         "name": "Grpc",
         "version": "2.46.6",
         "description": "Metapackage for gRPC C#",
-        "downloads": "115,949,330",
+        "downloads": "116,053,479",
+        "ranking": 318
+    },
+    {
+        "name": "NewRelic.Agent",
+        "version": "10.59.1",
+        "description": "Includes the latest New Relic .NET Agent artifacts for deployment to your application's build output directory.",
+        "downloads": "116,034,060",
         "ranking": 319
     },
     {
         "name": "NSwag.MSBuild",
         "version": "14.8.0",
         "description": "NSwag: The OpenAPI/Swagger API toolchain for .NET and TypeScript",
-        "downloads": "115,761,414",
+        "downloads": "116,007,845",
         "ranking": 320
-    },
-    {
-        "name": "AutoFixture.AutoMoq",
-        "version": "4.18.1",
-        "description": "This extension turns AutoFixture into an Auto-Mocking Container. The mock instances are created by Moq. To use it, add the AutoMoqCustomization to your Fixture instance. Read more at...\r\nMore information",
-        "downloads": "115,684,095",
-        "ranking": 321
     },
     {
         "name": "NJsonSchema.NewtonsoftJson",
         "version": "11.6.2",
         "description": "JSON Schema reader, generator and validator for .NET",
-        "downloads": "115,492,437",
+        "downloads": "115,880,853",
+        "ranking": 321
+    },
+    {
+        "name": "AutoFixture.AutoMoq",
+        "version": "4.18.1",
+        "description": "This extension turns AutoFixture into an Auto-Mocking Container. The mock instances are created by Moq. To use it, add the AutoMoqCustomization to your Fixture instance. Read more at...\r\nMore information",
+        "downloads": "115,864,108",
         "ranking": 322
     },
     {
         "name": "AspNetCore.HealthChecks.Redis",
         "version": "9.0.0",
         "description": "HealthChecks.Redis is the health check package for Redis.",
-        "downloads": "114,952,904",
+        "downloads": "115,283,023",
         "ranking": 323
     },
     {
         "name": "LaunchDarkly.EventSource",
         "version": "6.0.0",
         "description": "LaunchDarkly Server-Sent Events client",
-        "downloads": "114,861,614",
+        "downloads": "115,205,167",
         "ranking": 324
     },
     {
         "name": "Hangfire",
         "version": "1.8.25",
         "description": "An easy and reliable way to perform fire-and-forget, delayed and recurring, long-running, short-running, CPU or I/O intensive tasks inside ASP.NET applications. No Windows Service / Task Scheduler required....\r\nMore information",
-        "downloads": "113,762,094",
+        "downloads": "113,927,571",
         "ranking": 325
     },
     {
         "name": "QRCoder",
         "version": "1.9.0",
         "description": "QRCoder is a simple library, written in C#.NET, which enables you to create QR codes.",
-        "downloads": "112,516,711",
+        "downloads": "113,221,684",
         "ranking": 326
     },
     {
         "name": "Gherkin",
         "version": "43.1.1",
         "description": "Cross-platform parser for the Gherkin language, used by Cucumber, SpecFlow and other Cucumber-based tools to parse feature files.",
-        "downloads": "112,329,184",
+        "downloads": "112,515,844",
         "ranking": 327
     },
     {
         "name": "K4os.Hash.xxHash",
         "version": "1.0.8",
         "description": "xxHash hash implementation for .NET",
-        "downloads": "111,514,438",
+        "downloads": "111,716,431",
         "ranking": 328
-    },
-    {
-        "name": "MessagePackAnalyzer",
-        "version": "3.1.12",
-        "description": "Analyzers and source generator for MessagePack for C#. Verify rules for [MessagePackObject] and code fix for [Key]. A roslyn source generator for AOT or faster startup of applications that use the MessagePack...\r\nMore information",
-        "downloads": "111,137,223",
-        "ranking": 329
     },
     {
         "name": "OpenAI",
         "version": "2.15.0",
         "description": "The official .NET library for the OpenAI service API.",
-        "downloads": "110,955,568",
+        "downloads": "111,636,272",
+        "ranking": 329
+    },
+    {
+        "name": "MessagePackAnalyzer",
+        "version": "3.1.12",
+        "description": "Analyzers and source generator for MessagePack for C#. Verify rules for [MessagePackObject] and code fix for [Key]. A roslyn source generator for AOT or faster startup of applications that use the MessagePack...\r\nMore information",
+        "downloads": "111,467,305",
         "ranking": 330
     },
     {
         "name": "SkiaSharp.NativeAssets.Linux",
         "version": "4.159.0",
         "description": "SkiaSharp.NativeAssets.Linux provides native runtime assets for SkiaSharp.",
-        "downloads": "109,570,359",
+        "downloads": "110,014,564",
         "ranking": 331
     },
     {
         "name": "xunit.v3.assert",
         "version": "4.0.4",
         "description": "Includes the assertion library from xUnit.net (xunit.v3.assert.dll). Supports .NET Standard 2.0 or later, and .NET 8 or later.",
-        "downloads": "108,877,116",
+        "downloads": "109,973,505",
         "ranking": 332
     },
     {
         "name": "HarfBuzzSharp.NativeAssets.Win32",
         "version": "15.0.0.100",
         "description": "HarfBuzzSharp.NativeAssets.Win32 provides native runtime assets for HarfBuzzSharp.",
-        "downloads": "108,703,538",
+        "downloads": "109,174,838",
         "ranking": 333
-    },
-    {
-        "name": "GraphQL-Parser",
-        "version": "9.5.1",
-        "description": "Library containing lexer and parser for GraphQL syntax",
-        "downloads": "108,336,454",
-        "ranking": 334
     },
     {
         "name": "HarfBuzzSharp.NativeAssets.macOS",
         "version": "15.0.0.100",
         "description": "HarfBuzzSharp.NativeAssets.macOS provides native runtime assets for HarfBuzzSharp.",
-        "downloads": "108,262,642",
+        "downloads": "108,729,119",
+        "ranking": 334
+    },
+    {
+        "name": "GraphQL-Parser",
+        "version": "9.5.1",
+        "description": "Library containing lexer and parser for GraphQL syntax",
+        "downloads": "108,612,074",
         "ranking": 335
     },
     {
         "name": "LaunchDarkly.Logging",
         "version": "2.1.0",
         "description": "LaunchDarkly logging abstraction",
-        "downloads": "106,613,022",
+        "downloads": "107,051,219",
         "ranking": 336
     },
     {
         "name": "LaunchDarkly.CommonSdk",
         "version": "7.2.0",
         "description": "LaunchDarkly common code for .NET and Xamarin clients",
-        "downloads": "92,776,504",
+        "downloads": "93,037,392",
         "ranking": 337
     },
     {
         "name": "Duende.IdentityServer",
         "version": "8.1.0",
         "description": "OpenID Connect and OAuth 2.0 Framework for ASP.NET Core",
-        "downloads": "31,411,542",
+        "downloads": "31,468,498",
         "ranking": 338
     },
     {
         "name": "Duende.AspNetCore.Authentication.OAuth2Introspection",
         "version": "7.0.3",
         "description": "ASP.NET Core authentication handler for validating tokens using OAuth 2.0 introspection",
-        "downloads": "1,460,389",
+        "downloads": "1,474,190",
         "ranking": 339
-    },
-    {
-        "name": "Ben.Demystifier",
-        "version": "0.4.1",
-        "description": "High performance understanding for stack traces (Make error logs more productive)",
-        "downloads": "106,541,169",
-        "ranking": 340
     },
     {
         "name": "GraphQL",
         "version": "8.8.5",
         "description": "GraphQL for .NET",
-        "downloads": "106,491,806",
+        "downloads": "106,762,903",
+        "ranking": 340
+    },
+    {
+        "name": "Ben.Demystifier",
+        "version": "0.4.1",
+        "description": "High performance understanding for stack traces (Make error logs more productive)",
+        "downloads": "106,735,335",
         "ranking": 341
     },
     {
         "name": "K4os.Compression.LZ4.Streams",
         "version": "1.3.10",
         "description": "Port of LZ4 compression algorithm for .NET",
-        "downloads": "105,843,890",
+        "downloads": "106,019,177",
         "ranking": 342
     },
     {
         "name": "Swashbuckle.AspNetCore.Filters.Abstractions",
         "version": "11.0.0",
         "description": "Some additional useful filters for Swashbuckle.AspNetCore. This package replaces Swashbuckle.AspNetCore.Examples.",
-        "downloads": "105,785,278",
+        "downloads": "105,995,867",
         "ranking": 343
-    },
-    {
-        "name": "Newtonsoft.Json.Schema",
-        "version": "4.0.2",
-        "description": "Json.NET Schema is a complete and easy-to-use JSON Schema framework for .NET",
-        "downloads": "104,678,405",
-        "ranking": 344
     },
     {
         "name": "xunit.v3.runner.common",
         "version": "4.0.4",
         "description": "Includes common code shared between in-process runners (like xunit.v3.runner.inproc.console) and xunit.v3.runner.utility (used by 1st and 3rd party external runners). Supports .NET Standard 2.0 or later.",
-        "downloads": "104,481,618",
-        "ranking": 345
-    },
-    {
-        "name": "Google.Cloud.Iam.V1",
-        "version": "3.5.0",
-        "description": "gRPC services for the Google Identity and Access Management API. This library is typically used as a dependency for other API client libraries.",
-        "downloads": "104,043,098",
-        "ranking": 346
+        "downloads": "105,510,752",
+        "ranking": 344
     },
     {
         "name": "xunit.v3.runner.inproc.console",
         "version": "4.0.4",
         "description": "In-process console runner for xUnit.net framework, providing the entrypoint for self-executing unit tests. Supports .NET Framework 4.7.2 or later, and .NET 8 or later.",
-        "downloads": "103,827,223",
+        "downloads": "104,852,909",
+        "ranking": 345
+    },
+    {
+        "name": "Newtonsoft.Json.Schema",
+        "version": "4.0.2",
+        "description": "Json.NET Schema is a complete and easy-to-use JSON Schema framework for .NET",
+        "downloads": "104,819,516",
+        "ranking": 346
+    },
+    {
+        "name": "Google.Cloud.Iam.V1",
+        "version": "3.5.0",
+        "description": "gRPC services for the Google Identity and Access Management API. This library is typically used as a dependency for other API client libraries.",
+        "downloads": "104,330,836",
         "ranking": 347
     },
     {
         "name": "Sentry.Extensions.Logging",
         "version": "7.1.0",
         "description": "Official Microsoft.Extensions.Logging integration for Sentry - Open-source error tracking that helps developers monitor and fix crashes in real time.",
-        "downloads": "103,676,983",
+        "downloads": "103,983,763",
         "ranking": 348
     },
     {
         "name": "BouncyCastle.NetCore",
         "version": "2.2.1",
         "description": "a BouncyCastle redist package include .Net Framework and .Net Core/ Standard support",
-        "downloads": "103,092,831",
+        "downloads": "103,169,757",
         "ranking": 349
     },
     {
         "name": "Quartz.Extensions.DependencyInjection",
         "version": "4.10.0",
         "description": "Folded into Quartz in 4.0: AddQuartz, QuartzOptions and the rest live in the Quartz package now. This package is empty and exists only so a grouped dependency update can move to 4.x - remove the reference, and...\r\nMore information",
-        "downloads": "102,522,089",
+        "downloads": "102,762,668",
         "ranking": 350
     },
     {
         "name": "EFCore.NamingConventions",
         "version": "11.0.0",
         "description": "Naming Conventions for Entity Framework Core Tables and Columns.",
-        "downloads": "101,739,717",
+        "downloads": "102,150,193",
         "ranking": 351
     },
     {
         "name": "Fody",
         "version": "6.9.3",
         "description": "Extensible tool for weaving .net assemblies.",
-        "downloads": "101,586,298",
+        "downloads": "101,706,919",
         "ranking": 352
     },
     {
         "name": "JWT",
         "version": "12.1.0",
         "description": "Jwt.Net, a JWT (JSON Web Token) implementation for .NET",
-        "downloads": "101,224,138",
+        "downloads": "101,377,839",
         "ranking": 353
     },
     {
         "name": "NetTopologySuite.IO.SqlServerBytes",
         "version": "2.1.0",
         "description": "A SQL Server IO module for NTS which works directly with the serialization format",
-        "downloads": "100,896,510",
+        "downloads": "101,086,084",
         "ranking": 354
-    },
-    {
-        "name": "DevExpress.Xpo",
-        "version": "26.1.7",
-        "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
-        "downloads": "100,885,593",
-        "ranking": 355
     },
     {
         "name": "Yarp.ReverseProxy",
         "version": "2.3.0",
         "description": "Reverse proxy toolkit for building fast proxy servers in .NET using the infrastructure from ASP.NET and .NET",
-        "downloads": "100,597,891",
-        "ranking": 356
+        "downloads": "101,021,278",
+        "ranking": 355
     },
     {
         "name": "Markdig",
         "version": "1.6.0",
         "description": "Markdig is a fast, powerful, CommonMark compliant, extensible Markdown processor for .NET.",
-        "downloads": "100,532,027",
+        "downloads": "100,967,904",
+        "ranking": 356
+    },
+    {
+        "name": "DevExpress.Xpo",
+        "version": "26.2.3",
+        "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
+        "downloads": "100,949,316",
         "ranking": 357
     },
     {
         "name": "AWSSDK.KeyManagementService",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - AWS Key Management Service",
-        "downloads": "100,420,413",
+        "downloads": "100,678,449",
         "ranking": 358
     },
     {
         "name": "LinqKit.Core",
         "version": "1.3.2",
         "description": "LinqKit.Core contains extensions for LINQ to SQL and Entity Framework. Note that Include(...), IAsync and IDbAsync are not supported.",
-        "downloads": "99,448,277",
+        "downloads": "99,702,921",
         "ranking": 359
     },
     {
         "name": "LaunchDarkly.ServerSdk",
         "version": "8.19.0",
         "description": "LaunchDarkly Server-Side .NET SDK",
-        "downloads": "97,637,110",
+        "downloads": "97,908,983",
         "ranking": 360
-    },
-    {
-        "name": "SQLitePCLRaw.provider.dynamic_cdecl",
-        "version": "3.0.5",
-        "description": "SQLitePCL.raw is a Portable Class Library (PCL) for low-level (raw) access to SQLite.  Packages named 'SQLitePCLRaw.provider.*' (like this one) are 'plugins' that allow SQLitePCLRaw.core to access the native...\r\nMore information",
-        "downloads": "98,742,644",
-        "ranking": 361
     },
     {
         "name": "AspNetCore.HealthChecks.NpgSql",
         "version": "9.0.0",
         "description": "HealthChecks.NpgSql is a health check for Postgress Sql.",
-        "downloads": "98,581,349",
+        "downloads": "98,934,499",
+        "ranking": 361
+    },
+    {
+        "name": "SQLitePCLRaw.provider.dynamic_cdecl",
+        "version": "3.0.5",
+        "description": "SQLitePCL.raw is a Portable Class Library (PCL) for low-level (raw) access to SQLite.  Packages named 'SQLitePCLRaw.provider.*' (like this one) are 'plugins' that allow SQLitePCLRaw.core to access the native...\r\nMore information",
+        "downloads": "98,801,918",
         "ranking": 362
     },
     {
         "name": "Semver",
         "version": "3.0.0",
         "description": "A semantic version library fully compliant with v2.0.0 of the spec found at http://semver.org.",
-        "downloads": "98,270,974",
+        "downloads": "98,738,845",
         "ranking": 363
     },
     {
         "name": "Sfa.Core.ServiceModel",
         "version": "4.0.2",
         "description": "Extends the System.ServiceModel namespace with common Core Functionality.",
-        "downloads": "97,713,939",
+        "downloads": "97,714,113",
         "ranking": 364
     },
     {
         "name": "MSTest.Analyzers",
         "version": "4.5.3",
         "description": "This package includes code analyzers and code fixes for MSTest.\n\nMSTest is Microsoft supported Test Framework.",
-        "downloads": "96,672,891",
+        "downloads": "97,127,436",
         "ranking": 365
     },
     {
         "name": "Syncfusion.Licensing",
-        "version": "35.2.17",
+        "version": "36.1.28",
         "description": "Syncfusion® licensing is a .NET library for validating the registered Syncfusion® license in an application at runtime. The Syncfusion® license must be registered in an application when using the Syncfusion®...\r\nMore information",
-        "downloads": "96,537,467",
+        "downloads": "96,647,212",
         "ranking": 366
     },
     {
         "name": "Sentry.AspNetCore",
         "version": "7.1.0",
         "description": "Official ASP.NET Core integration for Sentry - Open-source error tracking that helps developers monitor and fix crashes in real time.",
-        "downloads": "96,135,908",
+        "downloads": "96,419,203",
         "ranking": 367
     },
     {
         "name": "Mapster",
         "version": "10.0.15",
         "description": "A fast, fun and stimulating object to object mapper. Kind of like AutoMapper, just simpler and way, way faster.",
-        "downloads": "96,091,509",
+        "downloads": "96,373,692",
         "ranking": 368
-    },
-    {
-        "name": "SQLitePCLRaw.bundle_green",
-        "version": "2.1.11",
-        "description": "This 'batteries-included' bundle brings in SQLitePCLRaw.core and the necessary stuff for certain common use cases.  Call SQLitePCL.Batteries.Init().  Policy of this bundle: iOS=system SQLite, others=e_sqlite3...\r\nMore information",
-        "downloads": "95,371,303",
-        "ranking": 369
     },
     {
         "name": "Nito.AsyncEx",
         "version": "5.1.2",
         "description": "A helper library for the Task-Based Asynchronous Pattern (TAP).",
-        "downloads": "95,348,421",
+        "downloads": "95,513,898",
+        "ranking": 369
+    },
+    {
+        "name": "SQLitePCLRaw.bundle_green",
+        "version": "2.1.11",
+        "description": "This 'batteries-included' bundle brings in SQLitePCLRaw.core and the necessary stuff for certain common use cases.  Call SQLitePCL.Batteries.Init().  Policy of this bundle: iOS=system SQLite, others=e_sqlite3...\r\nMore information",
+        "downloads": "95,426,780",
         "ranking": 370
     },
     {
         "name": "BenchmarkDotNet",
         "version": "0.15.8",
         "description": "Powerful .NET library for benchmarking",
-        "downloads": "94,843,608",
+        "downloads": "95,073,896",
         "ranking": 371
     },
     {
         "name": "SpecFlow.Tools.MsBuild.Generation",
         "version": "3.9.74",
         "description": "Package to enable the code-behind file generation during build time http://specflow.org/documentation/Generate-Tests-from-MsBuild/",
-        "downloads": "94,813,408",
+        "downloads": "94,862,582",
         "ranking": 372
     },
     {
         "name": "NServiceBus",
         "version": "10.2.11",
         "description": "Build, version, and monitor better microservices with the most powerful service platform for .NET",
-        "downloads": "94,643,895",
+        "downloads": "94,823,495",
         "ranking": 373
     },
     {
         "name": "Duende.IdentityServer.Storage",
         "version": "8.1.0",
         "description": "Storage interfaces and models for Duende IdentityServer",
-        "downloads": "33,490,035",
+        "downloads": "33,550,326",
         "ranking": 374
     },
     {
         "name": "Quartz.Extensions.Hosting",
         "version": "4.10.0",
         "description": "Folded into Quartz in 4.0: AddQuartzHostedService, QuartzHostedService and QuartzHostedServiceOptions live in the Quartz package now. This package is empty and exists only so a grouped dependency update can...\r\nMore information",
-        "downloads": "94,067,104",
+        "downloads": "94,304,261",
         "ranking": 375
-    },
-    {
-        "name": "Castle.Windsor",
-        "version": "6.0.0",
-        "description": "Castle Windsor is best of breed, mature Inversion of Control container available for .NET.",
-        "downloads": "93,580,220",
-        "ranking": 376
     },
     {
         "name": "Google.LongRunning",
         "version": "3.5.0",
         "description": "gRPC services for the Google Long Running Operations API. This library is typically used as a dependency for other API client libraries.",
-        "downloads": "93,513,648",
-        "ranking": 377
+        "downloads": "93,773,114",
+        "ranking": 376
     },
     {
-        "name": "Perfolizer",
-        "version": "0.7.5",
-        "description": "Performance analysis toolkit",
-        "downloads": "93,270,136",
-        "ranking": 378
+        "name": "Castle.Windsor",
+        "version": "6.0.0",
+        "description": "Castle Windsor is best of breed, mature Inversion of Control container available for .NET.",
+        "downloads": "93,653,135",
+        "ranking": 377
     },
     {
         "name": "PDFsharp",
         "version": "6.5.1",
         "description": "PDFsharp is the Open Source library for creating and modifying PDF documents using .NET. It has an easy-to-use API that allows developers to generate or modify PDF files programmatically. PDFsharp can be used...\r\nMore information",
-        "downloads": "93,173,615",
+        "downloads": "93,603,112",
+        "ranking": 378
+    },
+    {
+        "name": "Perfolizer",
+        "version": "0.7.5",
+        "description": "Performance analysis toolkit",
+        "downloads": "93,525,322",
         "ranking": 379
     },
     {
         "name": "Cake",
         "version": "1.3.0",
         "description": "The Cake script runner.",
-        "downloads": "92,139,820",
+        "downloads": "92,144,421",
         "ranking": 380
     },
     {
         "name": "ServiceStack.Text",
         "version": "10.6.0",
         "description": ".NET's fastest JSON, JSV and CSV Text Serializers. Fast, Light, Resilient.\n      Contains ServiceStack's high-performance text-processing powers, for more info see:...\r\nMore information",
-        "downloads": "91,900,160",
+        "downloads": "91,996,455",
         "ranking": 381
     },
     {
         "name": "AWSSDK.SSOOIDC",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - AWS SSO OIDC",
-        "downloads": "91,516,284",
+        "downloads": "91,849,762",
         "ranking": 382
     },
     {
         "name": "AWSSDK.SSO",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - AWS Single Sign-On",
-        "downloads": "91,510,979",
+        "downloads": "91,842,969",
         "ranking": 383
     },
     {
         "name": "DistributedLock.Core",
         "version": "1.0.9",
         "description": "Core interfaces and utilities that support the DistributedLock.* family of packages",
-        "downloads": "91,502,954",
+        "downloads": "91,784,142",
         "ranking": 384
     },
     {
         "name": "HotChocolate.Utilities",
         "version": "16.8.2",
         "description": "Contains internal helper classes and utilities used by the Hot Chocolate GraphQL type system and the GraphQL query execution engine.",
-        "downloads": "91,421,590",
+        "downloads": "91,621,207",
         "ranking": 385
     },
     {
         "name": "AutoFixture.Xunit2",
         "version": "4.18.1",
         "description": "By leveraging the data theory feature of xUnit.net, this extension turns AutoFixture into a declarative framework for writing unit tests. In many ways it becomes a unit testing DSL (Domain Specific Language).",
-        "downloads": "91,065,513",
+        "downloads": "91,172,728",
         "ranking": 386
     },
     {
-        "name": "Swashbuckle.Core",
-        "version": "5.6.0",
-        "description": "Seamlessly adds a Swagger to WebApi projects!",
-        "downloads": "90,765,930",
+        "name": "HotChocolate.Language.SyntaxTree",
+        "version": "16.8.2",
+        "description": "This package contains the abstract syntax tree that is used by the Hot Chocolate parsers.",
+        "downloads": "90,915,037",
         "ranking": 387
     },
     {
         "name": "NHibernate",
         "version": "5.7.1",
         "description": "NHibernate is a mature, open source object-relational mapper for the .NET framework. It is actively developed, fully featured and used in thousands of successful projects.",
-        "downloads": "90,741,100",
+        "downloads": "90,880,537",
         "ranking": 388
     },
     {
-        "name": "HotChocolate.Language.SyntaxTree",
-        "version": "16.8.2",
-        "description": "This package contains the abstract syntax tree that is used by the Hot Chocolate parsers.",
-        "downloads": "90,693,122",
+        "name": "Swashbuckle.Core",
+        "version": "5.6.0",
+        "description": "Seamlessly adds a Swagger to WebApi projects!",
+        "downloads": "90,831,667",
         "ranking": 389
     },
     {
         "name": "Rebus",
         "version": "8.11.0",
         "description": "Rebus is a lean service bus for .NET",
-        "downloads": "90,616,088",
+        "downloads": "90,786,287",
         "ranking": 390
-    },
-    {
-        "name": "SharpYaml",
-        "version": "3.18.0",
-        "description": "A high-performance .NET YAML library providing parsing and serialization of object graphs, NativeAOT ready.",
-        "downloads": "89,905,754",
-        "ranking": 391
     },
     {
         "name": "Cronos",
         "version": "0.13.0",
         "description": "A fully-featured .NET library for parsing cron expressions and calculating next occurrences that was designed with time zones in mind and correctly handles daylight saving time transitions.",
-        "downloads": "89,869,391",
+        "downloads": "90,305,354",
+        "ranking": 391
+    },
+    {
+        "name": "SharpYaml",
+        "version": "3.18.0",
+        "description": "A high-performance .NET YAML library providing parsing and serialization of object graphs, NativeAOT ready.",
+        "downloads": "90,196,372",
         "ranking": 392
     },
     {
         "name": "NUglify",
         "version": "1.24.1",
         "description": "NUglify provides minification and compression methods for CSS, JavaScript and HTML files for .NET",
-        "downloads": "89,476,389",
+        "downloads": "89,598,469",
         "ranking": 393
     },
     {
         "name": "LaunchDarkly.Cache",
         "version": "1.0.2",
         "description": "LaunchDarkly .NET Cache Library",
-        "downloads": "89,253,934",
+        "downloads": "89,493,385",
         "ranking": 394
     },
     {
         "name": "NewId",
         "version": "4.0.1",
         "description": "NewId is an ordered 128-bit unique identifier generator using the Flake algorithm.",
-        "downloads": "89,029,555",
+        "downloads": "89,201,316",
         "ranking": 395
     },
     {
         "name": "Iesi.Collections",
         "version": "4.1.1",
         "description": "The System.Collections namespace in the .NET Framework provides a number of collection types that are extremely useful for manipulating data in memory. However, some specialized implementations of ISet are not...\r\nMore information",
-        "downloads": "88,895,273",
+        "downloads": "88,996,519",
         "ranking": 396
     },
     {
         "name": "Docker.DotNet",
         "version": "3.125.15",
         "description": "Docker.DotNet is a library that allows you to interact with the Docker Remote API programmatically with fully asynchronous, non-blocking and object-oriented code in your .NET applications.",
-        "downloads": "88,813,308",
+        "downloads": "88,987,869",
         "ranking": 397
     },
     {
         "name": "Amazon.Lambda.SQSEvents",
         "version": "3.0.1",
         "description": "Amazon Lambda .NET Core support - SQSEvents package.",
-        "downloads": "88,372,946",
+        "downloads": "88,549,942",
         "ranking": 398
-    },
-    {
-        "name": "FakeItEasy",
-        "version": "9.0.1",
-        "description": "It's faking amazing! The easy mocking library for .NET that works great in C# and VB.NET alike. No need to know the difference between a stub, a mock or a spy, everything's a fake! The easy to use, refactoring...\r\nMore information",
-        "downloads": "88,245,508",
-        "ranking": 399
     },
     {
         "name": "LaunchDarkly.InternalSdk",
         "version": "3.12.0",
         "description": "LaunchDarkly internal common code for .NET clients",
-        "downloads": "88,223,713",
-        "ranking": 400
+        "downloads": "88,485,173",
+        "ranking": 399
     },
     {
-        "name": "SimpleInjector",
-        "version": "5.6.0",
-        "description": "Simple Injector is an easy, flexible and fast dependency injection library that uses best practice to guide your solutions toward the pit of success.",
-        "downloads": "88,196,740",
-        "ranking": 401
+        "name": "FakeItEasy",
+        "version": "9.0.1",
+        "description": "It's faking amazing! The easy mocking library for .NET that works great in C# and VB.NET alike. No need to know the difference between a stub, a mock or a spy, everything's a fake! The easy to use, refactoring...\r\nMore information",
+        "downloads": "88,377,570",
+        "ranking": 400
     },
     {
         "name": "Amazon.Lambda.APIGatewayEvents",
         "version": "3.0.1",
         "description": "Amazon Lambda .NET Core support - API Gateway package.",
-        "downloads": "88,191,946",
+        "downloads": "88,356,295",
+        "ranking": 401
+    },
+    {
+        "name": "SimpleInjector",
+        "version": "5.6.0",
+        "description": "Simple Injector is an easy, flexible and fast dependency injection library that uses best practice to guide your solutions toward the pit of success.",
+        "downloads": "88,309,930",
         "ranking": 402
     },
     {
         "name": "dotnet-sonarscanner",
         "version": "12.2.0",
         "description": "The SonarScanner for .NET allows easy analysis of any .NET project with SonarQube Server and Cloud.",
-        "downloads": "87,993,082",
+        "downloads": "88,189,916",
         "ranking": 403
     },
     {
         "name": "Octokit",
         "version": "14.0.0",
         "description": "An async-based GitHub API client library for .NET and .NET Core",
-        "downloads": "87,972,621",
+        "downloads": "88,168,194",
         "ranking": 404
     },
     {
         "name": "Stef.Validation",
         "version": "0.3.0",
         "description": "Argument validation like: Guard.NotNull, Guard.NotNullOrEmpty, Guard.NotNullOrWhiteSpace, Guard.Condition en Guard.HasNoNulls.",
-        "downloads": "87,606,352",
+        "downloads": "87,961,797",
         "ranking": 405
     },
     {
         "name": "dbup-core",
         "version": "6.1.1",
         "description": "DbUp makes it easy to deploy and upgrade SQL Server databases by running change scripts. This is the core library and should be used in conjunction with the database specific package (eg dbup-sqlserver,...\r\nMore information",
-        "downloads": "87,597,273",
+        "downloads": "87,877,710",
         "ranking": 406
-    },
-    {
-        "name": "HotChocolate.Abstractions",
-        "version": "16.8.2",
-        "description": "Contains common abstractions used between the Hot Chocolate GraphQL type system and the GraphQL query execution engine.",
-        "downloads": "87,360,666",
-        "ranking": 407
-    },
-    {
-        "name": "BouncyCastle",
-        "version": "1.8.9",
-        "description": "The Bouncy Castle Crypto package is a C# implementation of cryptographic algorithms and protocols, it was developed by the Legion of the Bouncy Castle, a registered Australian Charity, with a little help! The...\r\nMore information",
-        "downloads": "87,215,915",
-        "ranking": 408
     },
     {
         "name": "xunit.v3",
         "version": "4.0.4",
         "description": "xUnit.net is a developer testing framework, built to support Test Driven Development, with a design goal of extreme simplicity and alignment with framework features. Supports .NET Framework 4.7.2 or later, and...\r\nMore information",
-        "downloads": "86,939,138",
+        "downloads": "87,740,255",
+        "ranking": 407
+    },
+    {
+        "name": "HotChocolate.Abstractions",
+        "version": "16.8.2",
+        "description": "Contains common abstractions used between the Hot Chocolate GraphQL type system and the GraphQL query execution engine.",
+        "downloads": "87,555,901",
+        "ranking": 408
+    },
+    {
+        "name": "BouncyCastle",
+        "version": "1.8.9",
+        "description": "The Bouncy Castle Crypto package is a C# implementation of cryptographic algorithms and protocols, it was developed by the Legion of the Bouncy Castle, a registered Australian Charity, with a little help! The...\r\nMore information",
+        "downloads": "87,263,496",
         "ranking": 409
     },
     {
         "name": "ExcelDataReader.DataSet",
         "version": "3.9.0",
         "description": "ExcelDataReader extension for reading Microsoft Excel files into System.Data.DataSet.",
-        "downloads": "86,908,404",
+        "downloads": "87,073,731",
         "ranking": 410
     },
     {
         "name": "OneOf",
         "version": "3.0.271",
         "description": "F# style discriminated unions for C#, using a custom type OneOf<T0, ... Tn> which holds a single value and has a .Match(...) method on it for exhaustive matching. Simple but powerful.",
-        "downloads": "86,617,027",
+        "downloads": "86,853,655",
         "ranking": 411
-    },
-    {
-        "name": "StackExchange.Redis.StrongName",
-        "version": "1.2.6",
-        "description": "High performance Redis client, incorporating both synchronous and asynchronous usage.",
-        "downloads": "86,593,693",
-        "ranking": 412
     },
     {
         "name": "Enums.NET",
         "version": "5.0.0",
         "description": "Enums.NET is a high-performance type-safe .NET enum utility library",
-        "downloads": "86,589,023",
-        "ranking": 413
+        "downloads": "86,759,370",
+        "ranking": 412
     },
     {
         "name": "MathNet.Numerics",
         "version": "5.0.0",
         "description": "Math.NET Numerics is the numerical foundation of the Math.NET project, aiming to provide methods and algorithms for numerical computations in science, engineering and every day use. Supports .NET 5.0 or higher,...\r\nMore information",
-        "downloads": "86,562,503",
+        "downloads": "86,691,518",
+        "ranking": 413
+    },
+    {
+        "name": "StackExchange.Redis.StrongName",
+        "version": "1.2.6",
+        "description": "High performance Redis client, incorporating both synchronous and asynchronous usage.",
+        "downloads": "86,634,364",
         "ranking": 414
     },
     {
         "name": "HotChocolate.Language",
         "version": "16.8.2",
         "description": "Contains the Hot Chocolate GraphQL parser and lexer. Also included are syntax visitor and syntax rewriter base classes.",
-        "downloads": "86,234,485",
+        "downloads": "86,429,021",
         "ranking": 415
-    },
-    {
-        "name": "Selenium.WebDriver.ChromeDriver",
-        "version": "159.0.8154.10700",
-        "description": "Install Chrome Driver (Win32, macOS, macOS arm64, and Linux64) for Selenium WebDriver into your Unit Test Project.\n      \"chromedriver(.exe)\" is copied to the bin folder from the package folder when the build...\r\nMore information",
-        "downloads": "85,974,130",
-        "ranking": 416
     },
     {
         "name": "Mapster.Core",
         "version": "10.0.15",
         "description": "Lightweight library for Mapster and Mapster CodeGen",
-        "downloads": "85,897,621",
-        "ranking": 417
+        "downloads": "86,172,189",
+        "ranking": 416
     },
     {
         "name": "BenchmarkDotNet.Annotations",
         "version": "0.15.8",
         "description": "Powerful .NET library for benchmarking",
-        "downloads": "85,865,447",
-        "ranking": 418
+        "downloads": "86,090,422",
+        "ranking": 417
     },
     {
         "name": "Iced",
         "version": "1.22.0",
         "description": "iced is a blazing fast and correct x86 (16/32/64-bit) instruction decoder, disassembler and assembler written in C#.\n\n- 👍 Supports all Intel and AMD instructions\n- 👍 Correct: All instructions are tested and...\r\nMore information",
-        "downloads": "85,838,031",
+        "downloads": "86,065,424",
+        "ranking": 418
+    },
+    {
+        "name": "Selenium.WebDriver.ChromeDriver",
+        "version": "159.0.8154.11200",
+        "description": "Install Chrome Driver (Win32, macOS, macOS arm64, and Linux64) for Selenium WebDriver into your Unit Test Project.\n      \"chromedriver(.exe)\" is copied to the bin folder from the package folder when the build...\r\nMore information",
+        "downloads": "86,022,047",
         "ranking": 419
     },
     {
         "name": "Nito.AsyncEx.Interop.WaitHandles",
         "version": "5.1.2",
         "description": "Task wrappers for WaitHandles.",
-        "downloads": "85,621,646",
+        "downloads": "85,782,484",
         "ranking": 420
     },
     {
         "name": "Nito.Cancellation",
         "version": "1.2.0",
         "description": "Helper types for working with cancellation tokens and sources.",
-        "downloads": "85,073,485",
+        "downloads": "85,235,604",
         "ranking": 421
     },
     {
         "name": "DogStatsD-CSharp-Client",
         "version": "9.2.1",
         "description": "A DogStatsD client library for .NET. DogStatsD is an extension of the StatsD metric server for use with Datadog. For more information visit https://datadoghq.com.",
-        "downloads": "85,038,688",
+        "downloads": "85,232,114",
         "ranking": 422
     },
     {
         "name": "Nito.AsyncEx.Oop",
         "version": "5.1.2",
         "description": "Interfaces and utility methods for combining async with OOP.",
-        "downloads": "84,672,106",
+        "downloads": "84,832,925",
         "ranking": 423
     },
     {
         "name": "HotChocolate.Types",
         "version": "16.8.2",
         "description": "Contains the Hot Chocolate GraphQL type system.",
-        "downloads": "84,476,114",
+        "downloads": "84,664,418",
         "ranking": 424
     },
     {
         "name": "CompareNETObjects",
         "version": "4.86.0",
         "description": "What you have been waiting for. Perform a deep compare of any two .NET objects using reflection. Shows the differences between the two objects.",
-        "downloads": "84,002,143",
+        "downloads": "84,160,905",
         "ranking": 425
     },
     {
         "name": "Elastic.Apm",
         "version": "1.36.0",
         "description": "Elastic APM .NET Agent base package. This package provides core functionality for transmitting \n    of all Elastic APM types and is a dependent package for all other Elastic APM package. \n    Additionally this...\r\nMore information",
-        "downloads": "83,527,293",
+        "downloads": "83,644,727",
         "ranking": 426
     },
     {
         "name": "jose-jwt",
         "version": "5.3.0",
         "description": "Javascript Object Signing and Encryption (JOSE), JSON Web Token (JWT), JSON Web Encryption (JWE) and JSON Web Key (JWK) Implementation for .NET\n\nUltimate Javascript Object Signing and Encryption (JOSE), JSON...\r\nMore information",
-        "downloads": "82,637,374",
+        "downloads": "82,770,566",
         "ranking": 427
     },
     {
         "name": "NCrontab",
         "version": "3.4.0",
         "description": "NCrontab is crontab for all .NET runtimes supported by .NET Standard 1.0. It provides parsing and formatting of crontab expressions as well as calculation of occurrences of time based on a schedule expressed in...\r\nMore information",
-        "downloads": "82,385,485",
+        "downloads": "82,524,247",
         "ranking": 428
     },
     {
         "name": "HotChocolate.Language.Utf8",
         "version": "16.8.2",
         "description": "This package contains the UTF8 based parsers of Hot Chocolate.",
-        "downloads": "82,245,248",
+        "downloads": "82,451,583",
         "ranking": 429
     },
     {
         "name": "HotChocolate.Language.Visitors",
         "version": "16.8.2",
         "description": "This package contains the UTF8 based parsers of Hot Chocolate.",
-        "downloads": "82,186,641",
+        "downloads": "82,390,277",
         "ranking": 430
     },
     {
         "name": "GreenDonut",
         "version": "16.8.2",
         "description": "GreenDonut is a port of facebook's DataLoader utility, written in C# for .NET Core and .NET Framework.",
-        "downloads": "81,571,409",
+        "downloads": "81,752,235",
         "ranking": 431
     },
     {
         "name": "NUnit.ConsoleRunner",
         "version": "3.22.0",
         "description": "This package includes the nunit3-console runner and test engine for version 3 of the NUnit unit-testing framework.\n\n      Any extensions, if needed, may be installed as separate packages.",
-        "downloads": "81,424,548",
+        "downloads": "81,481,734",
         "ranking": 432
     },
     {
         "name": "AWSSDK.SimpleEmail",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - Amazon Simple Email Service",
-        "downloads": "81,317,434",
+        "downloads": "81,425,036",
         "ranking": 433
     },
     {
         "name": "BCrypt.Net-Next",
         "version": "4.2.0",
         "description": "A fixed, enhanced and namespace compatible version of BCrypt.Net port of jBCrypt implemented in C#. It uses a variant of the Blowfish encryption algorithm’s keying schedule, and introduces a work factor, which...\r\nMore information",
-        "downloads": "80,541,183",
+        "downloads": "80,824,530",
         "ranking": 434
-    },
-    {
-        "name": "Amazon.Extensions.Configuration.SystemsManager",
-        "version": "7.2.0",
-        "description": ".NET Configuration Extensions for AWS Systems Manager",
-        "downloads": "80,197,998",
-        "ranking": 435
     },
     {
         "name": "Spectre.Console",
         "version": "0.57.2",
         "description": "A library that makes it easier to create beautiful console applications.",
-        "downloads": "79,994,675",
-        "ranking": 436
+        "downloads": "80,386,822",
+        "ranking": 435
     },
     {
-        "name": "Apache.Avro",
-        "version": "1.12.2",
-        "description": "Avro provides:\n\n      Rich data structures.\n      A compact, fast, binary data format.\n      A container file, to store persistent data.\n      Remote procedure call (RPC).\n      Simple integration with dynamic...\r\nMore information",
-        "downloads": "78,779,105",
-        "ranking": 437
+        "name": "Amazon.Extensions.Configuration.SystemsManager",
+        "version": "7.2.0",
+        "description": ".NET Configuration Extensions for AWS Systems Manager",
+        "downloads": "80,372,705",
+        "ranking": 436
     },
     {
         "name": "Serilog.Sinks.OpenTelemetry",
         "version": "4.3.1",
         "description": "This Serilog sink transforms Serilog events into OpenTelemetry\n            logs and sends them to an OTLP (gRPC or HTTP) endpoint.",
-        "downloads": "78,615,666",
+        "downloads": "79,042,331",
+        "ranking": 437
+    },
+    {
+        "name": "Apache.Avro",
+        "version": "1.12.2",
+        "description": "Avro provides:\n\n      Rich data structures.\n      A compact, fast, binary data format.\n      A container file, to store persistent data.\n      Remote procedure call (RPC).\n      Simple integration with dynamic...\r\nMore information",
+        "downloads": "78,968,870",
         "ranking": 438
     },
     {
         "name": "Unity.Abstractions",
         "version": "5.11.7",
         "description": "Unity Container Public Abstractions",
-        "downloads": "77,943,249",
+        "downloads": "78,034,479",
         "ranking": 439
     },
     {
         "name": "BoDi",
         "version": "1.5.0",
         "description": "A very simple IoC container, easily embeddable also as a source code.",
-        "downloads": "77,892,190",
+        "downloads": "77,936,277",
         "ranking": 440
     },
     {
         "name": "MiniProfiler.Shared",
         "version": "4.5.4",
         "description": "You shouldn't reference this - MiniProfiler's shared library for all frameworks",
-        "downloads": "77,600,362",
+        "downloads": "77,716,510",
         "ranking": 441
     },
     {
         "name": "Ninject",
         "version": "3.3.6",
         "description": "Ninject is a lightning-fast, ultra-lightweight dependency injector for .NET applications.",
-        "downloads": "77,576,777",
+        "downloads": "77,650,457",
         "ranking": 442
     },
     {
         "name": "HotChocolate.Validation",
         "version": "16.8.2",
         "description": "Package Description",
-        "downloads": "77,457,216",
+        "downloads": "77,638,684",
         "ranking": 443
     },
     {
         "name": "DotNetZip",
         "version": "1.16.0",
         "description": "A fork of the DotNetZip project without signing with a solution that compiles cleanly. This project aims to follow semver to avoid versioning conflicts. DotNetZip is a FAST, FREE class library and toolset for...\r\nMore information",
-        "downloads": "77,195,918",
+        "downloads": "77,229,262",
         "ranking": 444
     },
     {
         "name": "Xunit.SkippableFact",
         "version": "1.5.85",
         "description": "Make your Xunit test methods self-determine to report a \"skipped\" result. Useful for such cases as \"not supported on this platform\" results or other environmental inputs.",
-        "downloads": "76,847,402",
+        "downloads": "77,104,333",
         "ranking": 445
     },
     {
         "name": "Confluent.SchemaRegistry",
         "version": "2.16.0",
         "description": "A .NET Client for Confluent Schema Registry",
-        "downloads": "76,787,561",
+        "downloads": "76,952,848",
         "ranking": 446
-    },
-    {
-        "name": "AWSSDK.CloudWatch",
-        "version": "4.1.100",
-        "description": "The Amazon Web Services SDK for .NET - Amazon CloudWatch",
-        "downloads": "76,564,141",
-        "ranking": 447
-    },
-    {
-        "name": "Z.EntityFramework.Extensions.EFCore",
-        "version": "11.106.0.1",
-        "description": "Microsoft.EntityFrameworkCore Extension Methods\n\nEntity Framework Extensions extends your DbContext with high-performance bulk operations: BulkSaveChanges, BulkInsert, BulkUpdate, BulkDelete, BulkMerge, and...\r\nMore information",
-        "downloads": "76,452,484",
-        "ranking": 448
     },
     {
         "name": "RBush.Signed",
         "version": "4.0.0",
         "description": "Spatial Index data structure; used to make it easier to find data points on a two dimensional plane.",
-        "downloads": "76,110,606",
+        "downloads": "76,704,591",
+        "ranking": 447
+    },
+    {
+        "name": "AWSSDK.CloudWatch",
+        "version": "4.1.100",
+        "description": "The Amazon Web Services SDK for .NET - Amazon CloudWatch",
+        "downloads": "76,703,959",
+        "ranking": 448
+    },
+    {
+        "name": "Z.EntityFramework.Extensions.EFCore",
+        "version": "11.106.0.1",
+        "description": "Microsoft.EntityFrameworkCore Extension Methods\n\nEntity Framework Extensions extends your DbContext with high-performance bulk operations: BulkSaveChanges, BulkInsert, BulkUpdate, BulkDelete, BulkMerge, and...\r\nMore information",
+        "downloads": "76,555,875",
         "ranking": 449
     },
     {
         "name": "Consul",
         "version": "1.8.0",
         "description": "Consul.NET is a .NET client library for the Consul HTTP API",
-        "downloads": "74,956,186",
+        "downloads": "75,046,050",
         "ranking": 450
     },
     {
         "name": "HotChocolate",
         "version": "16.8.2",
         "description": "Contains the Hot Chocolate GraphQL query execution engine and query validation.",
-        "downloads": "74,633,105",
+        "downloads": "74,802,669",
         "ranking": 451
     },
     {
         "name": "Scalar.AspNetCore",
         "version": "3.5.2",
         "description": "Generate beautiful interactive API documentation from OpenAPI/Swagger documents.",
-        "downloads": "74,200,603",
+        "downloads": "74,731,756",
         "ranking": 452
-    },
-    {
-        "name": "Amazon.JSII.Runtime",
-        "version": "1.144.0",
-        "description": ".NET client for jsii runtime",
-        "downloads": "74,155,666",
-        "ranking": 453
     },
     {
         "name": "Apache.Arrow",
         "version": "23.0.0",
         "description": "Apache Arrow is a cross-language development platform for in-memory data. It specifies a standardized language-independent columnar memory format for flat and hierarchical data, organized for efficient analytic...\r\nMore information",
-        "downloads": "73,627,298",
+        "downloads": "74,431,816",
+        "ranking": 453
+    },
+    {
+        "name": "Amazon.JSII.Runtime",
+        "version": "1.144.0",
+        "description": ".NET client for jsii runtime",
+        "downloads": "74,312,820",
         "ranking": 454
     },
     {
-        "name": "DevExpress.Xpo.de",
-        "version": "26.1.7",
-        "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
-        "downloads": "73,497,005",
+        "name": "Testcontainers.PostgreSql",
+        "version": "4.17.0",
+        "description": "Testcontainers for .NET is a library to support tests with throwaway instances of Docker containers for all compatible .NET Standard versions.",
+        "downloads": "73,628,847",
         "ranking": 455
     },
     {
         "name": "JsonSchema.Net",
         "version": "9.7.3",
         "description": "JSON Schema built on the System.Text.Json namespace",
-        "downloads": "73,090,035",
+        "downloads": "73,534,264",
         "ranking": 456
     },
     {
-        "name": "Testcontainers.PostgreSql",
-        "version": "4.17.0",
-        "description": "Testcontainers for .NET is a library to support tests with throwaway instances of Docker containers for all compatible .NET Standard versions.",
-        "downloads": "73,071,682",
+        "name": "DevExpress.Xpo.de",
+        "version": "26.2.3",
+        "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
+        "downloads": "73,500,677",
         "ranking": 457
+    },
+    {
+        "name": "ModelContextProtocol.Core",
+        "version": "2.5.0",
+        "description": "Core .NET SDK for the Model Context Protocol (MCP)",
+        "downloads": "73,448,258",
+        "ranking": 458
     },
     {
         "name": "HotChocolate.Subscriptions",
         "version": "16.8.2",
         "description": "Contains Hot Chocolate GraphQL subscriptions abstractions.",
-        "downloads": "73,054,461",
-        "ranking": 458
+        "downloads": "73,213,127",
+        "ranking": 459
     },
     {
         "name": "Dapper.Contrib",
         "version": "2.0.78",
         "description": "The official collection of get, insert, update and delete helpers for Dapper.net. Also handles lists of entities and optional \"dirty\" tracking of interface-based entities.",
-        "downloads": "72,934,205",
-        "ranking": 459
+        "downloads": "73,027,912",
+        "ranking": 460
     },
     {
         "name": "EPPlus.Interfaces",
         "version": "8.6.2",
         "description": "Package Description",
-        "downloads": "72,853,757",
-        "ranking": 460
-    },
-    {
-        "name": "DevExpress.Xpo.es",
-        "version": "26.1.7",
-        "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
-        "downloads": "72,827,239",
+        "downloads": "73,021,657",
         "ranking": 461
-    },
-    {
-        "name": "DevExpress.Xpo.ja",
-        "version": "26.1.7",
-        "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
-        "downloads": "72,809,299",
-        "ranking": 462
     },
     {
         "name": "Roslynator.Analyzers",
         "version": "5.1.0",
         "description": "A collection of 200+ analyzers for C#, powered by Roslyn.",
-        "downloads": "72,668,774",
+        "downloads": "72,901,256",
+        "ranking": 462
+    },
+    {
+        "name": "DevExpress.Xpo.es",
+        "version": "26.2.3",
+        "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
+        "downloads": "72,828,945",
         "ranking": 463
     },
     {
         "name": "Magick.NET.Core",
         "version": "15.1.2",
         "description": "ImageMagick is a powerful image manipulation library that supports over 100 major file formats (not including sub-formats). With Magick.NET you can use ImageMagick without having to install ImageMagick on your...\r\nMore information",
-        "downloads": "72,567,246",
+        "downloads": "72,812,611",
         "ranking": 464
     },
     {
-        "name": "ModelContextProtocol.Core",
-        "version": "2.4.1",
-        "description": "Core .NET SDK for the Model Context Protocol (MCP)",
-        "downloads": "72,566,580",
+        "name": "DevExpress.Xpo.ja",
+        "version": "26.2.3",
+        "description": "Target Platform/Framework: Desktop, Web, Mobile\nDevExpress Product Libraries Used: XPO (.NET ORM Library) (https://www.devexpress.com/xpo)\nAvailable in the following DevExpress Subscription(s): Universal,...\r\nMore information",
+        "downloads": "72,810,843",
         "ranking": 465
+    },
+    {
+        "name": "ModelContextProtocol",
+        "version": "2.5.0",
+        "description": ".NET SDK for the Model Context Protocol (MCP) with hosting and dependency injection extensions.",
+        "downloads": "72,743,768",
+        "ranking": 466
     },
     {
         "name": "HotChocolate.Execution",
         "version": "15.1.23",
         "description": "Package Description",
-        "downloads": "72,496,953",
-        "ranking": 466
+        "downloads": "72,600,120",
+        "ranking": 467
     },
     {
         "name": "Npgsql.OpenTelemetry",
         "version": "11.0.0",
         "description": "Package Description",
-        "downloads": "72,076,420",
-        "ranking": 467
+        "downloads": "72,388,919",
+        "ranking": 468
     },
     {
         "name": "Z.Expressions.Eval",
         "version": "6.3.17",
         "description": "Evaluate, Compile and Execute C# code at runtime.\n\nSupport: Dynamic LINQ, Extension Method, Expando Object, and more!\n\nOnline Example: https://dotnetfiddle.net/COq6FC\n\nInclude free and prime features.",
-        "downloads": "71,929,999",
-        "ranking": 468
-    },
-    {
-        "name": "ModelContextProtocol",
-        "version": "2.4.1",
-        "description": ".NET SDK for the Model Context Protocol (MCP) with hosting and dependency injection extensions.",
-        "downloads": "71,886,231",
+        "downloads": "72,021,636",
         "ranking": 469
     },
     {
         "name": "HotChocolate.Fetching",
         "version": "15.1.23",
         "description": "Package Description",
-        "downloads": "71,775,049",
+        "downloads": "71,874,813",
         "ranking": 470
     },
     {
         "name": "Handlebars.Net.Helpers.Core",
         "version": "2.5.5",
         "description": "Core functionality for Handlebars.Net.Helpers",
-        "downloads": "71,605,514",
+        "downloads": "71,836,418",
         "ranking": 471
     },
     {
-        "name": "GraphQL.Client",
-        "version": "6.1.0",
-        "description": "A GraphQL Client for .NET Standard",
-        "downloads": "71,507,253",
+        "name": "RandomDataGenerator.Net",
+        "version": "1.0.19.1",
+        "description": "This is a configurable generator to create random data like Lorum Ipsum Text, Words, Text Patterns, First/Last Names, IP-Addresses, Guids, DateTime and more.",
+        "downloads": "71,664,728",
         "ranking": 472
     },
     {
         "name": "HotChocolate.Types.CursorPagination",
         "version": "16.8.2",
         "description": "Contains middleware and types for cursor based pagination.",
-        "downloads": "71,466,198",
+        "downloads": "71,637,175",
         "ranking": 473
     },
     {
-        "name": "RandomDataGenerator.Net",
-        "version": "1.0.19.1",
-        "description": "This is a configurable generator to create random data like Lorum Ipsum Text, Words, Text Patterns, First/Last Names, IP-Addresses, Guids, DateTime and more.",
-        "downloads": "71,353,970",
+        "name": "GraphQL.Client",
+        "version": "6.1.0",
+        "description": "A GraphQL Client for .NET Standard",
+        "downloads": "71,628,966",
         "ranking": 474
     },
     {
         "name": "EFCore.BulkExtensions",
         "version": "11.0.0",
         "description": "EntityFramework .Net EFCore EF Core Bulk Batch Extensions for Insert Update Delete Read (CRUD) operations on SQL Server, PostgreSQL, GaussDB, MySQL, SQLite",
-        "downloads": "71,086,885",
+        "downloads": "71,175,411",
         "ranking": 475
     },
     {
         "name": "dotnet-dump",
         "version": "10.0.750501",
         "description": "Diagnostic dump collect and analyze tool",
-        "downloads": "70,921,076",
+        "downloads": "70,966,098",
         "ranking": 476
     },
     {
         "name": "OpenTracing",
         "version": "0.12.1",
         "description": "This library is a .NET implementation of the OpenTracing API. To fully understand this platform API, it's helpful to be familiar with the OpenTracing project and terminology more generally.\n\nFor the time being,...\r\nMore information",
-        "downloads": "70,855,054",
+        "downloads": "70,925,567",
         "ranking": 477
     },
     {
         "name": "Handlebars.Net.Helpers",
         "version": "2.5.5",
         "description": "Several Handlebars.Net helpers in the categories: 'Boolean', 'Constants', 'DateTime', 'Path', 'Enumerable', 'Environment', 'Math', 'Regex', 'String' and 'Urls'.",
-        "downloads": "70,505,767",
+        "downloads": "70,735,547",
         "ranking": 478
     },
     {
         "name": "FastMember",
         "version": "1.5.0",
         "description": "In .NET reflection is slow... well, kinda slow. If you need access to the members of an arbitrary type, with the type and member-names known only at runtime - then it is frankly hard (especially for DLR types)....\r\nMore information",
-        "downloads": "70,445,141",
+        "downloads": "70,548,157",
         "ranking": 479
     },
     {
         "name": "GreenPipes",
         "version": "4.0.1",
         "description": "GreenPipes, a pipes and filters library for the Task Parallel Library",
-        "downloads": "70,216,479",
+        "downloads": "70,249,655",
         "ranking": 480
     },
     {
         "name": "RedLock.net",
         "version": "2.3.2",
         "description": "An implementation of the Redlock distributed lock algorithm",
-        "downloads": "70,100,183",
+        "downloads": "70,223,461",
         "ranking": 481
-    },
-    {
-        "name": "SkiaSharp.HarfBuzz",
-        "version": "4.159.0",
-        "description": "This package adds text shaping support to SkiaSharp via HarfBuzz.",
-        "downloads": "69,488,898",
-        "ranking": 482
     },
     {
         "name": "HarfBuzzSharp.NativeAssets.Linux",
         "version": "15.0.0.100",
         "description": "HarfBuzzSharp.NativeAssets.Linux provides native runtime assets for HarfBuzzSharp.",
-        "downloads": "69,457,933",
+        "downloads": "69,822,554",
+        "ranking": 482
+    },
+    {
+        "name": "SkiaSharp.HarfBuzz",
+        "version": "4.159.0",
+        "description": "This package adds text shaping support to SkiaSharp via HarfBuzz.",
+        "downloads": "69,748,639",
         "ranking": 483
     },
     {
         "name": "AWSSDK.CognitoIdentityProvider",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - Amazon Cognito Identity Provider",
-        "downloads": "69,178,604",
+        "downloads": "69,334,404",
         "ranking": 484
     },
     {
         "name": "App.Metrics.Abstractions",
         "version": "4.3.0",
         "description": "App Metrics Core abstractions and interfaces for metric types, reporting, filtering and more.",
-        "downloads": "68,998,801",
+        "downloads": "69,058,904",
         "ranking": 485
     },
     {
         "name": "GraphQL.Primitives",
         "version": "6.1.0",
         "description": "GraphQL basic types",
-        "downloads": "68,767,811",
+        "downloads": "68,894,437",
         "ranking": 486
     },
     {
         "name": "ReportGenerator",
         "version": "5.6.3",
         "description": "ReportGenerator converts coverage reports generated by coverlet, OpenCover, dotCover, Visual Studio, NCover, Cobertura, JaCoCo, Clover, gcov, or lcov into human readable reports in various formats. The reports...\r\nMore information",
-        "downloads": "67,952,611",
+        "downloads": "68,032,625",
         "ranking": 487
     },
     {
         "name": "iTextSharp",
         "version": "5.5.13.7",
         "description": "PLEASE NOTE: iTextSharp is EOL, and has been replaced by iText. Only security fixes will be added\n\nWe HIGHLY recommend customers use iText for new projects, and to consider moving existing projects from...\r\nMore information",
-        "downloads": "67,581,238",
+        "downloads": "67,648,142",
         "ranking": 488
-    },
-    {
-        "name": "Swashbuckle",
-        "version": "5.6.0",
-        "description": "Seamlessly adds a Swagger to WebApi projects!",
-        "downloads": "67,500,017",
-        "ranking": 489
     },
     {
         "name": "GraphQL.Client.Abstractions",
         "version": "6.1.0",
         "description": "Abstractions for GraphQL.Client",
-        "downloads": "67,491,343",
-        "ranking": 490
+        "downloads": "67,616,942",
+        "ranking": 489
     },
     {
         "name": "FluentFTP",
         "version": "55.1.0",
         "description": "An FTP and FTPS client for .NET & .NET Standard, optimized for speed. Provides extensive FTP commands, File uploads/downloads, SSL/TLS connections, Directory listing parsing, File hashing/checksums, File...\r\nMore information",
-        "downloads": "67,405,519",
+        "downloads": "67,558,426",
+        "ranking": 490
+    },
+    {
+        "name": "Swashbuckle",
+        "version": "5.6.0",
+        "description": "Seamlessly adds a Swagger to WebApi projects!",
+        "downloads": "67,547,589",
         "ranking": 491
     },
     {
         "name": "Respond",
         "version": "1.4.2",
         "description": "The goal of this script is to provide a fast and lightweight (3kb minified / 1kb gzipped) script to enable responsive web designs in browsers that don't support CSS3 Media Queries - in particular, Internet...\r\nMore information",
-        "downloads": "67,376,358",
+        "downloads": "67,420,293",
         "ranking": 492
     },
     {
         "name": "GraphQL.Client.Abstractions.Websocket",
         "version": "6.1.0",
         "description": "Abstractions for the Websocket transport used in GraphQL.Client",
-        "downloads": "67,191,355",
+        "downloads": "67,317,222",
         "ranking": 493
     },
     {
         "name": "HotChocolate.AspNetCore",
         "version": "16.8.2",
         "description": "This package contains the GraphQL ASP.NET Core middleware for Hot Chocolate. Moreover, this package includes the Nitro middleware, which provides you with our beloved GraphQL IDE middleware.",
-        "downloads": "66,937,540",
+        "downloads": "67,095,725",
         "ranking": 494
     },
     {
         "name": "WireMock.Net.Abstractions",
-        "version": "2.36.0",
+        "version": "2.37.0",
         "description": "Commonly used interfaces, models, enumerations and types.",
-        "downloads": "66,443,409",
+        "downloads": "66,657,454",
         "ranking": 495
     },
     {
         "name": "Antlr3.Runtime",
         "version": "3.5.1",
         "description": "The runtime library for parsers generated by the C# target of ANTLR 3. This package supports projects targeting .NET 2.0 or newer, and built using Visual Studio 2008 or newer.",
-        "downloads": "66,405,075",
+        "downloads": "66,494,334",
         "ranking": 496
-    },
-    {
-        "name": "App.Metrics.Core",
-        "version": "4.3.0",
-        "description": "App Metrics core components. Contains metric types and default implementations for metric reporting, filtering and more.",
-        "downloads": "66,091,247",
-        "ranking": 497
     },
     {
         "name": "LazyCache",
         "version": "2.4.0",
         "description": "Lazy cache is a simple, thread safe, in-memory caching library that makes it easy to add high performance caching to your dotnet app.",
-        "downloads": "66,077,514",
+        "downloads": "66,192,496",
+        "ranking": 497
+    },
+    {
+        "name": "App.Metrics.Core",
+        "version": "4.3.0",
+        "description": "App Metrics core components. Contains metric types and default implementations for metric reporting, filtering and more.",
+        "downloads": "66,148,790",
         "ranking": 498
     },
     {
         "name": "xunit.runner.console",
         "version": "2.9.3",
         "description": "Console runner for the xUnit.net framework. Capable of running xUnit.net v1.9.2 and v2.0+ tests. Supports .NET 4.5.2 or later, .NET Core 1.x, and .NET Core 2.x.",
-        "downloads": "65,831,003",
+        "downloads": "65,873,414",
         "ranking": 499
-    },
-    {
-        "name": "Serilog.Sinks.EventLog",
-        "version": "5.0.0",
-        "description": "Serilog event sink that writes to the Windows Event Log.",
-        "downloads": "65,748,759",
-        "ranking": 500
     },
     {
         "name": "HotChocolate.Subscriptions.InMemory",
         "version": "16.8.2",
         "description": "Contains an in-memory implementation for a Hot Chocolate GraphQL subscription provider.",
-        "downloads": "65,671,573",
+        "downloads": "65,828,542",
+        "ranking": 500
+    },
+    {
+        "name": "Serilog.Sinks.EventLog",
+        "version": "5.0.0",
+        "description": "Serilog event sink that writes to the Windows Event Log.",
+        "downloads": "65,787,161",
         "ranking": 501
     },
     {
         "name": "Scriban",
         "version": "7.6.1",
         "description": "Scriban is a fast, powerful, safe and lightweight scripting language and engine for .NET, which was primarily developed for text templating with a compatibility mode for parsing liquid templates.",
-        "downloads": "65,477,169",
+        "downloads": "65,681,706",
         "ranking": 502
     },
     {
         "name": "Cucumber.Messages",
         "version": "35.0.0",
         "description": "JSON schema-based messages for Cucumber's inter-process communication",
-        "downloads": "65,219,897",
+        "downloads": "65,412,840",
         "ranking": 503
     },
     {
         "name": "AWSSDK.Kinesis",
         "version": "4.1.100",
         "description": "The Amazon Web Services SDK for .NET - Amazon Kinesis",
-        "downloads": "65,206,622",
+        "downloads": "65,281,149",
         "ranking": 504
     },
     {
         "name": "AspNetCore.HealthChecks.Rabbitmq",
         "version": "9.0.0",
         "description": "HealthChecks.RabbitMQ is the health check package for RabbitMQ.Client.",
-        "downloads": "65,128,349",
+        "downloads": "65,259,531",
         "ranking": 505
     },
     {
         "name": "FirebaseAdmin",
         "version": "3.7.1",
         "description": "Firebase Admin SDK enables server-side .NET developers to integrate Firebase into their\n      services and applications.",
-        "downloads": "64,835,578",
+        "downloads": "65,007,313",
         "ranking": 506
     },
     {
         "name": "App.Metrics.Formatters.Ascii",
         "version": "4.3.0",
         "description": "App Metrics Formatters for metrics and environment data to plain text.",
-        "downloads": "64,828,076",
+        "downloads": "64,879,463",
         "ranking": 507
     },
     {
         "name": "Google.Cloud.PubSub.V1",
         "version": "3.40.0",
         "description": "Recommended Google client library to access the Google Cloud Pub/Sub API, which provides reliable, many-to-many, asynchronous messaging between applications.",
-        "downloads": "64,645,064",
+        "downloads": "64,793,851",
         "ranking": 508
     },
     {
         "name": "WireMock.Net",
-        "version": "2.36.0",
+        "version": "2.37.0",
         "description": "Lightweight Http Mocking Server for .NET, inspired by WireMock from the Java landscape.",
-        "downloads": "64,589,252",
+        "downloads": "64,770,823",
         "ranking": 509
     },
     {
         "name": "GraphQL.NewtonsoftJson",
         "version": "8.8.5",
         "description": "JSON.NET serializer for GraphQL.NET",
-        "downloads": "63,937,616",
+        "downloads": "64,130,557",
         "ranking": 510
-    },
-    {
-        "name": "jQuery.UI.Combined",
-        "version": "1.14.1",
-        "description": "jQuery UI is an open source library of interface components — interactions, full-featured widgets, and animation effects — based on the stellar jQuery javascript library . Each component is built according to...\r\nMore information",
-        "downloads": "63,905,386",
-        "ranking": 511
     },
     {
         "name": "HotChocolate.Types.Mutations",
         "version": "16.8.2",
         "description": "This package provides helpers for creating GraphQL mutations.",
-        "downloads": "63,881,937",
+        "downloads": "64,046,253",
+        "ranking": 511
+    },
+    {
+        "name": "Duende.IdentityModel",
+        "version": "8.1.0",
+        "description": "OpenID Connect & OAuth 2.0 client library",
+        "downloads": "64,007,284",
         "ranking": 512
     }
 ]
